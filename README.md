@@ -7,7 +7,7 @@ This package is a runnable pilot and handoff, not a final large-scale study. It 
 ## Start here
 
 1. Read this README for the folder map and result meanings.
-2. Read [HANDOFF_TO_MOKSHITH.md](HANDOFF_TO_MOKSHITH.md) for who owns the remaining work.
+2. Read [handoff.md](handoff.md) for who owns the remaining work.
 3. Use [COLAB_RUN_GUIDE.md](COLAB_RUN_GUIDE.md) if rerunning on Google Colab.
 4. Read [research/preliminary_findings.md](research/preliminary_findings.md) before citing the pilot results.
 
