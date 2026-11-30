@@ -1,0 +1,13 @@
+# Versions used for the saved T4 activation/probe/figure run (2026-11-30).
+transformers==5.22.1
+accelerate==1.15.0
+huggingface_hub==1.33.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+
+# PyTorch is deliberately not pinned here because its build must match the runtime.
+# Saved T4 run: torch 2.14.1+cu130. Colab already provides a CUDA-enabled torch build;
+# do not replace it by installing a generic CPU wheel. For other hardware, install
+# the appropriate PyTorch build separately before installing the packages above.

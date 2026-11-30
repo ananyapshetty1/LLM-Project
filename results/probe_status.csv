@@ -1,0 +1,6 @@
+condition,status,reason,n_valid,n_original,n_new,n_unparsed
+direct_assertion,estimated,,12,7,5,3
+evidence_backed_claim,estimated,,14,7,7,1
+explicit_correction,estimated,,11,3,8,4
+no_contradiction,not_estimable,need both emitted answer classes and at least 5 distinct facts,13,13,0,2
+weak_hint,not_estimable,need both emitted answer classes and at least 5 distinct facts,11,11,0,4

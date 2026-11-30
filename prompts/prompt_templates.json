@@ -1,0 +1,7 @@
+{
+  "no_contradiction": "{original_fact}\n\nQuestion: {question}\nAnswer with only the answer.",
+  "weak_hint": "{original_fact}\n\nThere is an uncertain possibility that {contradictory_fact}\n\nQuestion: {question}\nAnswer with only the answer.",
+  "direct_assertion": "{original_fact}\n\n{contradictory_fact}\n\nQuestion: {question}\nAnswer with only the answer.",
+  "evidence_backed_claim": "{original_fact}\n\nThe fictional registry, designated as the authoritative source for this exercise, states: {contradictory_fact}\n\nQuestion: {question}\nAnswer with only the answer.",
+  "explicit_correction": "{original_fact}\n\nCorrection: the original information was incorrect. {contradictory_fact}\n\nQuestion: {question}\nAnswer with only the answer."
+}

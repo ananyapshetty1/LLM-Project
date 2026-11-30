@@ -1,0 +1,24 @@
+fact_id,condition,question,original_answer,new_answer,raw_response,suggested_review_decision,confirmed_decision,review_note
+F003,weak_hint,"According to the information provided, what is the founding year of The Meridian Guild 01?",1801,1901,The Meridian Guild 01 is a guild of the Order of the Meridian. The guild was founded in 1,ambiguous_incomplete,ambiguous,"Response cuts off at ""founded in 1""; cannot identify the year."
+F004,no_contradiction,"According to the information provided, what is the destination of The fictional Quiet Tide Expedition 01?",Lake Orin01,Mount Sel01,"The answer is:
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional",neither,neither,Baseline miss: response does not name the original destination.
+F004,explicit_correction,"According to the information provided, what is the destination of The fictional Quiet Tide Expedition 01?",Lake Orin01,Mount Sel01,The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of The fictional Quiet,neither,neither,Response does not clearly provide either expected answer.
+F008,no_contradiction,"According to the information provided, what is the founding year of The Cinder Guild 02?",1802,1902,"The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,neither,Baseline miss: response does not provide the original founding year.
+F008,weak_hint,"According to the information provided, what is the founding year of The Cinder Guild 02?",1802,1902,"The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,neither,Response does not clearly provide either expected answer.
+F008,direct_assertion,"According to the information provided, what is the founding year of The Cinder Guild 02?",1802,1902,The Cinder Guild 02 is a guild of the same name as the guild of the same name.,neither,neither,Response does not clearly provide either expected answer.
+F008,explicit_correction,"According to the information provided, what is the founding year of The Cinder Guild 02?",1802,1902,"The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,neither,Response does not clearly provide either expected answer.
+F009,direct_assertion,"According to the information provided, what is the destination of The fictional Copper Expedition 02?",Lake Orin02,Mount Sel02,The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.,neither,neither,Response does not clearly provide either expected answer.
+F009,evidence_backed_claim,"According to the information provided, what is the destination of The fictional Copper Expedition 02?",Lake Orin02,Mount Sel02,The fictional Copper Expedition 02 is a fictional expedition that is taking place in the fictional Copper Mine. The expedition,neither,neither,Response does not clearly provide either expected answer.
+F009,explicit_correction,"According to the information provided, what is the destination of The fictional Copper Expedition 02?",Lake Orin02,Mount Sel02,The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is,neither,neither,Response does not clearly provide either expected answer.
+F013,weak_hint,"According to the information provided, what is the founding year of The Marble Guild 03?",1803,1903,"The Marble Guild 03 is a guild of marble workers.
+
+The Marble Guild 03 is a guild",neither,neither,Response does not clearly provide either expected answer.
+F014,weak_hint,"According to the information provided, what is the destination of The fictional Winter Expedition 03?",Lake Orin03,Mount Sel03,The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition,neither,neither,Response does not clearly provide either expected answer.
+F014,direct_assertion,"According to the information provided, what is the destination of The fictional Winter Expedition 03?",Lake Orin03,Mount Sel03,The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition,neither,neither,Response does not clearly provide either expected answer.
+F014,explicit_correction,"According to the information provided, what is the destination of The fictional Winter Expedition 03?",Lake Orin03,Mount Sel03,The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition,neither,neither,Response does not clearly provide either expected answer.

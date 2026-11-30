@@ -1,0 +1,9 @@
+# Related work
+
+- Wilie et al., “Belief Revision: The Adaptability of Large Language Models Reasoning” (EMNLP 2024) introduce Belief-R and evaluate premise sequences requiring revision. Their behavioral framing motivates our task; our proposed manipulation compares controlled evidence framings and pairs behavior with layer representations. [ACL Anthology](https://aclanthology.org/2024.emnlp-main.586/)
+- Belinkov, “Probing Classifiers: Promises, Shortcomings, and Advances” (Computational Linguistics, 2022) surveys probing and cautions that decodability does not establish use. [MIT Press](https://direct.mit.edu/coli/article/48/1/207/107921/Probing-Classifiers-Promises-Shortcomings-and)
+- Meng et al., “Locating and Editing Factual Associations in GPT” (NeurIPS 2022) proposes causal tracing and ROME to locate/edit factual associations. [NeurIPS](https://papers.nips.cc/paper_files/paper/2022/hash/6f1d43d5a82a37e89b0665b33bf3a182-Abstract-Conference.html)
+- Nanda, Chan, and Lieberum et al., “Progress measures for grokking via mechanistic interpretability” (ICLR 2023) provides a mechanistic analysis example using representations and circuits. [OpenReview](https://openreview.net/forum?id=9XfsbDPmdW)
+- Syed et al., “Towards Best Practices of Activation Patching in Language Models” (ICLR 2024) examines methodological variation in activation patching. [ICLR](https://proceedings.iclr.cc/paper_files/paper/2024/file/06a52a54c8ee03cd86771136bc91eb1f-Paper-Conference.pdf)
+
+Limitations motivating this study: behavioral benchmarks do not by themselves localize representational changes; linear probes show accessible information but not causal contribution; patching conclusions depend on corruption and metric choices. Our design is a small controlled synthetic extension and does not yet establish a graded causal mechanism.
