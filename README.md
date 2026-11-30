@@ -18,7 +18,7 @@ LLM_Project/
 ├── README.md                         This overview and quick start
 ├── .gitignore                        Excludes local env/cache/secrets (keeps results)
 ├── COLAB_RUN_GUIDE.md                Colab cells in run order
-├── HANDOFF_TO_MOKSHITH.md            Completed work, limitations, next owners
+├── handoff.md            Completed work, limitations, next owners
 ├── environment/
 │   ├── requirements.txt              Python package requirements
 │   └── model_configuration.md        Checkpoint, dtype, runtime record
