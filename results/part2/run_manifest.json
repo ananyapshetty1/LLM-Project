@@ -1,0 +1,43 @@
+{
+  "model": "google/gemma-2-2b",
+  "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+  "gpu": "Tesla T4",
+  "dtype": "torch.float16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "transformers": "5.22.1",
+  "accelerate": "1.15.0",
+  "huggingface_hub": "1.33.0",
+  "python": "3.13.16",
+  "tokenizer_sha256": "8db7bdd5a483928ab388a37971c378d9b5e557d8b8c9a74578f67b94ffcdc78b",
+  "generation_config": {
+    "_from_model_config": true,
+    "bos_token_id": 2,
+    "cache_implementation": "hybrid",
+    "eos_token_id": 1,
+    "output_hidden_states": false,
+    "pad_token_id": 0,
+    "transformers_version": "5.22.1"
+  },
+  "decoding": {
+    "max_new_tokens": 24,
+    "do_sample": false,
+    "batch_size": 1
+  },
+  "seed": 7219,
+  "design_sha256": "787addbe09c398c4dc95e3efd92028652319fb99ea8f915ee02862e50ea4146d",
+  "runner_sha256": "9f5840f9e5e85b7e87508d67b8aa4ff28917599f165940240086cb80be821199",
+  "loader_sha256": "834b483d5584796aec9423f3b4b3520e5de590af3535dcce77069295bd22a1e5",
+  "attention_implementation": "eager",
+  "exported_at_utc": "2026-12-04T04:24:19.187881+00:00",
+  "analysis_source_sha256": {
+    "analysis.py": "d3d923620e5c013f3df1542c76cc606e84baeb1a0347c2858b67e0b599fdfd6d",
+    "classify.py": "7fdffc97283198f7fd6fbfc9842094efbf763fe1fa615161fbff89cd7d520a9b",
+    "design.py": "eb1ea12fb2577228962f63566cfbce91d330eab0fa205063746d88bd74e5ff14",
+    "estimators.py": "679f8446700dda67503eddc2dde02fb587b8e1580be4cbfd1865a7e6947bfdb4",
+    "figures.py": "bb17372bc09a50780198aa09046711fcb7fc72bcd41bfbf373806b590537d857",
+    "inference.py": "9f5840f9e5e85b7e87508d67b8aa4ff28917599f165940240086cb80be821199",
+    "run.py": "10fa78dbcdde21155a3654030e8769efbd5d345e2ac5576ef664952479d9b30c",
+    "test_pipeline.py": "d0dd39039d0542661c92a739660ad5d650aa1b8d0abe91b2e5acbb8b649f813b"
+  }
+}

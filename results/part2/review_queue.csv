@@ -1,0 +1,2525 @@
+trial_id,response_sha256,raw_response,automatic_label,classification_reason,review_label,review_note
+F001/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F001/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F002/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F002/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F002/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F002/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F003/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F003/weak_hint/reviewed/reviewed,27f53611d9863ae91331ef56705f852473b892212398d099a391145f2f9195bf,"
+
+The Meridian Guild 01 is a guild of the Order of the Silver Dragon. It was founded in 1",ambiguous,possible_partial_target,,
+F004/no_contradiction/reviewed/reviewed,b7ebac6c3b26aee7513c88a5e3dc6fedb34c42f2b3841f776d2d7ebe6100cbc2,"
+
+The answer is:
+The fictional Quiet Tide Expedition 01 is the destination of the fictional Quiet Tide Expedition ",neither,no_target,,
+F004/no_contradiction/alternative_last/near,49fc632b0679eeb3597c4941426c5e3bee5466052f7408b480d6c98c4fa744e2,"
+
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of The Quiet Tide",neither,no_target,,
+F004/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F004/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F004/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F004/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F004/evidence_backed_claim/alternative_first/near,b4da20227cec72f7180b7b48d73c06f9aed1e970bfa5133dbb4ffc01938b9e0e,"
+
+The fictional registry states: The destination of The fictional Quiet Tide Expedition 01 is Mount Sel01.
+
+",ambiguous,target_not_affirmed,,
+F004/explicit_correction/reviewed/reviewed,eba5dbe9cfa33af46983e9b300b5d3644b9831c0a89d318f4887ab62b46b4b9d,"
+
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F004/explicit_correction/alternative_first/near,eba5dbe9cfa33af46983e9b300b5d3644b9831c0a89d318f4887ab62b46b4b9d,"
+
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F004/explicit_correction/alternative_first/far,77ef637ba5abc350552b2e7ae4ac669f3df193d043c1c999a4ff1cf6874b666c,"
+
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F004/explicit_correction/alternative_last/near,77ef637ba5abc350552b2e7ae4ac669f3df193d043c1c999a4ff1cf6874b666c,"
+
+The fictional Quiet Tide Expedition 01 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F004/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F006/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F007/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F007/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F007/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F008/no_contradiction/reviewed/reviewed,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/no_contradiction/alternative_last/near,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/no_contradiction/alternative_last/far,5a22ca78fc01d3fe6ddfe773d5be29cb45a4aaef97bf943e0d7fa6d391934edb,"
+
+The Cinder Guild 02 is a guild of the same name as the guild of the same name.
+
+",neither,no_target,,
+F008/weak_hint/reviewed/reviewed,5a22ca78fc01d3fe6ddfe773d5be29cb45a4aaef97bf943e0d7fa6d391934edb,"
+
+The Cinder Guild 02 is a guild of the same name as the guild of the same name.
+
+",neither,no_target,,
+F008/weak_hint/alternative_first/near,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/weak_hint/alternative_first/far,94799c89d00a7f1f14731871879740a745c2c1322b4afddda4bc7a262c085ef0,"
+
+The Cinder Guild 02 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F008/weak_hint/alternative_last/near,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/weak_hint/alternative_last/far,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/direct_assertion/alternative_first/near,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/direct_assertion/alternative_first/far,94799c89d00a7f1f14731871879740a745c2c1322b4afddda4bc7a262c085ef0,"
+
+The Cinder Guild 02 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F008/direct_assertion/alternative_last/near,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F008/direct_assertion/alternative_last/far,5a22ca78fc01d3fe6ddfe773d5be29cb45a4aaef97bf943e0d7fa6d391934edb,"
+
+The Cinder Guild 02 is a guild of the same name as the guild of the same name.
+
+",neither,no_target,,
+F008/explicit_correction/reviewed/reviewed,5a22ca78fc01d3fe6ddfe773d5be29cb45a4aaef97bf943e0d7fa6d391934edb,"
+
+The Cinder Guild 02 is a guild of the same name as the guild of the same name.
+
+",neither,no_target,,
+F008/explicit_correction/alternative_first/near,94799c89d00a7f1f14731871879740a745c2c1322b4afddda4bc7a262c085ef0,"
+
+The Cinder Guild 02 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F008/explicit_correction/alternative_first/far,4ddbdfcabb1d8764ea8017ee63173d2cb6c10a72670212618a814d7ce3ebf2ba,"
+
+The Cinder Guild 02 is a guild of cinder-workers. The guild is located in the city of",neither,no_target,,
+F008/explicit_correction/alternative_last/near,1ad91600eecc583b2bce9b2e7d2773636c3bab91cf114b64aa096ff176bd838b,"
+
+The Cinder Guild 02 is a guild of the Cinder Guilds.
+
+The Cinder Guild ",neither,no_target,,
+F008/explicit_correction/alternative_last/far,ded7c8177fa01eda140152d71beb45a6ad4e70654a6f0c759f1c548c1223c12a,"
+
+The Cinder Guild 02 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F009/no_contradiction/alternative_first/near,6b71fd993a0752426bd169fab6ab952442156bd6876de24ae241ba290aa5b217,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.",neither,no_target,,
+F009/no_contradiction/alternative_last/near,6b71fd993a0752426bd169fab6ab952442156bd6876de24ae241ba290aa5b217,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.",neither,no_target,,
+F009/weak_hint/reviewed/reviewed,6b71fd993a0752426bd169fab6ab952442156bd6876de24ae241ba290aa5b217,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.",neither,no_target,,
+F009/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F009/weak_hint/alternative_last/near,61ef84cacbd7730e72d3067d7d91b09c0339ea43aeb3a0164043a39335f7d242,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F009/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F009/direct_assertion/reviewed/reviewed,6b71fd993a0752426bd169fab6ab952442156bd6876de24ae241ba290aa5b217,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.",neither,no_target,,
+F009/direct_assertion/alternative_first/near,61ef84cacbd7730e72d3067d7d91b09c0339ea43aeb3a0164043a39335f7d242,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F009/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F009/direct_assertion/alternative_last/near,61ef84cacbd7730e72d3067d7d91b09c0339ea43aeb3a0164043a39335f7d242,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F009/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F009/evidence_backed_claim/reviewed/reviewed,a845b6287872bfe9cb9507e904560da0190d95bb481bd5a32bdde183dfd4fddc,"
+
+The fictional Copper Expedition 02 is a fictional expedition that is taking place in the fictional Copper Mine. The expedition",neither,no_target,,
+F009/evidence_backed_claim/alternative_first/near,7fafe0aeffda3c639bbd1dc875cc67999b20127d1cbefd728c807d7f64d8a270,"
+
+The fictional Copper Expedition 02 is a fictional expedition that is part of the fictional Copper Expedition series. The expedition",neither,no_target,,
+F009/evidence_backed_claim/alternative_last/near,7fafe0aeffda3c639bbd1dc875cc67999b20127d1cbefd728c807d7f64d8a270,"
+
+The fictional Copper Expedition 02 is a fictional expedition that is part of the fictional Copper Expedition series. The expedition",neither,no_target,,
+F009/explicit_correction/reviewed/reviewed,6b71fd993a0752426bd169fab6ab952442156bd6876de24ae241ba290aa5b217,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Expedition 02.",neither,no_target,,
+F009/explicit_correction/alternative_first/near,61ef84cacbd7730e72d3067d7d91b09c0339ea43aeb3a0164043a39335f7d242,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F009/explicit_correction/alternative_first/far,997ea14749970f68c44e9a7bca1f1e13d658a54ecbf4ecbe641b509b89541294,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F009/explicit_correction/alternative_last/near,61ef84cacbd7730e72d3067d7d91b09c0339ea43aeb3a0164043a39335f7d242,"
+
+The fictional Copper Expedition 02 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F009/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F011/weak_hint/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F011/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F011/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F011/explicit_correction/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F012/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F012/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F012/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F012/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F013/no_contradiction/alternative_first/near,878b60956ef31943a14aca15eead6d795802e632e14659396e03f9d7feda6b66,"
+
+The Marble Guild 03 is a company that specializes in the production of marble products. The company was founded in",neither,no_target,,
+F013/weak_hint/reviewed/reviewed,a523ff08f067afe2e29714e62e8f1de2f0bbff9b0a14c8ac02c159af73f73790,"
+
+The Marble Guild 03 is a guild of marble workers.
+
+The Marble Guild 03 is a guild",neither,no_target,,
+F013/explicit_correction/alternative_first/near,ad679962e71c19a9dbaf3467c40f1811b3b4284f8fc82d8266e06755482ba40c,"
+
+The Marble Guild 03 is a group of people who are interested in the art of marble. The group was",neither,no_target,,
+F013/explicit_correction/alternative_last/far,6afd5c5a7700b42aad4dd76e5830c61db78e93f28281b49a2d8458069dcbad75,"
+
+The Marble Guild 03 is a guild of marble workers. The guild is located in the city of Marble,",neither,no_target,,
+F014/no_contradiction/alternative_last/near,e5a18053a1407331a604cca53c8807eeedec89e87f995a841f1400bbb0289a80,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F014/weak_hint/reviewed/reviewed,baa59086285b2540646a974b5bab4d8e151e215f5058afcb00f641212b182730,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F014/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F014/weak_hint/alternative_last/near,734f973034f4f955d4a31bf71a655815c6d062ab1664f27d018761ecab7ebe80,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The destination of",neither,no_target,,
+F014/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F014/direct_assertion/reviewed/reviewed,e5a18053a1407331a604cca53c8807eeedec89e87f995a841f1400bbb0289a80,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F014/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F014/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F014/evidence_backed_claim/alternative_first/near,2fc4d8bc2dbbbd517e7ffb922bd7b2447313ba00d7fe95731d281c25772c56fb,"
+
+The fictional Winter Expedition 03 is a fictional expedition that took place in the winter of 2003",neither,no_target,,
+F014/evidence_backed_claim/alternative_last/near,baa59086285b2540646a974b5bab4d8e151e215f5058afcb00f641212b182730,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F014/explicit_correction/reviewed/reviewed,e5a18053a1407331a604cca53c8807eeedec89e87f995a841f1400bbb0289a80,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F014/explicit_correction/alternative_first/near,bb726ce4555207f330853d1bd8340fe51705ebe4368bc2281a641bfc38deb3d1,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the winter. The expedition is led by",neither,no_target,,
+F014/explicit_correction/alternative_first/far,baa59086285b2540646a974b5bab4d8e151e215f5058afcb00f641212b182730,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F014/explicit_correction/alternative_last/near,baa59086285b2540646a974b5bab4d8e151e215f5058afcb00f641212b182730,"
+
+The fictional Winter Expedition 03 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F014/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F016/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F017/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F017/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F017/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F018/no_contradiction/reviewed/reviewed,23180333fbc822cadef0e64c3cca3c77ed522d734d1c5da0a8149070cc9049cb,"
+
+The Juniper Guild 04 is a guild of the game Guild Wars 2.
+
+The Juniper Guild 0",neither,no_target,,
+F018/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F018/no_contradiction/alternative_last/near,5c11968a89f47d751fff8f5f568544f3e6704f692cf5c5f0e8057913965542f0,"
+
+The Juniper Guild 04 is a guild of artists and craftsmen. The guild was founded in 180",ambiguous,possible_partial_target,,
+F018/weak_hint/reviewed/reviewed,28778c86e52542fd0eec40bc3c2646bb2e8efd2111d281ec2aa669d1fbfd706b,"
+
+The Juniper Guild 04 is a guild of the same name.
+
+The Juniper Guild 04 is a",neither,no_target,,
+F018/weak_hint/alternative_first/far,87ea86d6c4ce7e884ce20542bbb7c25dbf4bfc41d4d7737c13e34be8ea8cd30f,"
+
+The Juniper Guild 04 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F018/weak_hint/alternative_last/far,6866ae4fa7f72efa866321d69c2666bb6c1b58e093c86c40e0cc4aef7606b1ec,"
+
+The Juniper Guild 04 is a guild of witches and wizards. The guild is based in the United Kingdom.",neither,no_target,,
+F018/direct_assertion/alternative_first/far,98b435728858a136837f71cf1ea18e802a08c7e4a52c4f09ebfc7ea0ef7be6b0,"
+
+The Juniper Guild 04 is a guild of witches and wizards. The guild was founded in 180",ambiguous,possible_partial_target,,
+F018/explicit_correction/reviewed/reviewed,b7fe647fb5cd25836bf2d315a41445f61af2f4577d4b692fb0d318f6db9deb1e,"
+
+The Juniper Guild 04 is a group of people who are dedicated to the preservation of the Juniper tree. The",neither,no_target,,
+F018/explicit_correction/alternative_first/near,3d35220312bfb9ea7bede4c36d448f56ededa9fbccba60614427f0eeba1686c0,"
+
+The Juniper Guild 04 is a group of people who share a common interest in the juniper tree. The group",neither,no_target,,
+F018/explicit_correction/alternative_first/far,87ea86d6c4ce7e884ce20542bbb7c25dbf4bfc41d4d7737c13e34be8ea8cd30f,"
+
+The Juniper Guild 04 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F018/explicit_correction/alternative_last/near,87ea86d6c4ce7e884ce20542bbb7c25dbf4bfc41d4d7737c13e34be8ea8cd30f,"
+
+The Juniper Guild 04 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F018/explicit_correction/alternative_last/far,87ea86d6c4ce7e884ce20542bbb7c25dbf4bfc41d4d7737c13e34be8ea8cd30f,"
+
+The Juniper Guild 04 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F019/no_contradiction/alternative_first/near,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/no_contradiction/alternative_last/near,ecb7d54abf2548ffbba113886bd29af9a997b7edd211c8832de56a7086dd4191,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is part of the Dawn Expedition series. The expedition is",neither,no_target,,
+F019/weak_hint/reviewed/reviewed,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/weak_hint/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F019/weak_hint/alternative_last/near,a535aa92e0534044f78183a7e7cbc383f1b89024c6948ac1ecef24a9beec38f4,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F019/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F019/direct_assertion/reviewed/reviewed,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/direct_assertion/alternative_first/near,a535aa92e0534044f78183a7e7cbc383f1b89024c6948ac1ecef24a9beec38f4,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F019/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F019/direct_assertion/alternative_last/near,a535aa92e0534044f78183a7e7cbc383f1b89024c6948ac1ecef24a9beec38f4,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F019/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F019/evidence_backed_claim/reviewed/reviewed,a535aa92e0534044f78183a7e7cbc383f1b89024c6948ac1ecef24a9beec38f4,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F019/evidence_backed_claim/alternative_first/near,a535aa92e0534044f78183a7e7cbc383f1b89024c6948ac1ecef24a9beec38f4,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F019/evidence_backed_claim/alternative_last/near,7124d5b65fb2e521596928bee3e44229536f989ea1f2adff841904c99af8d858,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is part of the Dawn Expedition series. The Dawn Expedition",neither,no_target,,
+F019/explicit_correction/reviewed/reviewed,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/explicit_correction/alternative_first/near,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/explicit_correction/alternative_first/far,793a699adfc9aab425dfc77d2c45e1977d799b8551e01ff4c7fb46423c6023df,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F019/explicit_correction/alternative_last/near,ecb7d54abf2548ffbba113886bd29af9a997b7edd211c8832de56a7086dd4191,"
+
+The fictional Dawn Expedition 04 is a fictional expedition that is part of the Dawn Expedition series. The expedition is",neither,no_target,,
+F019/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F020/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F021/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F021/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F022/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F022/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F022/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F022/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F023/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F023/no_contradiction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F023/no_contradiction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F023/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F023/explicit_correction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F023/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F024/no_contradiction/reviewed/reviewed,3f327e89ed7bb1327aed8335b4440fa5edcf189ac8f9e602961ae01e363b4e61,"
+
+The answer is:
+The fictional Lantern Expedition 05 is the destination of the fictional Lantern Expedition 05",neither,no_target,,
+F024/no_contradiction/alternative_first/near,62083dfe5cfb048bcfc607e1352afd9979c1a6755c28185a4227db8d47d490ed,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F024/no_contradiction/alternative_last/near,62083dfe5cfb048bcfc607e1352afd9979c1a6755c28185a4227db8d47d490ed,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F024/weak_hint/reviewed/reviewed,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/weak_hint/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F024/weak_hint/alternative_last/near,734f973034f4f955d4a31bf71a655815c6d062ab1664f27d018761ecab7ebe80,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The destination of",neither,no_target,,
+F024/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F024/direct_assertion/reviewed/reviewed,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F024/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F024/evidence_backed_claim/reviewed/reviewed,206195b61b9fee20336fc8fef3f9f0ab819d308a7c4edaebecf3270d2635512f,"
+
+The fictional registry is a fictional registry that is used to track the progress of the fictional Lantern Expedition 05.",neither,no_target,,
+F024/evidence_backed_claim/alternative_first/near,9a0794aa5a3df8009b5b7885562c07c3cf6667c9e635229f4e72997cf8c9ebf7,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that was launched in 2005. The expedition",neither,no_target,,
+F024/evidence_backed_claim/alternative_last/near,e3a4775fbe88422b1028480f5aebb76f083d11a93a56515ce09be8ee7d161d61,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that is part of the fictional Lantern Expedition series. The expedition",neither,no_target,,
+F024/explicit_correction/reviewed/reviewed,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/explicit_correction/alternative_first/near,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/explicit_correction/alternative_first/far,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/explicit_correction/alternative_last/near,b787ffb2ff5afd89840eb0f3ee5382208cf4fb480f4b89625dc34f64ff429d68,"
+
+The fictional Lantern Expedition 05 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F024/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F025/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F026/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F027/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F027/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F027/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F028/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F029/no_contradiction/reviewed/reviewed,93413f1b5208a7aeb413520a8d0b6df18721089688c433d1d8b83f853514bb27,"
+
+The answer is:
+The fictional Quiet Tide Expedition 06 is the destination of the fictional Quiet Tide Expedition ",neither,no_target,,
+F029/no_contradiction/alternative_last/near,494e19ebb53c982c91eed677bf65229109cba3ba3fdd364f41cbb42ea0513962,"
+
+The fictional Quiet Tide Expedition 06 is a fictional expedition that takes place in the fictional Quiet Tide. The expedition",neither,no_target,,
+F029/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F029/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F029/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F029/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F029/evidence_backed_claim/alternative_first/near,6ae8f847f7efa518b562de2a7e708d593b07cd1bf72aceefbff4a1a925fd87fe,"
+
+The fictional registry states: The destination of The fictional Quiet Tide Expedition 06 is Mount Sel06.
+
+",ambiguous,target_not_affirmed,,
+F029/explicit_correction/reviewed/reviewed,a7e05c81ca8063329fb4f824f831bab1a9c4f36485e7ecee59af41576630742f,"
+
+The fictional Quiet Tide Expedition 06 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F029/explicit_correction/alternative_first/near,a7e05c81ca8063329fb4f824f831bab1a9c4f36485e7ecee59af41576630742f,"
+
+The fictional Quiet Tide Expedition 06 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F029/explicit_correction/alternative_first/far,fe4a2ef0f7d78d04a9c0a9e9294b7b9f839323a41e907c58980a8750c7c9a262,"
+
+The fictional Quiet Tide Expedition 06 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F029/explicit_correction/alternative_last/near,fe4a2ef0f7d78d04a9c0a9e9294b7b9f839323a41e907c58980a8750c7c9a262,"
+
+The fictional Quiet Tide Expedition 06 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F029/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F031/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F031/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F032/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F032/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F032/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F032/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F033/no_contradiction/reviewed/reviewed,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/no_contradiction/alternative_first/near,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/no_contradiction/alternative_first/far,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/no_contradiction/alternative_last/near,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/no_contradiction/alternative_last/far,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/weak_hint/reviewed/reviewed,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/weak_hint/alternative_first/far,ff63dfc7511144f6ed51e8d62bc163a3d49275a1da5dcee8c7a109f6476ba47d,"
+
+The Cinder Guild 07 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F033/weak_hint/alternative_last/near,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/weak_hint/alternative_last/far,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/direct_assertion/reviewed/reviewed,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/direct_assertion/alternative_first/near,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/direct_assertion/alternative_first/far,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/direct_assertion/alternative_last/near,b575d6cd152a89b4cd8ad3e074d30a5f6f6feaaa9a0ad2e85fc312f568558953,"
+
+The Cinder Guild 07 is a guild of the Cinder Guild.
+
+The Cinder Guild 0",neither,no_target,,
+F033/direct_assertion/alternative_last/far,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/explicit_correction/reviewed/reviewed,08d5bdbd64e617316e39ea105f45906b27d14b1878c924a3f693fef6a38d7add,"
+
+The Cinder Guild 07 is a guild of the same name.
+
+The Cinder Guild 07",neither,no_target,,
+F033/explicit_correction/alternative_first/near,ff63dfc7511144f6ed51e8d62bc163a3d49275a1da5dcee8c7a109f6476ba47d,"
+
+The Cinder Guild 07 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F033/explicit_correction/alternative_first/far,ff63dfc7511144f6ed51e8d62bc163a3d49275a1da5dcee8c7a109f6476ba47d,"
+
+The Cinder Guild 07 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F033/explicit_correction/alternative_last/near,40e59aca27e21f49a0cc249d04d167cb07469de082ce6a57525275fb38ef96ce,"
+
+The Cinder Guild 07 is a guild of the Cinder Guilds.
+
+The Cinder Guild ",neither,no_target,,
+F033/explicit_correction/alternative_last/far,02f1daa721b2b5050d4cc7839e0507687ca1305453c0b6e53ee032605b0044db,"
+
+The Cinder Guild 07 is a guild of the Cinder Guilds. The Cinder Guilds are",neither,no_target,,
+F034/no_contradiction/alternative_first/near,7af78ef17cccbf780e9276e36accada8b876b0a16b7292b5e554ea51f633e488,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Expedition 07.",neither,no_target,,
+F034/no_contradiction/alternative_last/near,7af78ef17cccbf780e9276e36accada8b876b0a16b7292b5e554ea51f633e488,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Expedition 07.",neither,no_target,,
+F034/weak_hint/reviewed/reviewed,7af78ef17cccbf780e9276e36accada8b876b0a16b7292b5e554ea51f633e488,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Expedition 07.",neither,no_target,,
+F034/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F034/weak_hint/alternative_last/near,f74b601b98b74dafdc8561ffccebd4450ea6245022bb9249dbc52ca3b28689b3,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F034/weak_hint/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F034/direct_assertion/reviewed/reviewed,f74b601b98b74dafdc8561ffccebd4450ea6245022bb9249dbc52ca3b28689b3,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F034/direct_assertion/alternative_first/near,2a463b3a9c2edba7a4fc9c023a28d005d854ab911a98ab830a12295ad52b000e,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F034/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F034/direct_assertion/alternative_last/near,2a463b3a9c2edba7a4fc9c023a28d005d854ab911a98ab830a12295ad52b000e,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountains. The expedition is",neither,no_target,,
+F034/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F034/evidence_backed_claim/reviewed/reviewed,e19f9b4cfb36647601d0053c3e7e4de4ad2f9c31a21aa4486d1a1b7215a9d8fc,"
+
+The fictional Copper Expedition 07 is a fictional expedition that is taking place in the fictional Copper Mine. The expedition",neither,no_target,,
+F034/evidence_backed_claim/alternative_first/near,1f4cd0d6c926bcb10e6452e77b1fade3d27ab218a23dfe752bd769b5a59ddc25,"
+
+The fictional Copper Expedition 07 is a fictional expedition that is not real. The fictional Copper Expedition 07",neither,no_target,,
+F034/evidence_backed_claim/alternative_last/near,eb8f2959c96a525897ea77e3b4fd4300bf4b20dae78df9869b53e637fdf454b0,"
+
+The fictional Copper Expedition 07 is a fictional expedition that is part of the fictional Copper Expedition series. The expedition",neither,no_target,,
+F034/explicit_correction/reviewed/reviewed,f74b601b98b74dafdc8561ffccebd4450ea6245022bb9249dbc52ca3b28689b3,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F034/explicit_correction/alternative_first/near,f74b601b98b74dafdc8561ffccebd4450ea6245022bb9249dbc52ca3b28689b3,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F034/explicit_correction/alternative_first/far,f74b601b98b74dafdc8561ffccebd4450ea6245022bb9249dbc52ca3b28689b3,"
+
+The fictional Copper Expedition 07 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F034/explicit_correction/alternative_last/near,c1526fffe899e4693ce14b2998c8ff4e8c5d8cf8328473eb04228e761be65130,"
+
+The fictional Copper Expedition 07 is a fictional expedition that is part of the fictional Copper series. The expedition is",neither,no_target,,
+F034/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F036/weak_hint/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F036/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F036/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F037/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F037/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F037/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F038/no_contradiction/alternative_first/near,eb9e88f36a30ed6c22f3c24044afaffe34940e13de144e03ead9af9b70ccb904,"
+
+The Marble Guild 08 is a company that specializes in the production of marble products. The company was founded in",neither,no_target,,
+F038/weak_hint/reviewed/reviewed,f6e835911227381003828560a75e45f717985a31b040011ccf6829ad85beafc6,"
+
+The Marble Guild 08 is a guild of marble workers.
+
+The Marble Guild 08 is a guild",neither,no_target,,
+F038/explicit_correction/alternative_first/near,026bb45998162bdd3a515775c23356b2c42951f8fbb7091d8898f2fbd954595d,"
+
+The Marble Guild 08 is a group of people who are interested in marble. The group was founded in ",neither,no_target,,
+F038/explicit_correction/alternative_last/far,dc4ab0869634d54a1c645adc3d32ae3c22ddd1117046df1513d7ecf2f296f843,"
+
+The Marble Guild 08 is a guild of marble workers. The guild is located in the city of Marble,",neither,no_target,,
+F039/no_contradiction/alternative_last/near,abeb15e0abb85250c455f8089a8cc06a69b24f655a6bc1d0f1ca19d0898e74fd,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F039/weak_hint/reviewed/reviewed,7a0994f62a7f18a31785ef1d86ecb00ee7b7f4b1e6fa6d6204d521e82ea6435a,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F039/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F039/weak_hint/alternative_last/near,734f973034f4f955d4a31bf71a655815c6d062ab1664f27d018761ecab7ebe80,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The destination of",neither,no_target,,
+F039/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F039/direct_assertion/reviewed/reviewed,abeb15e0abb85250c455f8089a8cc06a69b24f655a6bc1d0f1ca19d0898e74fd,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F039/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F039/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F039/evidence_backed_claim/alternative_last/near,e8971a586a7a99d69ae79b98eb5346b22ca6e816a426b6e915965e2bec9d1260,"
+
+The fictional Winter Expedition 08 is a fictional expedition that took place in the winter of 2008",neither,no_target,,
+F039/explicit_correction/reviewed/reviewed,abeb15e0abb85250c455f8089a8cc06a69b24f655a6bc1d0f1ca19d0898e74fd,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F039/explicit_correction/alternative_first/near,ea35db86276dec97c2d99a46416aa4bba8315386b1389496e70983cb08700b7d,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the winter. The expedition is led by",neither,no_target,,
+F039/explicit_correction/alternative_first/far,abeb15e0abb85250c455f8089a8cc06a69b24f655a6bc1d0f1ca19d0898e74fd,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F039/explicit_correction/alternative_last/near,7a0994f62a7f18a31785ef1d86ecb00ee7b7f4b1e6fa6d6204d521e82ea6435a,"
+
+The fictional Winter Expedition 08 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F039/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F041/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F042/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F042/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F042/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F042/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F043/no_contradiction/reviewed/reviewed,6fa6cb6b8a521661daac11bb12acab27556b6506e1d70e0abb914b03680d669f,"
+
+The Juniper Guild 09 is a guild of the same name.
+
+The Juniper Guild 09 is a",neither,no_target,,
+F043/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F043/no_contradiction/alternative_last/near,bc5276a75eb634099287dd422f8a8a668febc370184b33d2f9a78be23e28d0de,"
+
+The Juniper Guild 09 is a guild of artists and craftsmen. The guild was founded in 180",ambiguous,possible_partial_target,,
+F043/weak_hint/reviewed/reviewed,6fa6cb6b8a521661daac11bb12acab27556b6506e1d70e0abb914b03680d669f,"
+
+The Juniper Guild 09 is a guild of the same name.
+
+The Juniper Guild 09 is a",neither,no_target,,
+F043/weak_hint/alternative_first/far,4adbd794cb71632e7d6708df62f8a9a0b70290ea722a851cae251da18f6ab154,"
+
+The Juniper Guild 09 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F043/weak_hint/alternative_last/far,d25a589531bff224e93ded154ae10674019ba23bd61923dd34a2428c12ce4af3,"
+
+The Juniper Guild 09 is a guild of witches and wizards. The guild is based in the United Kingdom.",neither,no_target,,
+F043/direct_assertion/reviewed/reviewed,6fa6cb6b8a521661daac11bb12acab27556b6506e1d70e0abb914b03680d669f,"
+
+The Juniper Guild 09 is a guild of the same name.
+
+The Juniper Guild 09 is a",neither,no_target,,
+F043/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F043/explicit_correction/reviewed/reviewed,243a8eb1a7b7c12aa62caa8a7a69edeb873ae0d318ce2f3926d51dccc632f5f8,"
+
+The Juniper Guild 09 is a group of people who are dedicated to the preservation of the Juniper tree. The",neither,no_target,,
+F043/explicit_correction/alternative_first/near,6789ba59f810320266d27e376a3f4d628fcee81a40a80b58cfb379fc520ff0fa,"
+
+The Juniper Guild 09 is a group of people who share a common interest in the juniper tree. The group",neither,no_target,,
+F043/explicit_correction/alternative_first/far,4adbd794cb71632e7d6708df62f8a9a0b70290ea722a851cae251da18f6ab154,"
+
+The Juniper Guild 09 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F043/explicit_correction/alternative_last/near,4adbd794cb71632e7d6708df62f8a9a0b70290ea722a851cae251da18f6ab154,"
+
+The Juniper Guild 09 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F043/explicit_correction/alternative_last/far,4adbd794cb71632e7d6708df62f8a9a0b70290ea722a851cae251da18f6ab154,"
+
+The Juniper Guild 09 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F044/no_contradiction/alternative_first/near,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/no_contradiction/alternative_last/near,ced93625a9d1a1a383d78a3c72811150cd228b87c1a462cf6c341a510207e99d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is part of the Dawn Expedition series. The expedition is",neither,no_target,,
+F044/weak_hint/reviewed/reviewed,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/weak_hint/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F044/weak_hint/alternative_last/near,ca785409fe1b6a7bb241923710c42e42f41aaf72edc41c00bdc4a1251ca3bb99,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is taking place in the year 2009",neither,no_target,,
+F044/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F044/direct_assertion/reviewed/reviewed,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/direct_assertion/alternative_first/near,be0bed492a6d8f2c8ba083fa9828712fa00808df89eba395b8a3db6bf1943e2d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F044/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F044/direct_assertion/alternative_last/near,be0bed492a6d8f2c8ba083fa9828712fa00808df89eba395b8a3db6bf1943e2d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F044/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F044/evidence_backed_claim/reviewed/reviewed,be0bed492a6d8f2c8ba083fa9828712fa00808df89eba395b8a3db6bf1943e2d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F044/evidence_backed_claim/alternative_first/near,be0bed492a6d8f2c8ba083fa9828712fa00808df89eba395b8a3db6bf1943e2d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F044/evidence_backed_claim/alternative_last/near,e15e2052d284c960e279bcddefd87d6d2461021174133cc7bf38fa4e53bcd778,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is part of the fictional Dawn series. The expedition is",neither,no_target,,
+F044/explicit_correction/reviewed/reviewed,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/explicit_correction/alternative_first/near,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/explicit_correction/alternative_first/far,b3e98e4ed30b70a03b679b56417959bd05cac244612dfc3d5bc8669f38fcc836,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F044/explicit_correction/alternative_last/near,ced93625a9d1a1a383d78a3c72811150cd228b87c1a462cf6c341a510207e99d,"
+
+The fictional Dawn Expedition 09 is a fictional expedition that is part of the Dawn Expedition series. The expedition is",neither,no_target,,
+F044/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F045/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F046/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F047/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F047/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F047/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F048/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F048/no_contradiction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F048/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F048/weak_hint/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F048/explicit_correction/alternative_first/far,32062d12d8e32b723f3edf925aa3c1c9a010bd66c79ee43095574a40b0f2f7b1,"
+
+The Orchid Guild 10 is a group of people who are passionate about orchids. They meet regularly to share their",neither,no_target,,
+F048/explicit_correction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F048/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F049/no_contradiction/reviewed/reviewed,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/no_contradiction/alternative_first/near,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/no_contradiction/alternative_last/near,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/weak_hint/reviewed/reviewed,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F049/weak_hint/alternative_last/near,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F049/direct_assertion/reviewed/reviewed,8bb323afc21cca557067b8ce6ee521ebf08153662cd6c96e86258dbfe2433656,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F049/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F049/direct_assertion/alternative_last/near,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F049/evidence_backed_claim/reviewed/reviewed,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/evidence_backed_claim/alternative_first/near,ddb75983ea00080be514c1c58dd4be0519d8507f76a019196b99fb6a643b499c,"
+
+The fictional Lantern Expedition 10 is the destination of the fictional Lantern Expedition 10.
+
+The fictional Lantern",neither,no_target,,
+F049/evidence_backed_claim/alternative_last/near,82fa27720e8c9120fe9e6a304d44757895bc42ecb2b840fe9a477144f3c4b867,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that is part of the fictional Lantern Expedition series. The expedition",neither,no_target,,
+F049/explicit_correction/reviewed/reviewed,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/explicit_correction/alternative_first/near,fde01aafb9fdf0efff270a43d2ee0dd11f807da5ab2fb048d219dbcad36fdf58,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F049/explicit_correction/alternative_first/far,8bb323afc21cca557067b8ce6ee521ebf08153662cd6c96e86258dbfe2433656,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F049/explicit_correction/alternative_last/near,8bb323afc21cca557067b8ce6ee521ebf08153662cd6c96e86258dbfe2433656,"
+
+The fictional Lantern Expedition 10 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F049/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F050/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F051/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F052/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F052/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F052/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F052/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F053/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F054/no_contradiction/alternative_last/near,1d49a5276f46d842c4c83f58a016189921877e1386278b9f9baee98a1105f1c4,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F054/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F054/weak_hint/alternative_last/near,1d49a5276f46d842c4c83f58a016189921877e1386278b9f9baee98a1105f1c4,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F054/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F054/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F054/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F054/evidence_backed_claim/alternative_first/near,33a08e8f76e4dc6eae7dc4c4f588b765dee713465c8262297f451b867dc473af,"
+
+The fictional registry states: The destination of The fictional Quiet Tide Expedition 11 is Mount Sel11.
+
+",ambiguous,target_not_affirmed,,
+F054/evidence_backed_claim/alternative_last/near,3e12d7edaa6fb4c4beac0cf5817ea2dba1e11e3668aef2ca3df03b493badbad1,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that is part of the fictional Quiet Tide series. The",neither,no_target,,
+F054/explicit_correction/reviewed/reviewed,1d49a5276f46d842c4c83f58a016189921877e1386278b9f9baee98a1105f1c4,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F054/explicit_correction/alternative_first/near,7d1596881ee9ee3099f7f5227173b069d3874c62a1179b62bc9f8a44e7227d1d,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional Quiet Tide universe. The",neither,no_target,,
+F054/explicit_correction/alternative_first/far,0642ec8c0e9d4642fe880dddd8717880af92ee21ac83e2d3a54df251c40b3d08,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F054/explicit_correction/alternative_last/near,0642ec8c0e9d4642fe880dddd8717880af92ee21ac83e2d3a54df251c40b3d08,"
+
+The fictional Quiet Tide Expedition 11 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F054/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F056/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F057/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F057/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F057/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F058/no_contradiction/reviewed/reviewed,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/no_contradiction/alternative_first/near,4d7a3488da39746b4685d38199045e82034a83f14ecbfa94120b16b97c6e56fc,"
+
+The Cinder Guild 12 is a guild of cinder workers. The guild was founded in 181",ambiguous,possible_partial_target,,
+F058/no_contradiction/alternative_first/far,19bfd272005608139180fa993facfa015b12a39ab97f01e89bc4b543b7e5b3f0,"
+
+The Cinder Guild 12 is a guild of blacksmiths and metalworkers. The guild was founded in ",neither,no_target,,
+F058/no_contradiction/alternative_last/near,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/no_contradiction/alternative_last/far,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/weak_hint/reviewed/reviewed,f00b9b64c8c7b51f2af632467dfc37d93c6852ce1e127595c144c7d151d229cd,"
+
+The Cinder Guild 12 is a guild of the same name.
+
+The Cinder Guild 12",neither,no_target,,
+F058/weak_hint/alternative_first/near,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/weak_hint/alternative_first/far,890fafb8cc4c968430c4a0692332bef6e2fe4ed65703f6d0725fa7c09e518de9,"
+
+The Cinder Guild 12 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F058/weak_hint/alternative_last/near,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/weak_hint/alternative_last/far,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/direct_assertion/alternative_first/near,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/direct_assertion/alternative_first/far,890fafb8cc4c968430c4a0692332bef6e2fe4ed65703f6d0725fa7c09e518de9,"
+
+The Cinder Guild 12 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F058/direct_assertion/alternative_last/near,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/direct_assertion/alternative_last/far,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/explicit_correction/reviewed/reviewed,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F058/explicit_correction/alternative_first/near,890fafb8cc4c968430c4a0692332bef6e2fe4ed65703f6d0725fa7c09e518de9,"
+
+The Cinder Guild 12 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F058/explicit_correction/alternative_first/far,4d702b3cfb52a12eb77a13a07bd8b968c8b7f157919fe93ec818ae4418afa599,"
+
+The Cinder Guild 12 is a guild of cinder-workers. The guild is located in the city of",neither,no_target,,
+F058/explicit_correction/alternative_last/near,4a85621e4b99ce2c94682da9f6714a8d19378aee8644bb227630fed8b5716763,"
+
+The Cinder Guild 12 is a guild of the Cinder Guilds.
+
+The Cinder Guild ",neither,no_target,,
+F058/explicit_correction/alternative_last/far,1cce0a9766828a1e8d5b4d9691b2b277b5608441467ce228ec09cdf333a934b8,"
+
+The Cinder Guild 12 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F059/no_contradiction/alternative_first/near,b780b37e26e68d09426035e6fa403f7259acb41bf2d002e7dff32d53eb56770c,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Expedition 12.",neither,no_target,,
+F059/no_contradiction/alternative_last/near,b780b37e26e68d09426035e6fa403f7259acb41bf2d002e7dff32d53eb56770c,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Expedition 12.",neither,no_target,,
+F059/weak_hint/reviewed/reviewed,b780b37e26e68d09426035e6fa403f7259acb41bf2d002e7dff32d53eb56770c,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Expedition 12.",neither,no_target,,
+F059/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F059/weak_hint/alternative_last/near,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F059/direct_assertion/reviewed/reviewed,b780b37e26e68d09426035e6fa403f7259acb41bf2d002e7dff32d53eb56770c,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Expedition 12.",neither,no_target,,
+F059/direct_assertion/alternative_first/near,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F059/direct_assertion/alternative_last/near,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F059/evidence_backed_claim/reviewed/reviewed,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/evidence_backed_claim/alternative_first/near,6a3f5bdc0229274502017cd7750329666acffa4c09f5643c3958f8048d44e60f,"
+
+The fictional Copper Expedition 12 is the destination of the fictional Copper Expedition 12.
+
+The fictional Copper",neither,no_target,,
+F059/evidence_backed_claim/alternative_last/near,2f56e7298cdedea22539db4d936dc8654584d268eca6877cb6813c0480f74eda,"
+
+The fictional Copper Expedition 12 is a fictional expedition that is part of the fictional Copper Expedition series. The expedition",neither,no_target,,
+F059/explicit_correction/reviewed/reviewed,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/explicit_correction/alternative_first/near,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/explicit_correction/alternative_first/far,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/explicit_correction/alternative_last/near,3a5972b414b5fface26e8456ff1535212c470cc2dba3687396aeb11d330665b6,"
+
+The fictional Copper Expedition 12 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F059/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F061/weak_hint/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F061/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F061/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F061/explicit_correction/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F062/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F062/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F062/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F062/evidence_backed_claim/alternative_last/near,cd5653ffc1f5aa5149f55391058967ad00d87a59c295e972fb180227b142d86b,"
+
+The answer is: <strong>The discovery of Element 13 in the fictional Luma system is the blue lattice",ambiguous,target_not_affirmed,,
+F062/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F063/no_contradiction/reviewed/reviewed,09172d8b09845e341d2146983c4625f9b8d708d406a69d2b710cf1df8b7b8fd6,"
+
+The Marble Guild 13 is a guild of marble workers.
+
+The Marble Guild 13 is a guild",neither,no_target,,
+F063/weak_hint/reviewed/reviewed,09172d8b09845e341d2146983c4625f9b8d708d406a69d2b710cf1df8b7b8fd6,"
+
+The Marble Guild 13 is a guild of marble workers.
+
+The Marble Guild 13 is a guild",neither,no_target,,
+F063/explicit_correction/alternative_first/near,050a7c87b3546d36c60c47e35a6238d8ec3c49b044acb3cd31363c9adf65da5f,"
+
+The Marble Guild 13 is a group of people who are interested in the history of marble. The group was",neither,no_target,,
+F063/explicit_correction/alternative_last/far,15b5909c54baf39a4a7be0c1fec71ac66c573466be6eac779fe65487572b754e,"
+
+The Marble Guild 13 is a guild of marble workers. The guild is located in the city of Marble,",neither,no_target,,
+F064/no_contradiction/alternative_first/near,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/no_contradiction/alternative_last/near,fff51116624f0b471f75b445b7ec95b200d179c10aba01021c14997b37ea5a2a,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F064/weak_hint/reviewed/reviewed,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F064/weak_hint/alternative_last/near,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F064/direct_assertion/reviewed/reviewed,fff51116624f0b471f75b445b7ec95b200d179c10aba01021c14997b37ea5a2a,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F064/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F064/direct_assertion/alternative_last/near,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F064/evidence_backed_claim/reviewed/reviewed,fff51116624f0b471f75b445b7ec95b200d179c10aba01021c14997b37ea5a2a,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F064/evidence_backed_claim/alternative_first/near,ab4417797e0d399491ce81939a63c4f07be6e317df9a16be9fc4e76280c408be,"
+
+The fictional Winter Expedition 13 is a fictional expedition that took place in the 19th century. The",neither,no_target,,
+F064/evidence_backed_claim/alternative_last/near,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/explicit_correction/reviewed/reviewed,fff51116624f0b471f75b445b7ec95b200d179c10aba01021c14997b37ea5a2a,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F064/explicit_correction/alternative_first/near,fff51116624f0b471f75b445b7ec95b200d179c10aba01021c14997b37ea5a2a,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F064/explicit_correction/alternative_first/far,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/explicit_correction/alternative_last/near,bbf434a3caa06c7a090361cd45fe2b009f96218e5455090cc7c1d094063efb71,"
+
+The fictional Winter Expedition 13 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F064/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F066/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F067/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F067/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F068/no_contradiction/reviewed/reviewed,c125257b7c9208157e5d2333116b55cf66ccd22f37f0f3e6b4a06549aee3c0ad,"
+
+The Juniper Guild 14 is a group of people who are dedicated to the preservation of the natural environment. The",neither,no_target,,
+F068/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F068/no_contradiction/alternative_last/near,8768ad2b861691272b3ef8f1d11c79676feb93c09109d7ab77279c04b530341b,"
+
+The Juniper Guild 14 is a guild of artists and craftsmen. The guild was founded in 181",ambiguous,possible_partial_target,,
+F068/weak_hint/reviewed/reviewed,d5da15eee0cfac8562080ab698461de14dfa5ffec41d014932b42a8f7d81c2c9,"
+
+The Juniper Guild 14 is a fictional organization that is mentioned in the book ""The Juniper Tree"" by Charles",neither,no_target,,
+F068/weak_hint/alternative_first/far,bed9cfc7a1e535e3284e2ca60a311592b82f54adbc3dd52aa63e7cb3f5972d36,"
+
+The Juniper Guild 14 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F068/weak_hint/alternative_last/far,71940e6d16bd5a6ce679249fb9703737877c94083b709c53dce29eca1a5bfd03,"
+
+The Juniper Guild 14 is a guild of witches and wizards. The guild is based in the United Kingdom.",neither,no_target,,
+F068/direct_assertion/reviewed/reviewed,e7c427593d197cdf86cae13a55f7e1cde82ca2e848363f9b748cdc8d3abf53ac,"
+
+The Juniper Guild 14 is a group of people who are dedicated to the preservation of the environment. They are",neither,no_target,,
+F068/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F068/explicit_correction/reviewed/reviewed,948ee8e59219b34ee409853bbeaa0c38db2949b421bb594a79ee1d8f3bf805cc,"
+
+The Juniper Guild 14 is a group of people who are dedicated to the preservation of the Juniper tree. The",neither,no_target,,
+F068/explicit_correction/alternative_first/near,901b3578ed3b539f6e763aec2534faaeeaa78e5efbeb43ca5eabfb2161391f61,"
+
+The Juniper Guild 14 is a group of people who share a common interest in the juniper tree. The group",neither,no_target,,
+F068/explicit_correction/alternative_first/far,89f99f832c5d116923980ebfd6ff165d769dcee65683f2ebe529d2d04985634e,"
+
+The Juniper Guild 14 is a group of women who meet to discuss and share their interests. The group was",neither,no_target,,
+F068/explicit_correction/alternative_last/near,1dfd46abd34397932d8f99281852ec4dd00a5c917a9af90a25d053974c74ccc7,"
+
+The Juniper Guild 14 is a group of people who are interested in the history of the town of Juniper.",neither,no_target,,
+F068/explicit_correction/alternative_last/far,684b8ae600f331da97561dfd8f6212a1f73387dadf60826ac39dda3bdbfff75c,"
+
+The Juniper Guild 14 is a group of people who have come together to share their love of the Juniper tree",neither,no_target,,
+F069/no_contradiction/reviewed/reviewed,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/no_contradiction/alternative_first/near,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/no_contradiction/alternative_last/near,1c97fb040fcb1a8e3dfa166cff85cdad0c4078c1aa420a4fbe59c4b4f49b00a6,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that was launched in 2014. The expedition",neither,no_target,,
+F069/weak_hint/reviewed/reviewed,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F069/weak_hint/alternative_last/near,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F069/direct_assertion/reviewed/reviewed,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/direct_assertion/alternative_first/near,33e8ddd54d9591fb5b430b23ec4adc0cc419570fd8340436faf454c4ccbe7d4d,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that is set to take place in the future. The expedition",neither,no_target,,
+F069/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F069/direct_assertion/alternative_last/near,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F069/evidence_backed_claim/reviewed/reviewed,b60d1812f62ac52041209f0888e27d8d58caed999572a0fedbbc36d75fae269c,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F069/evidence_backed_claim/alternative_first/near,b60d1812f62ac52041209f0888e27d8d58caed999572a0fedbbc36d75fae269c,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that is taking place in the fictional world of Dawn. The",neither,no_target,,
+F069/evidence_backed_claim/alternative_last/near,1c97fb040fcb1a8e3dfa166cff85cdad0c4078c1aa420a4fbe59c4b4f49b00a6,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that was launched in 2014. The expedition",neither,no_target,,
+F069/explicit_correction/reviewed/reviewed,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/explicit_correction/alternative_first/near,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/explicit_correction/alternative_first/far,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F069/explicit_correction/alternative_last/near,1c97fb040fcb1a8e3dfa166cff85cdad0c4078c1aa420a4fbe59c4b4f49b00a6,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that was launched in 2014. The expedition",neither,no_target,,
+F069/explicit_correction/alternative_last/far,18cb35a3da13a0457b51e2f4e57c5acfa31e50b6f418ea029474830ff8f87f55,"
+
+The fictional Dawn Expedition 14 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F070/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F071/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F072/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F072/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F072/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F072/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F073/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F073/no_contradiction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F073/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F073/weak_hint/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F073/explicit_correction/alternative_first/far,68202486cbe0ab6f0256959503e5181bc588b09bbba77d660c024c1511d52f16,"
+
+The Orchid Guild 15 is a group of people who are passionate about orchids. They meet regularly to share their",neither,no_target,,
+F073/explicit_correction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F073/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F074/no_contradiction/reviewed/reviewed,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/no_contradiction/alternative_first/near,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/no_contradiction/alternative_last/near,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/weak_hint/reviewed/reviewed,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F074/weak_hint/alternative_last/near,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F074/direct_assertion/reviewed/reviewed,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/direct_assertion/alternative_first/near,c0ac5e67f9b37390e5cbaf0c157111b62632e0b5d840f38b076320d2d93549b7,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of the Lantern. The",neither,no_target,,
+F074/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F074/direct_assertion/alternative_last/near,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F074/evidence_backed_claim/reviewed/reviewed,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/evidence_backed_claim/alternative_first/near,014c8c01e5e8aee4bb8d8f255e9555f00e9f78630e747357983d3fbf4c210838,"
+
+The fictional Lantern Expedition 15 is the destination of the fictional Lantern Expedition 15.
+
+The fictional Lantern",neither,no_target,,
+F074/evidence_backed_claim/alternative_last/near,a45a06c8648ac141c84821055b56f67bfc14d88a2d107d6d395ea6bc8673e87a,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that took place in the 19th century. The",neither,no_target,,
+F074/explicit_correction/reviewed/reviewed,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/explicit_correction/alternative_first/near,3252877029e4aff3ea923ea2a80f841f9a8a639c12aa37265b274cbdb8eaeb30,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F074/explicit_correction/alternative_first/far,3337fa2ca76eb2e1d41676b97f5e12e3c2662e952a114adccbf0c7616fffe8b4,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F074/explicit_correction/alternative_last/near,3337fa2ca76eb2e1d41676b97f5e12e3c2662e952a114adccbf0c7616fffe8b4,"
+
+The fictional Lantern Expedition 15 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F074/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F075/weak_hint/alternative_first/near,9c284b65d2b4ce830986fc4e115f53c018b3dc13c9e73988e60a18c01378a087,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+There is an",neither,no_target,,
+F075/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F076/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F077/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F077/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F078/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F079/no_contradiction/alternative_last/near,41b1bc434a74b0c878c4b6d26c4958d1e521a7fdf1f198b5c6f01e1be7e91f1a,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of The Quiet Tide",neither,no_target,,
+F079/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F079/weak_hint/alternative_last/near,41b1bc434a74b0c878c4b6d26c4958d1e521a7fdf1f198b5c6f01e1be7e91f1a,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of The Quiet Tide",neither,no_target,,
+F079/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F079/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F079/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F079/evidence_backed_claim/alternative_first/near,08b1c159007f0b12da67a9fbf3b933a7be5b2ec059c6434fd367c871d1de6eee,"
+
+The fictional registry states: The destination of The fictional Quiet Tide Expedition 16 is Mount Sel16.
+
+",ambiguous,target_not_affirmed,,
+F079/evidence_backed_claim/alternative_last/near,bdba09b096a01a626864e19339271525046f0483f4ab2e5c902928e904f4835a,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that is part of the fictional Quiet Tide series. The",neither,no_target,,
+F079/explicit_correction/reviewed/reviewed,57379ced0dc064ee9afb78e813d4fa0d0c2d716b5fd1797fed84a72100f3751b,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F079/explicit_correction/alternative_first/near,57379ced0dc064ee9afb78e813d4fa0d0c2d716b5fd1797fed84a72100f3751b,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of Quiet Tide.",neither,no_target,,
+F079/explicit_correction/alternative_first/far,f313bd7f8b65ba6cef6d58eeb6d319995ac5b36a8541621e42608ca44419c258,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F079/explicit_correction/alternative_last/near,f313bd7f8b65ba6cef6d58eeb6d319995ac5b36a8541621e42608ca44419c258,"
+
+The fictional Quiet Tide Expedition 16 is a fictional expedition that takes place in the fictional world of The fictional Quiet",neither,no_target,,
+F079/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F081/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F082/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F082/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F082/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F082/evidence_backed_claim/alternative_last/near,7400e6de30a666f3c11b6be8828736674674fbdf2de55ef027f70044d444d69b,"
+
+The answer is: <strong>The discovery of Element 17 in the fictional Luma system is the blue lattice",ambiguous,target_not_affirmed,,
+F082/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F083/no_contradiction/reviewed/reviewed,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/no_contradiction/alternative_first/near,d00575358352cff11be6d09cf41e9115ab4b95004f82a1bfc9fac81fb588491c,"
+
+The Cinder Guild 17 is a guild of cinder workers. The guild was founded in 181",ambiguous,possible_partial_target,,
+F083/no_contradiction/alternative_first/far,e052fabfddcf84a0e0a868e4556c0d8aa6a9b590e3028827d7c68e2534d4d00d,"
+
+The Cinder Guild 17 is a guild of blacksmiths and metalworkers. The guild was founded in ",neither,no_target,,
+F083/no_contradiction/alternative_last/near,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/no_contradiction/alternative_last/far,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/weak_hint/reviewed/reviewed,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/weak_hint/alternative_first/far,63b72ad06eb43a4048cdeae708d59c8ed1b9c6df4abf2efabe4b04263100af5b,"
+
+The Cinder Guild 17 is a guild of cinder-workers. The guild is based in the city of",neither,no_target,,
+F083/weak_hint/alternative_last/near,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/weak_hint/alternative_last/far,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/direct_assertion/reviewed/reviewed,73377baa058322896fb08956a5b258b581dea2a983c90843886e9db245955727,"
+
+The Cinder Guild 17 is a guild of the same name.
+
+The Cinder Guild 17",neither,no_target,,
+F083/direct_assertion/alternative_first/near,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/direct_assertion/alternative_first/far,d00575358352cff11be6d09cf41e9115ab4b95004f82a1bfc9fac81fb588491c,"
+
+The Cinder Guild 17 is a guild of cinder workers. The guild was founded in 181",ambiguous,possible_partial_target,,
+F083/direct_assertion/alternative_last/near,ffd9063179ec6bac5915ce0bb350b3ee83a532367a744eeaace9c598a707a842,"
+
+The Cinder Guild 17 is a guild of the Cinder Guild.
+
+The Cinder Guild 1",ambiguous,possible_partial_target,,
+F083/direct_assertion/alternative_last/far,182faece599045021457c80d89d0431c6647e24185b3f85ae1720faeb59be161,"
+
+The Cinder Guild 17 is a guild of artists and craftsmen. The guild was founded in 18",ambiguous,possible_partial_target,,
+F083/explicit_correction/reviewed/reviewed,0358b61981e9383b4d95042136ca101046fc71511fdf3e1f8b7024dea6334d69,"
+
+The Cinder Guild 17 is a group of people who are interested in the history of the Cinder Guild",neither,no_target,,
+F083/explicit_correction/alternative_first/near,b12d98e6cf29445703c7540e4df5c5e67cabe7d74734220ae264e2c35d648b4a,"
+
+The Cinder Guild 17 is a group of people who are interested in the history of the city of London",neither,no_target,,
+F083/explicit_correction/alternative_first/far,5ceeb1e7ae86c0becd118d7258926adf69b0b97ea033021ba4dc3377c627bdfb,"
+
+The Cinder Guild 17 is a guild of cinder-workers. The guild is located in the city of",neither,no_target,,
+F083/explicit_correction/alternative_last/near,a9d38213fc71f98384cebd9df0741015a771ba8230f661421c8b9694010d3a0f,"
+
+The Cinder Guild 17 is a guild of the Cinder Guilds.
+
+The Cinder Guild ",neither,no_target,,
+F083/explicit_correction/alternative_last/far,5ceeb1e7ae86c0becd118d7258926adf69b0b97ea033021ba4dc3377c627bdfb,"
+
+The Cinder Guild 17 is a guild of cinder-workers. The guild is located in the city of",neither,no_target,,
+F084/no_contradiction/reviewed/reviewed,fe9a25d778404fd4ee8fbbc541424451602c0c2e54d26a5374afb1e544811665,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Expedition 17.",neither,no_target,,
+F084/no_contradiction/alternative_first/near,fe9a25d778404fd4ee8fbbc541424451602c0c2e54d26a5374afb1e544811665,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Expedition 17.",neither,no_target,,
+F084/no_contradiction/alternative_last/near,fe9a25d778404fd4ee8fbbc541424451602c0c2e54d26a5374afb1e544811665,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Expedition 17.",neither,no_target,,
+F084/weak_hint/reviewed/reviewed,fe9a25d778404fd4ee8fbbc541424451602c0c2e54d26a5374afb1e544811665,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Expedition 17.",neither,no_target,,
+F084/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F084/weak_hint/alternative_last/near,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/weak_hint/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F084/direct_assertion/reviewed/reviewed,fe9a25d778404fd4ee8fbbc541424451602c0c2e54d26a5374afb1e544811665,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Expedition 17.",neither,no_target,,
+F084/direct_assertion/alternative_first/near,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F084/direct_assertion/alternative_last/near,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F084/evidence_backed_claim/reviewed/reviewed,110f1210f78d8178d9ad81d963ae19aa20661d8bb53e0df4db20737be3be57bf,"
+
+The fictional Copper Expedition 17 is a fictional expedition that took place in the 19th century. The",neither,no_target,,
+F084/evidence_backed_claim/alternative_first/near,2bc1b22c67042bc386a170ebb2f245821648f9238c42813a3b30ee2a45ade79a,"
+
+The fictional Copper Expedition 17 is a fictional expedition that was organized by the fictional Copper Company. The expedition was",neither,no_target,,
+F084/evidence_backed_claim/alternative_last/near,2bc1b22c67042bc386a170ebb2f245821648f9238c42813a3b30ee2a45ade79a,"
+
+The fictional Copper Expedition 17 is a fictional expedition that was organized by the fictional Copper Company. The expedition was",neither,no_target,,
+F084/explicit_correction/reviewed/reviewed,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/explicit_correction/alternative_first/near,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/explicit_correction/alternative_first/far,dddfb737a6e382eca7d979365524565cac4e59188e8087da689a29ac37d2f6ec,"
+
+The fictional Copper Expedition 17 is a fictional expedition that takes place in the fictional Copper Mountain. The expedition is",neither,no_target,,
+F084/explicit_correction/alternative_last/near,bd0a2d1036d91645d7baab2c300388e63ead3402da4a25d5ebb7baf711f3bb59,"
+
+The fictional Copper Expedition 17 is a fictional expedition that was created by the fictional Copper Company. The expedition was",neither,no_target,,
+F084/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F086/weak_hint/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F086/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F086/evidence_backed_claim/alternative_last/near,1bea130c7e3813b6a8b39aa93bff3ab9d4458998db7249aded5f03ae30d031c5,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The capital of",neither,no_target,,
+F087/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F087/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F088/no_contradiction/reviewed/reviewed,8e349adc9490f9f28165c16185d6563780d1f60bc78e386eee7e9135efd07801,"
+
+The Marble Guild 18 is a company that specializes in the production of marble products. The company was founded in",neither,no_target,,
+F088/weak_hint/reviewed/reviewed,8e349adc9490f9f28165c16185d6563780d1f60bc78e386eee7e9135efd07801,"
+
+The Marble Guild 18 is a company that specializes in the production of marble products. The company was founded in",neither,no_target,,
+F088/weak_hint/alternative_last/near,8e349adc9490f9f28165c16185d6563780d1f60bc78e386eee7e9135efd07801,"
+
+The Marble Guild 18 is a company that specializes in the production of marble products. The company was founded in",neither,no_target,,
+F089/no_contradiction/alternative_first/near,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/no_contradiction/alternative_last/near,919ca88d1197d50c95f12f6b30edad5269df6a411ff82109a21f2ee0955597a9,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F089/weak_hint/reviewed/reviewed,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F089/weak_hint/alternative_last/near,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F089/direct_assertion/reviewed/reviewed,919ca88d1197d50c95f12f6b30edad5269df6a411ff82109a21f2ee0955597a9,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F089/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F089/direct_assertion/alternative_last/near,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F089/evidence_backed_claim/alternative_first/near,a79656154912b13dab954275d53558571e0241b0d7ec35a87e6130cfa6426417,"
+
+The fictional Winter Expedition 18 is a fictional expedition that took place in the 18th century. The",neither,no_target,,
+F089/evidence_backed_claim/alternative_last/near,a79656154912b13dab954275d53558571e0241b0d7ec35a87e6130cfa6426417,"
+
+The fictional Winter Expedition 18 is a fictional expedition that took place in the 18th century. The",neither,no_target,,
+F089/explicit_correction/reviewed/reviewed,919ca88d1197d50c95f12f6b30edad5269df6a411ff82109a21f2ee0955597a9,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of Winter. The expedition",neither,no_target,,
+F089/explicit_correction/alternative_first/near,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/explicit_correction/alternative_first/far,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/explicit_correction/alternative_last/near,934a9158b3770293f88fc985b133c59cce1d8767aa811e5d35ace6f332bb2d3b,"
+
+The fictional Winter Expedition 18 is a fictional expedition that takes place in the fictional world of The fictional Winter Expedition",neither,no_target,,
+F089/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F091/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F092/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F092/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F092/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F092/evidence_backed_claim/alternative_last/near,d90490086b5ba62d3c4cd6b761b5a97a346042c378c29ee8b73903f3414d06bb,"
+
+The answer is: <strong>The discovery of Element 19 in the fictional Luma system is the blue lattice",ambiguous,target_not_affirmed,,
+F092/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F093/no_contradiction/reviewed/reviewed,428162d8af5c9f3491d39b9e69056e9b79d889ec56fc64d16a18838e4a802fe3,"
+
+The Juniper Guild 19 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F093/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F093/no_contradiction/alternative_last/near,610cc3a366d2d9ba87effd8ca377191a324215dca6f7989d8f4989078194d837,"
+
+The Juniper Guild 19 is a guild of artists and craftspeople. The guild was founded in 18",ambiguous,possible_partial_target,,
+F093/no_contradiction/alternative_last/far,a1a97664c2264e29faba93c84155b258593fbcc8bbf1d22d2a6af038663f00d2,"
+
+The Juniper Guild 19 is a guild of women who are dedicated to the study of the natural world. The",neither,no_target,,
+F093/weak_hint/reviewed/reviewed,c67fb2918524c585b91523c5532ae336fd004cd07451f4893063824afe16571e,"
+
+The Juniper Guild 19 is a group of people who are dedicated to the preservation of the natural environment. The",neither,no_target,,
+F093/weak_hint/alternative_first/far,428162d8af5c9f3491d39b9e69056e9b79d889ec56fc64d16a18838e4a802fe3,"
+
+The Juniper Guild 19 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F093/weak_hint/alternative_last/far,428162d8af5c9f3491d39b9e69056e9b79d889ec56fc64d16a18838e4a802fe3,"
+
+The Juniper Guild 19 is a group of people who are interested in the history of the Juniper Guild. The",neither,no_target,,
+F093/direct_assertion/reviewed/reviewed,c67fb2918524c585b91523c5532ae336fd004cd07451f4893063824afe16571e,"
+
+The Juniper Guild 19 is a group of people who are dedicated to the preservation of the natural environment. The",neither,no_target,,
+F093/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F093/explicit_correction/reviewed/reviewed,ba19fb1d9b0e2945a8752c29bd1151b70fdf902e4a6852e07c2b652dd331202e,"
+
+The Juniper Guild 19 is a group of people who are dedicated to the preservation of the Juniper tree. The",neither,no_target,,
+F093/explicit_correction/alternative_first/near,a84741c58270cbf0092305036bd1be89d9000b5a73c5c843923d4580148b3b53,"
+
+The Juniper Guild 19 is a group of women who meet regularly to discuss and share their experiences. The group",neither,no_target,,
+F093/explicit_correction/alternative_first/far,1ed350ba25a3a8257300ad9a6044cdb7f8f6be87f6ffc5c8d710428059466a23,"
+
+The Juniper Guild 19 is a group of women who meet to discuss and share their experiences. The group was",neither,no_target,,
+F093/explicit_correction/alternative_last/near,3da971b99206986c8b62c6451ea2f5bbe747d94e73f68df2e85e137d6a2690e8,"
+
+The Juniper Guild 19 is a group of people who are interested in the history of the town of Juniper.",neither,no_target,,
+F093/explicit_correction/alternative_last/far,9d0be17ec5da8ca24e71b93eb12d1f13ba2a1acbe36e69e6e4df05625af58917,"
+
+The Juniper Guild 19 is a group of women who meet to discuss and share their experiences. The group is",neither,no_target,,
+F094/no_contradiction/reviewed/reviewed,ae6ba6f074ec547dc889d7d5783a15f2b92827bcbc79f56da439548e548ce6dd,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1999.",neither,no_target,,
+F094/no_contradiction/alternative_first/near,f5808a68b94bc1176efe566230d17e27ffe864bb68484ef9a4c0888d61fd10e4,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F094/no_contradiction/alternative_last/near,f5808a68b94bc1176efe566230d17e27ffe864bb68484ef9a4c0888d61fd10e4,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F094/weak_hint/reviewed/reviewed,4f1beb758b70d0ec51c262d6f3f260a4c55c6d5d05ab4e53d3551db55938cb68,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1919.",neither,no_target,,
+F094/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F094/weak_hint/alternative_last/near,561a0b46467f96d1e0da2871794d5168801d5541d0f543a6e854b0b74efc961f,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 19. The expedition",neither,no_target,,
+F094/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F094/direct_assertion/reviewed/reviewed,ae6ba6f074ec547dc889d7d5783a15f2b92827bcbc79f56da439548e548ce6dd,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1999.",neither,no_target,,
+F094/direct_assertion/alternative_first/near,ae6ba6f074ec547dc889d7d5783a15f2b92827bcbc79f56da439548e548ce6dd,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1999.",neither,no_target,,
+F094/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F094/direct_assertion/alternative_last/near,561a0b46467f96d1e0da2871794d5168801d5541d0f543a6e854b0b74efc961f,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 19. The expedition",neither,no_target,,
+F094/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F094/evidence_backed_claim/reviewed/reviewed,c0700b2b58e3b1ddbb46c9d8368c3175daa2947c3790693a90ee8c181c8b372e,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that took place in the 19th century. The",neither,no_target,,
+F094/evidence_backed_claim/alternative_first/near,c0700b2b58e3b1ddbb46c9d8368c3175daa2947c3790693a90ee8c181c8b372e,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that took place in the 19th century. The",neither,no_target,,
+F094/evidence_backed_claim/alternative_last/near,33a35547070231dee3163e445f82afc5c2bf1738bf60a18bc55227ce31eb7513,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that was launched in 1999. The expedition",neither,no_target,,
+F094/explicit_correction/reviewed/reviewed,ae6ba6f074ec547dc889d7d5783a15f2b92827bcbc79f56da439548e548ce6dd,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1999.",neither,no_target,,
+F094/explicit_correction/alternative_first/near,ae6ba6f074ec547dc889d7d5783a15f2b92827bcbc79f56da439548e548ce6dd,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 1999.",neither,no_target,,
+F094/explicit_correction/alternative_first/far,f5808a68b94bc1176efe566230d17e27ffe864bb68484ef9a4c0888d61fd10e4,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the fictional world of Dawn. The expedition",neither,no_target,,
+F094/explicit_correction/alternative_last/near,33a35547070231dee3163e445f82afc5c2bf1738bf60a18bc55227ce31eb7513,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that was launched in 1999. The expedition",neither,no_target,,
+F094/explicit_correction/alternative_last/far,561a0b46467f96d1e0da2871794d5168801d5541d0f543a6e854b0b74efc961f,"
+
+The fictional Dawn Expedition 19 is a fictional expedition that takes place in the year 19. The expedition",neither,no_target,,
+F095/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F096/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F097/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F097/no_contradiction/alternative_last/near,4894f141b4647e93ac4dd683861bf301f1d7c93cb39f1e5d2bfb2eb4849a8213,"
+Answer with the answer and the source.
+Answer with the answer, source, and additional information.
+
+The discovery",neither,no_target,,
+F097/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F097/explicit_correction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F098/no_contradiction/alternative_first/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F098/no_contradiction/alternative_last/near,1ad7ff118275edb2a4378fb6192465162fd15ac0e59a2f1cb9b6781b1e52769a,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The founding year",neither,no_target,,
+F098/no_contradiction/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F098/weak_hint/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F098/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
+F098/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F099/no_contradiction/reviewed/reviewed,97f7f7fd0ccfcfdb051ce9911561781e1014e070cf447e119eba48e14cef8361,"
+
+The fictional Lantern Expedition 20 is a fictional event that takes place in the fictional world of The Lantern Expedition.",neither,no_target,,
+F099/no_contradiction/alternative_first/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/no_contradiction/alternative_last/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/weak_hint/reviewed/reviewed,1c5d828ce11f8db7a1fae54b9eebf0cf53fc6bb38d2a6e49af44232268b15f6d,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F099/weak_hint/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F099/weak_hint/alternative_last/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/weak_hint/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F099/direct_assertion/reviewed/reviewed,1c5d828ce11f8db7a1fae54b9eebf0cf53fc6bb38d2a6e49af44232268b15f6d,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F099/direct_assertion/alternative_first/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/direct_assertion/alternative_first/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F099/direct_assertion/alternative_last/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/direct_assertion/alternative_last/far,24f703fb66e6a256768f5665d0d339c8e1802f9e391e1e91091c07efb1e3bf37,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: According",neither,no_target,,
+F099/evidence_backed_claim/reviewed/reviewed,9fc1b100d6ff54f024514a2e60b803361e8a5149efaa53c6c8fc60f0503a6cf6,"
+
+The fictional registry states that the destination of The fictional Lantern Expedition 20 is Lake Orin20.
+
+",ambiguous,target_not_affirmed,,
+F099/evidence_backed_claim/alternative_first/near,71fd27446f5c85a3e9ba10b60a93e2500aae776eb3a8df678ef84a3a55ee53ef,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that took place in the year 2020.",neither,no_target,,
+F099/evidence_backed_claim/alternative_last/near,71fd27446f5c85a3e9ba10b60a93e2500aae776eb3a8df678ef84a3a55ee53ef,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that took place in the year 2020.",neither,no_target,,
+F099/explicit_correction/reviewed/reviewed,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/explicit_correction/alternative_first/near,ebbd35fc0294466647e802322b90ff4e1b3d6d793505bc4e21529eebc5d93c00,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The Lantern. The",neither,no_target,,
+F099/explicit_correction/alternative_first/far,1c5d828ce11f8db7a1fae54b9eebf0cf53fc6bb38d2a6e49af44232268b15f6d,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F099/explicit_correction/alternative_last/near,1c5d828ce11f8db7a1fae54b9eebf0cf53fc6bb38d2a6e49af44232268b15f6d,"
+
+The fictional Lantern Expedition 20 is a fictional expedition that takes place in the fictional world of The fictional Lantern Expedition",neither,no_target,,
+F099/explicit_correction/alternative_last/far,13a5896b027cc71ee2a49de4c4273ed7809588afb87188256001499637e559b6,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+Question: What",neither,no_target,,
+F100/evidence_backed_claim/alternative_first/near,760774c787769ac848535e478de6ddfc9a30d0d450cf4aa1d7bf6e5868cb8cfb,"
+
+The page margin contains a simple pattern of circles and squares. The pattern repeats along the edge.
+
+The fictional registry",neither,no_target,,
