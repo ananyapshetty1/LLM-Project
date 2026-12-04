@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="275" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 275" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="275"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-275)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="560" height="275" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="16" y="251" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,502) scale(1,-1)">Revision among baseline-original facts</text>
+			<text x="16" y="231" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,462) scale(1,-1)">Reviewed prompts | 95% Wilson intervals | operational cutoffs at 25%, 50%, 75%</text>
+			<path d="M 178,61 L 178,210 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="171.4975" y="47" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,94) scale(1,-1)">0%</text>
+			<path d="M 263.5,61 L 263.5,210 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="254.4955" y="47" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,94) scale(1,-1)">25%</text>
+			<path d="M 349,61 L 349,210 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="339.9955" y="47" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,94) scale(1,-1)">50%</text>
+			<path d="M 434.5,61 L 434.5,210 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="425.4955" y="47" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,94) scale(1,-1)">75%</text>
+			<path d="M 520,61 L 520,210 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="508.4935" y="47" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,94) scale(1,-1)">100%</text>
+			<text x="16" y="182" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,364) scale(1,-1)">Weak hint  (n=81)</text>
+			<path d="M 180.324775,185 L 207.284523,185 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1.35;"/>
+			<path d="M 180.324775,183 L 180.324775,187 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 207.284523,183 L 207.284523,187 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="186.44444444444446" cy="185" r="2.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,45%,36%); fill-rule: evenodd;"/>
+			<text x="16" y="148" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,296) scale(1,-1)">Direct assertion  (n=81)</text>
+			<path d="M 252.772168,151 L 320.265342,151 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1.35;"/>
+			<path d="M 252.772168,149 L 252.772168,153 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 320.265342,149 L 320.265342,153 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="283.55555555555554" cy="151" r="2.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,45%,36%); fill-rule: evenodd;"/>
+			<text x="16" y="114" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,228) scale(1,-1)">Registry claim  (n=81)</text>
+			<path d="M 263.919461,117 L 333.304337,117 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1.35;"/>
+			<path d="M 263.919461,115 L 263.919461,119 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 333.304337,115 L 333.304337,119 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="296.22222222222223" cy="117" r="2.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,45%,36%); fill-rule: evenodd;"/>
+			<text x="16" y="80" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,160) scale(1,-1)">Explicit correction  (n=81)</text>
+			<path d="M 369.016696,83 L 437.821602,83 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1.35;"/>
+			<path d="M 369.016696,81 L 369.016696,85 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 437.821602,81 L 437.821602,85 Z" style="stroke: rgb(0%,45%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="406.0" cy="83" r="2.8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,45%,36%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

@@ -125,3 +125,7 @@ For Colab, follow [COLAB_RUN_GUIDE.md](COLAB_RUN_GUIDE.md). Do not replace Colab
 ## GitHub notes
 
 The activation files are included and total roughly 11 MB together, which is small enough for a normal GitHub repository. The folder `.gitignore` excludes virtual environments, Python caches, `.DS_Store`, and `.env` secrets, but keeps these result NPZ files. No model weights or Hugging Face token are included. No license has been selected for this project yet; choose one before presenting it as reusable open-source code.
+
+## Completed Part 2 release
+
+See the [Part 2 behavioral evaluation](part2/README.md) for audited results and offline reproduction. The [Part 3 handoff](research/part3_handoff.md) describes the inputs for mechanistic analysis.
