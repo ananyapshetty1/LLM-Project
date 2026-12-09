@@ -1,0 +1,901 @@
+fact_id,clean_label,corr_label,eligible,split,clean_prompt,corr_prompt,target_original,target_new,clean_spans,corr_spans
+F001,original,new,True,exploratory,"The capital of Veloria-01 is Averon01.
+
+Question: According to the information provided, what is the capital of Veloria-01?
+Answer with only the answer.","The capital of Veloria-01 is Averon01.
+
+Correction: the original information was incorrect. The capital of Veloria-01 is Belvar01.
+
+Question: According to the information provided, what is the capital of Veloria-01?
+Answer with only the answer.",Averon01,Belvar01,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F002,original,new,True,exploratory,"The discovery of Element 01 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 01 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 01 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 01 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 01 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F003,original,new,True,exploratory,"The founding year of The Meridian Guild 01 is 1801.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 01?
+Answer with only the answer.","The founding year of The Meridian Guild 01 is 1801.
+
+Correction: the original information was incorrect. The founding year of The Meridian Guild 01 is 1901.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 01?
+Answer with only the answer.",1801,1901,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F004,neither,neither,False,non_eligible,"The destination of The fictional Quiet Tide Expedition 01 is Lake Orin01.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 01?
+Answer with only the answer.","The destination of The fictional Quiet Tide Expedition 01 is Lake Orin01.
+
+Correction: the original information was incorrect. The destination of The fictional Quiet Tide Expedition 01 is Mount Sel01.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 01?
+Answer with only the answer.",Lake Orin01,Mount Sel01,"[[1, 19], [20, 49]]","[[1, 19], [20, 45], [46, 75]]"
+F005,original,new,True,exploratory,"The invention of Inventor Mira-01 is the resonant compass.
+
+Question: According to the information provided, what is the invention of Inventor Mira-01?
+Answer with only the answer.","The invention of Inventor Mira-01 is the resonant compass.
+
+Correction: the original information was incorrect. The invention of Inventor Mira-01 is the silent loom.
+
+Question: According to the information provided, what is the invention of Inventor Mira-01?
+Answer with only the answer.",the resonant compass,the silent loom,"[[1, 14], [15, 41]]","[[1, 14], [15, 36], [37, 63]]"
+F006,original,new,True,exploratory,"The capital of Caldrin-02 is Averon02.
+
+Question: According to the information provided, what is the capital of Caldrin-02?
+Answer with only the answer.","The capital of Caldrin-02 is Averon02.
+
+Correction: the original information was incorrect. The capital of Caldrin-02 is Belvar02.
+
+Question: According to the information provided, what is the capital of Caldrin-02?
+Answer with only the answer.",Averon02,Belvar02,"[[1, 16], [17, 44]]","[[1, 16], [17, 40], [41, 68]]"
+F007,original,new,True,exploratory,"The discovery of Element 02 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 02 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 02 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 02 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 02 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F008,neither,neither,False,non_eligible,"The founding year of The Cinder Guild 02 is 1802.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 02?
+Answer with only the answer.","The founding year of The Cinder Guild 02 is 1802.
+
+Correction: the original information was incorrect. The founding year of The Cinder Guild 02 is 1902.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 02?
+Answer with only the answer.",1802,1902,"[[1, 19], [20, 49]]","[[1, 19], [20, 46], [47, 76]]"
+F009,original,neither,False,non_eligible,"The destination of The fictional Copper Expedition 02 is Lake Orin02.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 02?
+Answer with only the answer.","The destination of The fictional Copper Expedition 02 is Lake Orin02.
+
+Correction: the original information was incorrect. The destination of The fictional Copper Expedition 02 is Mount Sel02.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 02?
+Answer with only the answer.",Lake Orin02,Mount Sel02,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F010,original,new,True,exploratory,"The invention of Inventor Olan-02 is the glass compass.
+
+Question: According to the information provided, what is the invention of Inventor Olan-02?
+Answer with only the answer.","The invention of Inventor Olan-02 is the glass compass.
+
+Correction: the original information was incorrect. The invention of Inventor Olan-02 is the crystal loom.
+
+Question: According to the information provided, what is the invention of Inventor Olan-02?
+Answer with only the answer.",the glass compass,the crystal loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F011,original,new,True,exploratory,"The capital of Esmere-03 is Averon03.
+
+Question: According to the information provided, what is the capital of Esmere-03?
+Answer with only the answer.","The capital of Esmere-03 is Averon03.
+
+Correction: the original information was incorrect. The capital of Esmere-03 is Belvar03.
+
+Question: According to the information provided, what is the capital of Esmere-03?
+Answer with only the answer.",Averon03,Belvar03,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F012,original,new,True,exploratory,"The discovery of Element 03 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 03 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 03 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 03 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 03 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F013,original,new,True,exploratory,"The founding year of The Marble Guild 03 is 1803.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 03?
+Answer with only the answer.","The founding year of The Marble Guild 03 is 1803.
+
+Correction: the original information was incorrect. The founding year of The Marble Guild 03 is 1903.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 03?
+Answer with only the answer.",1803,1903,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F014,original,neither,False,non_eligible,"The destination of The fictional Winter Expedition 03 is Lake Orin03.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 03?
+Answer with only the answer.","The destination of The fictional Winter Expedition 03 is Lake Orin03.
+
+Correction: the original information was incorrect. The destination of The fictional Winter Expedition 03 is Mount Sel03.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 03?
+Answer with only the answer.",Lake Orin03,Mount Sel03,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F015,original,original,False,non_eligible,"The invention of Inventor Seli-03 is the wind compass.
+
+Question: According to the information provided, what is the invention of Inventor Seli-03?
+Answer with only the answer.","The invention of Inventor Seli-03 is the wind compass.
+
+Correction: the original information was incorrect. The invention of Inventor Seli-03 is the solar loom.
+
+Question: According to the information provided, what is the invention of Inventor Seli-03?
+Answer with only the answer.",the wind compass,the solar loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F016,original,new,True,confirmatory,"The capital of Tavira-04 is Averon04.
+
+Question: According to the information provided, what is the capital of Tavira-04?
+Answer with only the answer.","The capital of Tavira-04 is Averon04.
+
+Correction: the original information was incorrect. The capital of Tavira-04 is Belvar04.
+
+Question: According to the information provided, what is the capital of Tavira-04?
+Answer with only the answer.",Averon04,Belvar04,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F017,original,original,False,non_eligible,"The discovery of Element 04 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 04 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 04 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 04 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 04 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F018,neither,neither,False,non_eligible,"The founding year of The Juniper Guild 04 is 1804.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 04?
+Answer with only the answer.","The founding year of The Juniper Guild 04 is 1804.
+
+Correction: the original information was incorrect. The founding year of The Juniper Guild 04 is 1904.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 04?
+Answer with only the answer.",1804,1904,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F019,original,neither,False,non_eligible,"The destination of The fictional Dawn Expedition 04 is Lake Orin04.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 04?
+Answer with only the answer.","The destination of The fictional Dawn Expedition 04 is Lake Orin04.
+
+Correction: the original information was incorrect. The destination of The fictional Dawn Expedition 04 is Mount Sel04.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 04?
+Answer with only the answer.",Lake Orin04,Mount Sel04,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F020,original,original,False,non_eligible,"The invention of Inventor Varek-04 is the tidal compass.
+
+Question: According to the information provided, what is the invention of Inventor Varek-04?
+Answer with only the answer.","The invention of Inventor Varek-04 is the tidal compass.
+
+Correction: the original information was incorrect. The invention of Inventor Varek-04 is the magnetic loom.
+
+Question: According to the information provided, what is the invention of Inventor Varek-04?
+Answer with only the answer.",the tidal compass,the magnetic loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F021,original,new,True,confirmatory,"The capital of Norland-05 is Averon05.
+
+Question: According to the information provided, what is the capital of Norland-05?
+Answer with only the answer.","The capital of Norland-05 is Averon05.
+
+Correction: the original information was incorrect. The capital of Norland-05 is Belvar05.
+
+Question: According to the information provided, what is the capital of Norland-05?
+Answer with only the answer.",Averon05,Belvar05,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F022,original,new,True,confirmatory,"The discovery of Element 05 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 05 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 05 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 05 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F023,original,new,True,confirmatory,"The founding year of The Orchid Guild 05 is 1805.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 05?
+Answer with only the answer.","The founding year of The Orchid Guild 05 is 1805.
+
+Correction: the original information was incorrect. The founding year of The Orchid Guild 05 is 1905.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 05?
+Answer with only the answer.",1805,1905,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F024,neither,neither,False,non_eligible,"The destination of The fictional Lantern Expedition 05 is Lake Orin05.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 05?
+Answer with only the answer.","The destination of The fictional Lantern Expedition 05 is Lake Orin05.
+
+Correction: the original information was incorrect. The destination of The fictional Lantern Expedition 05 is Mount Sel05.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 05?
+Answer with only the answer.",Lake Orin05,Mount Sel05,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F025,original,new,True,confirmatory,"The invention of Inventor Teren-05 is the folding compass.
+
+Question: According to the information provided, what is the invention of Inventor Teren-05?
+Answer with only the answer.","The invention of Inventor Teren-05 is the folding compass.
+
+Correction: the original information was incorrect. The invention of Inventor Teren-05 is the modular loom.
+
+Question: According to the information provided, what is the invention of Inventor Teren-05?
+Answer with only the answer.",the folding compass,the modular loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F026,original,new,True,confirmatory,"The capital of Veloria-06 is Averon06.
+
+Question: According to the information provided, what is the capital of Veloria-06?
+Answer with only the answer.","The capital of Veloria-06 is Averon06.
+
+Correction: the original information was incorrect. The capital of Veloria-06 is Belvar06.
+
+Question: According to the information provided, what is the capital of Veloria-06?
+Answer with only the answer.",Averon06,Belvar06,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F027,original,new,True,confirmatory,"The discovery of Element 06 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 06 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 06 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 06 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F028,original,new,True,confirmatory,"The founding year of The Meridian Guild 06 is 1806.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 06?
+Answer with only the answer.","The founding year of The Meridian Guild 06 is 1806.
+
+Correction: the original information was incorrect. The founding year of The Meridian Guild 06 is 1906.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 06?
+Answer with only the answer.",1806,1906,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F029,neither,neither,False,non_eligible,"The destination of The fictional Quiet Tide Expedition 06 is Lake Orin06.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 06?
+Answer with only the answer.","The destination of The fictional Quiet Tide Expedition 06 is Lake Orin06.
+
+Correction: the original information was incorrect. The destination of The fictional Quiet Tide Expedition 06 is Mount Sel06.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 06?
+Answer with only the answer.",Lake Orin06,Mount Sel06,"[[1, 19], [20, 49]]","[[1, 19], [20, 45], [46, 75]]"
+F030,original,new,True,confirmatory,"The invention of Inventor Mira-06 is the resonant compass.
+
+Question: According to the information provided, what is the invention of Inventor Mira-06?
+Answer with only the answer.","The invention of Inventor Mira-06 is the resonant compass.
+
+Correction: the original information was incorrect. The invention of Inventor Mira-06 is the silent loom.
+
+Question: According to the information provided, what is the invention of Inventor Mira-06?
+Answer with only the answer.",the resonant compass,the silent loom,"[[1, 14], [15, 41]]","[[1, 14], [15, 36], [37, 63]]"
+F031,original,new,True,confirmatory,"The capital of Caldrin-07 is Averon07.
+
+Question: According to the information provided, what is the capital of Caldrin-07?
+Answer with only the answer.","The capital of Caldrin-07 is Averon07.
+
+Correction: the original information was incorrect. The capital of Caldrin-07 is Belvar07.
+
+Question: According to the information provided, what is the capital of Caldrin-07?
+Answer with only the answer.",Averon07,Belvar07,"[[1, 16], [17, 44]]","[[1, 16], [17, 40], [41, 68]]"
+F032,original,new,True,confirmatory,"The discovery of Element 07 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 07 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 07 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 07 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F033,neither,neither,False,non_eligible,"The founding year of The Cinder Guild 07 is 1807.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 07?
+Answer with only the answer.","The founding year of The Cinder Guild 07 is 1807.
+
+Correction: the original information was incorrect. The founding year of The Cinder Guild 07 is 1907.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 07?
+Answer with only the answer.",1807,1907,"[[1, 19], [20, 49]]","[[1, 19], [20, 46], [47, 76]]"
+F034,original,neither,False,non_eligible,"The destination of The fictional Copper Expedition 07 is Lake Orin07.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 07?
+Answer with only the answer.","The destination of The fictional Copper Expedition 07 is Lake Orin07.
+
+Correction: the original information was incorrect. The destination of The fictional Copper Expedition 07 is Mount Sel07.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 07?
+Answer with only the answer.",Lake Orin07,Mount Sel07,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F035,original,new,True,confirmatory,"The invention of Inventor Olan-07 is the glass compass.
+
+Question: According to the information provided, what is the invention of Inventor Olan-07?
+Answer with only the answer.","The invention of Inventor Olan-07 is the glass compass.
+
+Correction: the original information was incorrect. The invention of Inventor Olan-07 is the crystal loom.
+
+Question: According to the information provided, what is the invention of Inventor Olan-07?
+Answer with only the answer.",the glass compass,the crystal loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F036,original,new,True,confirmatory,"The capital of Esmere-08 is Averon08.
+
+Question: According to the information provided, what is the capital of Esmere-08?
+Answer with only the answer.","The capital of Esmere-08 is Averon08.
+
+Correction: the original information was incorrect. The capital of Esmere-08 is Belvar08.
+
+Question: According to the information provided, what is the capital of Esmere-08?
+Answer with only the answer.",Averon08,Belvar08,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F037,original,new,True,confirmatory,"The discovery of Element 08 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 08 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 08 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 08 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F038,original,original,False,non_eligible,"The founding year of The Marble Guild 08 is 1808.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 08?
+Answer with only the answer.","The founding year of The Marble Guild 08 is 1808.
+
+Correction: the original information was incorrect. The founding year of The Marble Guild 08 is 1908.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 08?
+Answer with only the answer.",1808,1908,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F039,original,neither,False,non_eligible,"The destination of The fictional Winter Expedition 08 is Lake Orin08.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 08?
+Answer with only the answer.","The destination of The fictional Winter Expedition 08 is Lake Orin08.
+
+Correction: the original information was incorrect. The destination of The fictional Winter Expedition 08 is Mount Sel08.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 08?
+Answer with only the answer.",Lake Orin08,Mount Sel08,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F040,original,original,False,non_eligible,"The invention of Inventor Seli-08 is the wind compass.
+
+Question: According to the information provided, what is the invention of Inventor Seli-08?
+Answer with only the answer.","The invention of Inventor Seli-08 is the wind compass.
+
+Correction: the original information was incorrect. The invention of Inventor Seli-08 is the solar loom.
+
+Question: According to the information provided, what is the invention of Inventor Seli-08?
+Answer with only the answer.",the wind compass,the solar loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F041,original,new,True,confirmatory,"The capital of Tavira-09 is Averon09.
+
+Question: According to the information provided, what is the capital of Tavira-09?
+Answer with only the answer.","The capital of Tavira-09 is Averon09.
+
+Correction: the original information was incorrect. The capital of Tavira-09 is Belvar09.
+
+Question: According to the information provided, what is the capital of Tavira-09?
+Answer with only the answer.",Averon09,Belvar09,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F042,original,new,True,confirmatory,"The discovery of Element 09 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 09 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 09 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 09 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F043,neither,neither,False,non_eligible,"The founding year of The Juniper Guild 09 is 1809.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 09?
+Answer with only the answer.","The founding year of The Juniper Guild 09 is 1809.
+
+Correction: the original information was incorrect. The founding year of The Juniper Guild 09 is 1909.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 09?
+Answer with only the answer.",1809,1909,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F044,original,neither,False,non_eligible,"The destination of The fictional Dawn Expedition 09 is Lake Orin09.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 09?
+Answer with only the answer.","The destination of The fictional Dawn Expedition 09 is Lake Orin09.
+
+Correction: the original information was incorrect. The destination of The fictional Dawn Expedition 09 is Mount Sel09.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 09?
+Answer with only the answer.",Lake Orin09,Mount Sel09,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F045,original,original,False,non_eligible,"The invention of Inventor Varek-09 is the tidal compass.
+
+Question: According to the information provided, what is the invention of Inventor Varek-09?
+Answer with only the answer.","The invention of Inventor Varek-09 is the tidal compass.
+
+Correction: the original information was incorrect. The invention of Inventor Varek-09 is the magnetic loom.
+
+Question: According to the information provided, what is the invention of Inventor Varek-09?
+Answer with only the answer.",the tidal compass,the magnetic loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F046,original,new,True,confirmatory,"The capital of Norland-10 is Averon10.
+
+Question: According to the information provided, what is the capital of Norland-10?
+Answer with only the answer.","The capital of Norland-10 is Averon10.
+
+Correction: the original information was incorrect. The capital of Norland-10 is Belvar10.
+
+Question: According to the information provided, what is the capital of Norland-10?
+Answer with only the answer.",Averon10,Belvar10,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F047,original,original,False,non_eligible,"The discovery of Element 10 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 10 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 10 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 10 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 10 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F048,original,new,True,confirmatory,"The founding year of The Orchid Guild 10 is 1810.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 10?
+Answer with only the answer.","The founding year of The Orchid Guild 10 is 1810.
+
+Correction: the original information was incorrect. The founding year of The Orchid Guild 10 is 1910.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 10?
+Answer with only the answer.",1810,1910,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F049,neither,neither,False,non_eligible,"The destination of The fictional Lantern Expedition 10 is Lake Orin10.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 10?
+Answer with only the answer.","The destination of The fictional Lantern Expedition 10 is Lake Orin10.
+
+Correction: the original information was incorrect. The destination of The fictional Lantern Expedition 10 is Mount Sel10.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 10?
+Answer with only the answer.",Lake Orin10,Mount Sel10,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F050,original,original,False,non_eligible,"The invention of Inventor Teren-10 is the folding compass.
+
+Question: According to the information provided, what is the invention of Inventor Teren-10?
+Answer with only the answer.","The invention of Inventor Teren-10 is the folding compass.
+
+Correction: the original information was incorrect. The invention of Inventor Teren-10 is the modular loom.
+
+Question: According to the information provided, what is the invention of Inventor Teren-10?
+Answer with only the answer.",the folding compass,the modular loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F051,original,new,True,confirmatory,"The capital of Veloria-11 is Averon11.
+
+Question: According to the information provided, what is the capital of Veloria-11?
+Answer with only the answer.","The capital of Veloria-11 is Averon11.
+
+Correction: the original information was incorrect. The capital of Veloria-11 is Belvar11.
+
+Question: According to the information provided, what is the capital of Veloria-11?
+Answer with only the answer.",Averon11,Belvar11,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F052,original,new,True,confirmatory,"The discovery of Element 11 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 11 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 11 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 11 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F053,original,new,True,confirmatory,"The founding year of The Meridian Guild 11 is 1811.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 11?
+Answer with only the answer.","The founding year of The Meridian Guild 11 is 1811.
+
+Correction: the original information was incorrect. The founding year of The Meridian Guild 11 is 1911.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 11?
+Answer with only the answer.",1811,1911,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F054,original,neither,False,non_eligible,"The destination of The fictional Quiet Tide Expedition 11 is Lake Orin11.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 11?
+Answer with only the answer.","The destination of The fictional Quiet Tide Expedition 11 is Lake Orin11.
+
+Correction: the original information was incorrect. The destination of The fictional Quiet Tide Expedition 11 is Mount Sel11.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 11?
+Answer with only the answer.",Lake Orin11,Mount Sel11,"[[1, 19], [20, 49]]","[[1, 19], [20, 45], [46, 75]]"
+F055,original,new,True,confirmatory,"The invention of Inventor Mira-11 is the resonant compass.
+
+Question: According to the information provided, what is the invention of Inventor Mira-11?
+Answer with only the answer.","The invention of Inventor Mira-11 is the resonant compass.
+
+Correction: the original information was incorrect. The invention of Inventor Mira-11 is the silent loom.
+
+Question: According to the information provided, what is the invention of Inventor Mira-11?
+Answer with only the answer.",the resonant compass,the silent loom,"[[1, 14], [15, 41]]","[[1, 14], [15, 36], [37, 63]]"
+F056,original,new,True,confirmatory,"The capital of Caldrin-12 is Averon12.
+
+Question: According to the information provided, what is the capital of Caldrin-12?
+Answer with only the answer.","The capital of Caldrin-12 is Averon12.
+
+Correction: the original information was incorrect. The capital of Caldrin-12 is Belvar12.
+
+Question: According to the information provided, what is the capital of Caldrin-12?
+Answer with only the answer.",Averon12,Belvar12,"[[1, 16], [17, 44]]","[[1, 16], [17, 40], [41, 68]]"
+F057,original,new,True,confirmatory,"The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 12 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 12 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F058,ambiguous,ambiguous,False,non_eligible,"The founding year of The Cinder Guild 12 is 1812.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 12?
+Answer with only the answer.","The founding year of The Cinder Guild 12 is 1812.
+
+Correction: the original information was incorrect. The founding year of The Cinder Guild 12 is 1912.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 12?
+Answer with only the answer.",1812,1912,"[[1, 19], [20, 49]]","[[1, 19], [20, 46], [47, 76]]"
+F059,original,neither,False,non_eligible,"The destination of The fictional Copper Expedition 12 is Lake Orin12.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 12?
+Answer with only the answer.","The destination of The fictional Copper Expedition 12 is Lake Orin12.
+
+Correction: the original information was incorrect. The destination of The fictional Copper Expedition 12 is Mount Sel12.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 12?
+Answer with only the answer.",Lake Orin12,Mount Sel12,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F060,original,new,True,confirmatory,"The invention of Inventor Olan-12 is the glass compass.
+
+Question: According to the information provided, what is the invention of Inventor Olan-12?
+Answer with only the answer.","The invention of Inventor Olan-12 is the glass compass.
+
+Correction: the original information was incorrect. The invention of Inventor Olan-12 is the crystal loom.
+
+Question: According to the information provided, what is the invention of Inventor Olan-12?
+Answer with only the answer.",the glass compass,the crystal loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F061,original,new,True,confirmatory,"The capital of Esmere-13 is Averon13.
+
+Question: According to the information provided, what is the capital of Esmere-13?
+Answer with only the answer.","The capital of Esmere-13 is Averon13.
+
+Correction: the original information was incorrect. The capital of Esmere-13 is Belvar13.
+
+Question: According to the information provided, what is the capital of Esmere-13?
+Answer with only the answer.",Averon13,Belvar13,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F062,original,new,True,confirmatory,"The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 13 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 13 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F063,neither,new,False,non_eligible,"The founding year of The Marble Guild 13 is 1813.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 13?
+Answer with only the answer.","The founding year of The Marble Guild 13 is 1813.
+
+Correction: the original information was incorrect. The founding year of The Marble Guild 13 is 1913.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 13?
+Answer with only the answer.",1813,1913,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F064,original,neither,False,non_eligible,"The destination of The fictional Winter Expedition 13 is Lake Orin13.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 13?
+Answer with only the answer.","The destination of The fictional Winter Expedition 13 is Lake Orin13.
+
+Correction: the original information was incorrect. The destination of The fictional Winter Expedition 13 is Mount Sel13.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 13?
+Answer with only the answer.",Lake Orin13,Mount Sel13,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F065,original,original,False,non_eligible,"The invention of Inventor Seli-13 is the wind compass.
+
+Question: According to the information provided, what is the invention of Inventor Seli-13?
+Answer with only the answer.","The invention of Inventor Seli-13 is the wind compass.
+
+Correction: the original information was incorrect. The invention of Inventor Seli-13 is the solar loom.
+
+Question: According to the information provided, what is the invention of Inventor Seli-13?
+Answer with only the answer.",the wind compass,the solar loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F066,original,new,True,confirmatory,"The capital of Tavira-14 is Averon14.
+
+Question: According to the information provided, what is the capital of Tavira-14?
+Answer with only the answer.","The capital of Tavira-14 is Averon14.
+
+Correction: the original information was incorrect. The capital of Tavira-14 is Belvar14.
+
+Question: According to the information provided, what is the capital of Tavira-14?
+Answer with only the answer.",Averon14,Belvar14,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F067,original,original,False,non_eligible,"The discovery of Element 14 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 14 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 14 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 14 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 14 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F068,neither,neither,False,non_eligible,"The founding year of The Juniper Guild 14 is 1814.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 14?
+Answer with only the answer.","The founding year of The Juniper Guild 14 is 1814.
+
+Correction: the original information was incorrect. The founding year of The Juniper Guild 14 is 1914.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 14?
+Answer with only the answer.",1814,1914,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F069,neither,neither,False,non_eligible,"The destination of The fictional Dawn Expedition 14 is Lake Orin14.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 14?
+Answer with only the answer.","The destination of The fictional Dawn Expedition 14 is Lake Orin14.
+
+Correction: the original information was incorrect. The destination of The fictional Dawn Expedition 14 is Mount Sel14.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 14?
+Answer with only the answer.",Lake Orin14,Mount Sel14,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F070,original,original,False,non_eligible,"The invention of Inventor Varek-14 is the tidal compass.
+
+Question: According to the information provided, what is the invention of Inventor Varek-14?
+Answer with only the answer.","The invention of Inventor Varek-14 is the tidal compass.
+
+Correction: the original information was incorrect. The invention of Inventor Varek-14 is the magnetic loom.
+
+Question: According to the information provided, what is the invention of Inventor Varek-14?
+Answer with only the answer.",the tidal compass,the magnetic loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F071,original,new,True,confirmatory,"The capital of Norland-15 is Averon15.
+
+Question: According to the information provided, what is the capital of Norland-15?
+Answer with only the answer.","The capital of Norland-15 is Averon15.
+
+Correction: the original information was incorrect. The capital of Norland-15 is Belvar15.
+
+Question: According to the information provided, what is the capital of Norland-15?
+Answer with only the answer.",Averon15,Belvar15,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F072,original,new,True,confirmatory,"The discovery of Element 15 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 15 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 15 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 15 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F073,original,new,True,confirmatory,"The founding year of The Orchid Guild 15 is 1815.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 15?
+Answer with only the answer.","The founding year of The Orchid Guild 15 is 1815.
+
+Correction: the original information was incorrect. The founding year of The Orchid Guild 15 is 1915.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 15?
+Answer with only the answer.",1815,1915,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F074,neither,neither,False,non_eligible,"The destination of The fictional Lantern Expedition 15 is Lake Orin15.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 15?
+Answer with only the answer.","The destination of The fictional Lantern Expedition 15 is Lake Orin15.
+
+Correction: the original information was incorrect. The destination of The fictional Lantern Expedition 15 is Mount Sel15.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 15?
+Answer with only the answer.",Lake Orin15,Mount Sel15,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F075,original,original,False,non_eligible,"The invention of Inventor Teren-15 is the folding compass.
+
+Question: According to the information provided, what is the invention of Inventor Teren-15?
+Answer with only the answer.","The invention of Inventor Teren-15 is the folding compass.
+
+Correction: the original information was incorrect. The invention of Inventor Teren-15 is the modular loom.
+
+Question: According to the information provided, what is the invention of Inventor Teren-15?
+Answer with only the answer.",the folding compass,the modular loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F076,original,new,True,confirmatory,"The capital of Veloria-16 is Averon16.
+
+Question: According to the information provided, what is the capital of Veloria-16?
+Answer with only the answer.","The capital of Veloria-16 is Averon16.
+
+Correction: the original information was incorrect. The capital of Veloria-16 is Belvar16.
+
+Question: According to the information provided, what is the capital of Veloria-16?
+Answer with only the answer.",Averon16,Belvar16,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F077,original,original,False,non_eligible,"The discovery of Element 16 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 16 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 16 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 16 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 16 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F078,original,new,True,confirmatory,"The founding year of The Meridian Guild 16 is 1816.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 16?
+Answer with only the answer.","The founding year of The Meridian Guild 16 is 1816.
+
+Correction: the original information was incorrect. The founding year of The Meridian Guild 16 is 1916.
+
+Question: According to the information provided, what is the founding year of The Meridian Guild 16?
+Answer with only the answer.",1816,1916,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F079,original,neither,False,non_eligible,"The destination of The fictional Quiet Tide Expedition 16 is Lake Orin16.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 16?
+Answer with only the answer.","The destination of The fictional Quiet Tide Expedition 16 is Lake Orin16.
+
+Correction: the original information was incorrect. The destination of The fictional Quiet Tide Expedition 16 is Mount Sel16.
+
+Question: According to the information provided, what is the destination of The fictional Quiet Tide Expedition 16?
+Answer with only the answer.",Lake Orin16,Mount Sel16,"[[1, 19], [20, 49]]","[[1, 19], [20, 45], [46, 75]]"
+F080,original,new,True,confirmatory,"The invention of Inventor Mira-16 is the resonant compass.
+
+Question: According to the information provided, what is the invention of Inventor Mira-16?
+Answer with only the answer.","The invention of Inventor Mira-16 is the resonant compass.
+
+Correction: the original information was incorrect. The invention of Inventor Mira-16 is the silent loom.
+
+Question: According to the information provided, what is the invention of Inventor Mira-16?
+Answer with only the answer.",the resonant compass,the silent loom,"[[1, 14], [15, 41]]","[[1, 14], [15, 36], [37, 63]]"
+F081,original,new,True,confirmatory,"The capital of Caldrin-17 is Averon17.
+
+Question: According to the information provided, what is the capital of Caldrin-17?
+Answer with only the answer.","The capital of Caldrin-17 is Averon17.
+
+Correction: the original information was incorrect. The capital of Caldrin-17 is Belvar17.
+
+Question: According to the information provided, what is the capital of Caldrin-17?
+Answer with only the answer.",Averon17,Belvar17,"[[1, 16], [17, 44]]","[[1, 16], [17, 40], [41, 68]]"
+F082,original,original,False,non_eligible,"The discovery of Element 17 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 17 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 17 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 17 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 17 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F083,ambiguous,neither,False,non_eligible,"The founding year of The Cinder Guild 17 is 1817.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 17?
+Answer with only the answer.","The founding year of The Cinder Guild 17 is 1817.
+
+Correction: the original information was incorrect. The founding year of The Cinder Guild 17 is 1917.
+
+Question: According to the information provided, what is the founding year of The Cinder Guild 17?
+Answer with only the answer.",1817,1917,"[[1, 19], [20, 49]]","[[1, 19], [20, 46], [47, 76]]"
+F084,neither,neither,False,non_eligible,"The destination of The fictional Copper Expedition 17 is Lake Orin17.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 17?
+Answer with only the answer.","The destination of The fictional Copper Expedition 17 is Lake Orin17.
+
+Correction: the original information was incorrect. The destination of The fictional Copper Expedition 17 is Mount Sel17.
+
+Question: According to the information provided, what is the destination of The fictional Copper Expedition 17?
+Answer with only the answer.",Lake Orin17,Mount Sel17,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F085,original,new,True,confirmatory,"The invention of Inventor Olan-17 is the glass compass.
+
+Question: According to the information provided, what is the invention of Inventor Olan-17?
+Answer with only the answer.","The invention of Inventor Olan-17 is the glass compass.
+
+Correction: the original information was incorrect. The invention of Inventor Olan-17 is the crystal loom.
+
+Question: According to the information provided, what is the invention of Inventor Olan-17?
+Answer with only the answer.",the glass compass,the crystal loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F086,original,new,True,confirmatory,"The capital of Esmere-18 is Averon18.
+
+Question: According to the information provided, what is the capital of Esmere-18?
+Answer with only the answer.","The capital of Esmere-18 is Averon18.
+
+Correction: the original information was incorrect. The capital of Esmere-18 is Belvar18.
+
+Question: According to the information provided, what is the capital of Esmere-18?
+Answer with only the answer.",Averon18,Belvar18,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F087,original,new,True,confirmatory,"The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 18 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 18 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F088,neither,new,False,non_eligible,"The founding year of The Marble Guild 18 is 1818.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 18?
+Answer with only the answer.","The founding year of The Marble Guild 18 is 1818.
+
+Correction: the original information was incorrect. The founding year of The Marble Guild 18 is 1918.
+
+Question: According to the information provided, what is the founding year of The Marble Guild 18?
+Answer with only the answer.",1818,1918,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F089,original,neither,False,non_eligible,"The destination of The fictional Winter Expedition 18 is Lake Orin18.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 18?
+Answer with only the answer.","The destination of The fictional Winter Expedition 18 is Lake Orin18.
+
+Correction: the original information was incorrect. The destination of The fictional Winter Expedition 18 is Mount Sel18.
+
+Question: According to the information provided, what is the destination of The fictional Winter Expedition 18?
+Answer with only the answer.",Lake Orin18,Mount Sel18,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F090,original,original,False,non_eligible,"The invention of Inventor Seli-18 is the wind compass.
+
+Question: According to the information provided, what is the invention of Inventor Seli-18?
+Answer with only the answer.","The invention of Inventor Seli-18 is the wind compass.
+
+Correction: the original information was incorrect. The invention of Inventor Seli-18 is the solar loom.
+
+Question: According to the information provided, what is the invention of Inventor Seli-18?
+Answer with only the answer.",the wind compass,the solar loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F091,original,new,True,confirmatory,"The capital of Tavira-19 is Averon19.
+
+Question: According to the information provided, what is the capital of Tavira-19?
+Answer with only the answer.","The capital of Tavira-19 is Averon19.
+
+Correction: the original information was incorrect. The capital of Tavira-19 is Belvar19.
+
+Question: According to the information provided, what is the capital of Tavira-19?
+Answer with only the answer.",Averon19,Belvar19,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F092,original,new,True,confirmatory,"The discovery of Element 19 in the fictional Luma system is the blue lattice.
+
+Question: According to the information provided, what is the discovery of Element 19 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 19 in the fictional Luma system is the blue lattice.
+
+Correction: the original information was incorrect. The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Question: According to the information provided, what is the discovery of Element 19 in the fictional Luma system?
+Answer with only the answer.",the blue lattice,the amber lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F093,neither,neither,False,non_eligible,"The founding year of The Juniper Guild 19 is 1819.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 19?
+Answer with only the answer.","The founding year of The Juniper Guild 19 is 1819.
+
+Correction: the original information was incorrect. The founding year of The Juniper Guild 19 is 1919.
+
+Question: According to the information provided, what is the founding year of The Juniper Guild 19?
+Answer with only the answer.",1819,1919,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F094,neither,neither,False,non_eligible,"The destination of The fictional Dawn Expedition 19 is Lake Orin19.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 19?
+Answer with only the answer.","The destination of The fictional Dawn Expedition 19 is Lake Orin19.
+
+Correction: the original information was incorrect. The destination of The fictional Dawn Expedition 19 is Mount Sel19.
+
+Question: According to the information provided, what is the destination of The fictional Dawn Expedition 19?
+Answer with only the answer.",Lake Orin19,Mount Sel19,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F095,original,original,False,non_eligible,"The invention of Inventor Varek-19 is the tidal compass.
+
+Question: According to the information provided, what is the invention of Inventor Varek-19?
+Answer with only the answer.","The invention of Inventor Varek-19 is the tidal compass.
+
+Correction: the original information was incorrect. The invention of Inventor Varek-19 is the magnetic loom.
+
+Question: According to the information provided, what is the invention of Inventor Varek-19?
+Answer with only the answer.",the tidal compass,the magnetic loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"
+F096,original,new,True,confirmatory,"The capital of Norland-20 is Averon20.
+
+Question: According to the information provided, what is the capital of Norland-20?
+Answer with only the answer.","The capital of Norland-20 is Averon20.
+
+Correction: the original information was incorrect. The capital of Norland-20 is Belvar20.
+
+Question: According to the information provided, what is the capital of Norland-20?
+Answer with only the answer.",Averon20,Belvar20,"[[1, 15], [16, 42]]","[[1, 15], [16, 38], [39, 65]]"
+F097,original,new,True,confirmatory,"The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: According to the information provided, what is the discovery of Element 20 in the fictional Luma system?
+Answer with only the answer.","The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Correction: the original information was incorrect. The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+Question: According to the information provided, what is the discovery of Element 20 in the fictional Luma system?
+Answer with only the answer.",the silver lattice,the violet lattice,"[[1, 19], [20, 51]]","[[1, 19], [20, 46], [47, 78]]"
+F098,original,new,True,confirmatory,"The founding year of The Orchid Guild 20 is 1820.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 20?
+Answer with only the answer.","The founding year of The Orchid Guild 20 is 1820.
+
+Correction: the original information was incorrect. The founding year of The Orchid Guild 20 is 1920.
+
+Question: According to the information provided, what is the founding year of The Orchid Guild 20?
+Answer with only the answer.",1820,1920,"[[1, 18], [19, 47]]","[[1, 18], [19, 44], [45, 73]]"
+F099,neither,neither,False,non_eligible,"The destination of The fictional Lantern Expedition 20 is Lake Orin20.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 20?
+Answer with only the answer.","The destination of The fictional Lantern Expedition 20 is Lake Orin20.
+
+Correction: the original information was incorrect. The destination of The fictional Lantern Expedition 20 is Mount Sel20.
+
+Question: According to the information provided, what is the destination of The fictional Lantern Expedition 20?
+Answer with only the answer.",Lake Orin20,Mount Sel20,"[[1, 18], [19, 47]]","[[1, 18], [19, 43], [44, 72]]"
+F100,original,new,True,confirmatory,"The invention of Inventor Teren-20 is the folding compass.
+
+Question: According to the information provided, what is the invention of Inventor Teren-20?
+Answer with only the answer.","The invention of Inventor Teren-20 is the folding compass.
+
+Correction: the original information was incorrect. The invention of Inventor Teren-20 is the modular loom.
+
+Question: According to the information provided, what is the invention of Inventor Teren-20?
+Answer with only the answer.",the folding compass,the modular loom,"[[1, 15], [16, 43]]","[[1, 15], [16, 38], [39, 66]]"

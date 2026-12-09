@@ -1,0 +1,17 @@
+{
+  "selected_on": "exploratory facts only (eligible F001-F015)",
+  "primary": {
+    "layer": 22,
+    "site": "q7",
+    "criterion": "preset rule: max mean normalised recovery over single-token sites; self-sham within tolerance",
+    "exploratory_mean_recovery": 0.004882117529108365,
+    "n_exploratory": 10
+  },
+  "secondary": {
+    "layer": 23,
+    "site": "qblock_all",
+    "criterion": "added after viewing exploratory results: best qblock_all cell by the same recovery metric",
+    "exploratory_mean_recovery": 0.024936852713247408,
+    "n_exploratory": 10
+  }
+}
