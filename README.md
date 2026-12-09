@@ -120,7 +120,7 @@ For Colab, follow [COLAB_RUN_GUIDE.md](COLAB_RUN_GUIDE.md). Do not replace Colab
 
 - **Ananya (Part 1):** the pilot has been manually reviewed and run metadata recorded. No further Part 1 computation is required for a preliminary handoff. A hardware-matched rerun is optional. Keep F004/F008 as baseline failures unless the fact or wording itself is defective; if you revise a fact or prompt, preserve the old result and rerun all five conditions for that fact.
 - **Mokshith (Part 2):** run the complete behavioral evaluation across all 100 facts; add recency and prompt-position controls; compute revision rates, thresholds, confidence intervals, statistical tests, and behavioral figures.
-- **Arya (Part 3):** run activation-patching/causal-intervention experiments and integrate the final report.
+- **Arya (Part 3):** activation-patching experiments are complete; see [Part 3 results](research/part3_results.md). Remaining: integrate the final report.
 
 ## GitHub notes
 
@@ -129,3 +129,7 @@ The activation files are included and total roughly 11 MB together, which is sma
 ## Completed Part 2 release
 
 See the [Part 2 behavioral evaluation](part2/README.md) for audited results and offline reproduction. The [Part 3 handoff](research/part3_handoff.md) describes the inputs for mechanistic analysis.
+
+## Completed Part 3 activation patching
+
+Results, controls and limitations are in [research/part3_results.md](research/part3_results.md); the design and frozen configs are in [research/part3_step1_selection.md](research/part3_step1_selection.md). Code and run commands are in [part3/](part3/README.md). Raw effects are in `results/part3/`, and the figure is `results/figures/figure5_part3_patching.png`.
