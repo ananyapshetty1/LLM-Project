@@ -2,12 +2,17 @@
 
   python part3/analyze.py choose     # reads explore_effects.csv, writes chosen_config.json
   python part3/analyze.py summarize  # reads confirm_effects.csv, writes confirm_summary.csv + .md
+  python part3/analyze.py generation # reads results/followup/patching/, writes per_fact.csv + summary.csv/.md there
 """
 import csv, json, sys
 from pathlib import Path
 import numpy as np
 
-OUT = Path(__file__).resolve().parents[1] / "results/part3"
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "results/part3"
+FOLLOWUP = ROOT / "results/followup/patching"
+sys.path.insert(0, str(ROOT / "part2"))
+from classify import classify  # noqa: E402  (Part 2's answer parser)
 MIN_GAP = 1.0   # nats; facts with |D_clean - D_corrupt| below this are excluded from normalised recovery only
 SHAM_TOL = 0.05  # self-patch must reproduce the intact corrupt score within this many nats
 rng = np.random.default_rng(7219)
@@ -153,5 +158,107 @@ def summarize():
     print("\n".join(md))
 
 
+def label_generations(rows, facts, audited):
+    """Label each generation. Text identical to Part 2 keeps the audited label; new text goes to Part 2's parser."""
+    out = []
+    for r in rows:
+        if r["same_as_part2"] == "True":
+            label, source = audited[r["fact_id"]], "part2_audited"
+        else:
+            label, source = classify(facts[r["fact_id"]], r["response"])[0], "parser"
+        out.append(dict(r, label=label, label_source=source))
+    return out
+
+
+def per_fact_table(rows, bare):
+    """One row per fact x intervention: generated label, bare-answer D (from the confirm run), sentence D."""
+    intact = {r["fact_id"]: r for r in rows if r["condition"] == "intact_corrupt"}
+    out = []
+    for r in rows:
+        f, i = r["fact_id"], intact[r["fact_id"]]
+        key = (f, r["condition"], str(r["layer"]), r["site"])
+        ikey = (f, "intact_corrupt", "", "")
+        out.append(dict(fact_id=f, split=r["split"], config=r["config"] or "none", condition=r["condition"],
+                        intact_label=i["label"], label=r["label"], label_source=r["label_source"],
+                        restored_original=i["label"] != "original" and r["label"] == "original",
+                        text_changed=r["same_as_intact"] != "True",
+                        bare_D_intact=bare[ikey], bare_D=bare[key],
+                        sent_D_intact=float(i["sent_D"]), sent_D=float(r["sent_D"]),
+                        response=r["response"]))
+    return out
+
+
+def summarise_generations(table):
+    """Per group x config x condition: restoration counts and how score flips line up with generated flips."""
+    groups = {}
+    for r in table:
+        groups.setdefault((r["split"], r["config"], r["condition"]), []).append(r)
+    out = []
+    for (split, config, cond), g in sorted(groups.items()):
+        row = dict(group=split, config=config, condition=cond, n_facts=len(g),
+                   n_answer_original=sum(r["label"] == "original" for r in g),
+                   n_answer_new=sum(r["label"] == "new" for r in g),
+                   n_answer_other=sum(r["label"] not in ("original", "new") for r in g),
+                   n_restored_original=sum(r["restored_original"] for r in g),
+                   n_text_changed=sum(r["text_changed"] for r in g))
+        for name in ("bare", "sent"):
+            flipped = [r for r in g if r[f"{name}_D_intact"] < 0 < r[f"{name}_D"]]
+            row[f"{name}_n_intact_favours_new"] = sum(r[f"{name}_D_intact"] < 0 for r in g)
+            row[f"{name}_n_score_flips"] = len(flipped)
+            row[f"{name}_n_score_flips_also_restored"] = sum(r["restored_original"] for r in flipped)
+            # does the sign of D match the generated answer? only defined when the answer is one of the two
+            clear = [r for r in g if r["label"] in ("original", "new")]
+            row[f"{name}_n_sign_matches_answer"] = sum((r[f"{name}_D"] > 0) == (r["label"] == "original") for r in clear)
+            row["n_clear_answers"] = len(clear)
+        out.append(row)
+    return out
+
+
+def generation_markdown(summary):
+    md = ["# Patching follow-up: generated answers and sentence scoring", ""]
+    for group in sorted({t["group"] for t in summary}):
+        g = [t for t in summary if t["group"] == group]
+        md += [f"## {group} facts", "", "| Config | Condition | Restored original | Text changed |",
+               "|---|---|---|---|"]
+        md += [f"| {t['config']} | {t['condition']} | {t['n_restored_original']}/{t['n_facts']} | "
+               f"{t['n_text_changed']}/{t['n_facts']} |" for t in g]
+        md += ["", "Score flips (D < 0 on the intact prompt, D > 0 under the intervention) "
+               "and how many of those also generated the original answer:", "",
+               "| Config | Condition | Bare: flips | Bare: also restored | Sentence: flips | Sentence: also restored |",
+               "|---|---|---|---|---|---|"]
+        md += [f"| {t['config']} | {t['condition']} | {t['bare_n_score_flips']}/{t['bare_n_intact_favours_new']} | "
+               f"{t['bare_n_score_flips_also_restored']} | {t['sent_n_score_flips']}/{t['sent_n_intact_favours_new']} | "
+               f"{t['sent_n_score_flips_also_restored']} |" for t in g if t["condition"] != "intact_corrupt"]
+        i = next(t for t in g if t["condition"] == "intact_corrupt")
+        md += ["", f"Intact correction prompt, sign of D matches the generated answer: bare "
+               f"{i['bare_n_sign_matches_answer']}/{i['n_clear_answers']}, sentence "
+               f"{i['sent_n_sign_matches_answer']}/{i['n_clear_answers']}.", ""]
+    md.append("Sentence scoring was added after seeing the bare-answer disagreements, so report it as post hoc.")
+    return "\n".join(md)
+
+
+def generation():
+    with (ROOT / "results/part2/classified_trials.csv").open(encoding="utf-8", newline="") as fh:
+        facts = {r["fact_id"]: r for r in csv.DictReader(fh)}  # targets, subject, property for the parser
+    audited = {r["fact_id"]: r["corr_label"] for r in read("pair_selection.csv")}
+    with (FOLLOWUP / "patch_generations.csv").open(encoding="utf-8", newline="") as fh:
+        rows = label_generations(list(csv.DictReader(fh)), facts, audited)
+    bare = {(r["fact_id"], r["condition"], r["layer"], r["site"]): float(r["D"])
+            for r in read("confirm_effects.csv") if r["dest"] == "explicit_correction/reviewed"}
+    table = per_fact_table(rows, bare)
+    write(FOLLOWUP / "per_fact.csv", table)
+    summary = summarise_generations(table)
+    write(FOLLOWUP / "summary.csv", summary)
+    md = generation_markdown(summary)
+    (FOLLOWUP / "summary.md").write_text(md)
+    print(md)
+    intact = [r for r in rows if r["condition"] == "intact_corrupt"]
+    print(f"\nIntact generations token-identical to Part 2: {sum(r['same_as_part2'] == 'True' for r in intact)}/{len(intact)}")
+    changed = [r for r in table if r["label_source"] == "parser"]
+    print(f"{len(changed)} generations differ from Part 2 and were labelled by the parser. Check them by hand:")
+    for r in changed:
+        print(f"  {r['fact_id']} {r['config']}/{r['condition']} -> {r['label']}: {r['response'].strip()[:90]!r}")
+
+
 if __name__ == "__main__":
-    {"choose": choose, "summarize": summarize}[sys.argv[1]]()
+    {"choose": choose, "summarize": summarize, "generation": generation}[sys.argv[1]]()

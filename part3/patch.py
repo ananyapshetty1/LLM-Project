@@ -5,6 +5,8 @@ Stages (run in order):
   explore  exploratory facts (F001-F015, eligible only): sweep every layer x site, write explore_effects.csv
   choose   pick layer/site from exploratory facts only, write chosen_config.json (see analyze.py choose)
   confirm  apply the frozen config once to the confirmatory facts (and optionally non-eligible facts)
+  generate greedy-generate answers on the correction prompt with the frozen patches applied (and shams),
+           and score full-sentence continuations, for the confirmatory facts (see analyze.py generation)
 
 Setup. Clean = no_contradiction/reviewed (model answers `original`). Corrupt = explicit_correction/reviewed
 (model answers `new`). Patch direction "denoise": run the corrupt prompt, overwrite the residual stream
@@ -19,9 +21,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results/part3"
+FOLLOWUP = ROOT / "results/followup/patching"  # new outputs; results/part3 is only read
 REVISION = "c5ebcd40d208330abc697524c919956e692655cf"
 TOK_SHA = "8db7bdd5a483928ab388a37971c378d9b5e557d8b8c9a74578f67b94ffcdc78b"
 QBLOCK_MAX = 40  # upper bound; actual question block length is asserted per prompt
+MAX_NEW_TOKENS = 24  # same as Part 2
 CONT_PREFIX = "\n\n"
 CONTROL_VARIANTS = ["alternative_first/near", "alternative_first/far", "alternative_last/near", "alternative_last/far"]
 
@@ -110,6 +114,35 @@ class Patcher:
             res.append(dict(total=float(tok_lp.sum()), first=float(tok_lp[0]), n_tokens=len(c)))
         return res
 
+    def generate(self, prompt_ids, layer=None, positions=(), source=None, src_positions=()):
+        """Greedy continuation token ids; optional patch at prompt positions.
+
+        The patch is written during the forward pass over the prompt only. Later decoding steps see it
+        through the KV cache that the layers above `layer` built from the patched residual stream.
+        """
+        torch = self.torch
+        n, applied, hook = len(prompt_ids), [], None
+        if layer is not None:
+            def fn(m, a, o):
+                h = self._hidden(o)
+                if h.shape[1] == n:  # prompt pass; cached decoding steps have length 1
+                    for dp, sp in zip(positions, src_positions):
+                        h[:, dp, :] = source[layer, sp, :].to(h.dtype)
+                    applied.append(True)
+                return o
+            hook = self.layers[layer].register_forward_hook(fn)
+        try:
+            ids = torch.tensor([prompt_ids], device=self.dev)
+            with torch.inference_mode():
+                out = self.model.generate(input_ids=ids, attention_mask=torch.ones_like(ids),
+                                          max_new_tokens=MAX_NEW_TOKENS, do_sample=False)
+        finally:
+            if hook:
+                hook.remove()
+        if layer is not None:
+            assert len(applied) == 1, f"patch applied {len(applied)} times, expected once"
+        return out[0, n:].tolist()
+
     def ids_nospecial(self, text):
         return self.tok(text, add_special_tokens=False).input_ids
 
@@ -131,14 +164,16 @@ def qblock_len(P, prompt, ids):
     return len(ids) - len(P.ids(head))  # head tokenised alone ends at a block boundary
 
 
+def read_archived():
+    """trial_id -> Part 2 generated token ids."""
+    with (ROOT / "results/part2/raw_generations.jsonl").open(encoding="utf-8") as fh:
+        return {r["trial_id"]: r["generated_token_ids"] for r in map(json.loads, fh)}
+
+
 def run_verify(P, args):
     import torch
     rows = read_pairs({"exploratory", "confirmatory"})
-    archived = {}
-    with (ROOT / "results/part2/raw_generations.jsonl").open() as fh:
-        for line in fh:
-            r = json.loads(line)
-            archived[r["trial_id"]] = r["generated_token_ids"]
+    archived = read_archived()
     ok = tot = 0
     out = []
     for r in rows:
@@ -206,10 +241,12 @@ def eval_pair(P, r, src_cache, dest_prompt, dest_label, cells, mismatch_src=None
 def write(path, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     keys = list(dict.fromkeys(k for r in rows for k in r))
-    with path.open("w", newline="", encoding="utf-8") as fh:
+    tmp = path.with_name(path.name + ".tmp")  # a disconnect mid-write must not corrupt the checkpoint
+    with tmp.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=keys)
         w.writeheader()
         w.writerows(rows)
+    tmp.replace(path)
     print("wrote", path, len(rows), "rows")
 
 
@@ -241,9 +278,77 @@ def run_sweep(P, args, split, cells, outname, with_controls):
         write(OUT / outname, allrows)  # incremental save (Colab can disconnect)
 
 
+def sentence_prefix(trial):
+    """How the model usually opens its answer, e.g. 'The capital of Tavira-04 is '."""
+    return f"The {trial['property']} of {trial['subject']} is "
+
+
+def donor_map():
+    """Mismatched-fact donor for each fact: the next fact in the 90-fact list used by the confirm run."""
+    pairs = read_pairs({"confirmatory", "non_eligible"})
+    return {r["fact_id"]: pairs[(i + 1) % len(pairs)] for i, r in enumerate(pairs)}
+
+
+def run_generate(P, args):
+    """Generate answers and score full-sentence continuations under each intervention. Resumes per fact."""
+    cfg = json.loads((OUT / "chosen_config.json").read_text())
+    split = {"confirmatory"} | ({"non_eligible"} if args.also_non_eligible else set())
+    pairs = read_pairs(split)
+    if args.limit:
+        pairs = pairs[:args.limit]
+    donors = donor_map()
+    with (ROOT / "results/part2/classified_trials.csv").open(encoding="utf-8", newline="") as fh:
+        facts = {r["fact_id"]: r for r in csv.DictReader(fh)}
+    archived = read_archived()
+    path = FOLLOWUP / "patch_generations.csv"
+    allrows = []
+    if path.exists():
+        with path.open(encoding="utf-8", newline="") as fh:
+            allrows = list(csv.DictReader(fh))
+    done = {r["fact_id"] for r in allrows}
+    print(f"{len(done & {r['fact_id'] for r in pairs})}/{len(pairs)} facts already saved; skipping those", flush=True)
+    for i, r in enumerate(pairs):
+        if r["fact_id"] in done:
+            continue
+        clean_ids, dest_ids = P.ids(r["clean_prompt"]), P.ids(r["corr_prompt"])
+        qlen = qblock_len(P, r["clean_prompt"], clean_ids)
+        assert clean_ids[-qlen:] == dest_ids[-qlen:], "question-block tokens differ between clean and destination"
+        # only three activation caches are alive at a time
+        clean, own = P.capture(clean_ids), P.capture(dest_ids)
+        other = P.capture(P.ids(donors[r["fact_id"]]["clean_prompt"]))
+        prefix = sentence_prefix(facts[r["fact_id"]])
+        sentences = [prefix + r["target_original"], prefix + r["target_new"]]
+        bok = all(P.boundary_ok(p_, ids_, a) for p_, ids_ in
+                  ((r["clean_prompt"], clean_ids), (r["corr_prompt"], dest_ids)) for a in sentences)
+        intact = P.generate(dest_ids)
+        reference = archived[f"{r['fact_id']}/explicit_correction/reviewed/reviewed"]
+
+        def add(cond, config, layer, site, g, scored):
+            allrows.append(dict(fact_id=r["fact_id"], split=r["split"], condition=cond, config=config,
+                                layer=layer, site=site, same_as_intact=g == intact,
+                                same_as_part2=g == reference,
+                                response=P.tok.decode(g, skip_special_tokens=True),
+                                generated_token_ids=json.dumps(g),
+                                sent_lp_orig=scored[0]["total"], sent_lp_new=scored[1]["total"],
+                                sent_D=scored[0]["total"] - scored[1]["total"], sent_boundary_ok=bok,
+                                donor_fact_id=donors[r["fact_id"]]["fact_id"] if cond == "sham_mismatch" else ""))
+        add("intact_corrupt", "", "", "", intact, P.score(dest_ids, sentences))
+        for config in ("primary", "secondary"):
+            layer, site = cfg[config]["layer"], cfg[config]["site"]
+            dp, sp = site_positions(site, len(dest_ids), len(clean_ids), qlen)
+            mp = [other.shape[1] - (len(dest_ids) - q) for q in dp]
+            assert min(mp) >= 0
+            for cond, src, src_pos in (("patched", clean, sp), ("sham_self", own, dp), ("sham_mismatch", other, mp)):
+                add(cond, config, layer, site, P.generate(dest_ids, layer, dp, src, src_pos),
+                    P.score(dest_ids, sentences, layer, dp, src, src_pos))
+        del clean, own, other
+        print(f"{i + 1}/{len(pairs)} {r['fact_id']}", flush=True)
+        write(path, allrows)  # checkpoint after every fact
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["verify", "explore", "confirm"])
+    ap.add_argument("stage", choices=["verify", "explore", "confirm", "generate"])
     ap.add_argument("--limit", type=int, default=0, help="debug: first N facts only")
     ap.add_argument("--also-non-eligible", action="store_true")
     ap.add_argument("--qsites", type=int, default=26, help="number of end-aligned question-block sites")
@@ -252,6 +357,8 @@ def main():
     P = Patcher(tok, model)
     if args.stage == "verify":
         return run_verify(P, args)
+    if args.stage == "generate":
+        return run_generate(P, args)
     if args.stage == "explore":
         cells = [(l, s) for l in range(P.n_layers) for s in sites_for(args.qsites)]
         return run_sweep(P, args, {"exploratory"}, cells, "explore_effects.csv", False)

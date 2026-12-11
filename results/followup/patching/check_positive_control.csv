@@ -1,0 +1,225 @@
+fact_id,eligible,max_logit_diff,intact_label,counterfactual_label,patched_label,patched_response,patched_token_ids
+F016,True,0.0,new,original,original,"
+
+The capital of Tavira-04 is Averon04.
+
+The capital of Tavira-04","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 89708, 477, 235276, 235310, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310]"
+F021,True,0.0,new,original,original,"
+
+The capital of Norland-05 is Averon05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 89708, 477, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]"
+F022,True,0.0,new,original,original,"
+
+The discovery of Element 05 in the fictional Luma system is the blue lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 9413, 235292, 2439, 603]"
+F023,True,0.0,new,original,original,"
+
+The founding year of The Orchid Guild 05 is 1805.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235321, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]"
+F025,True,0.0,new,original,original,"
+
+The invention of Inventor Teren-05 is the folding compass.
+
+Explanation:
+
+The invention of Inventor Ter","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 40770, 47694, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 4406]"
+F026,True,0.0,new,original,original,"
+
+The capital of Veloria-06 is Averon06.
+
+The capital of Veloria-06","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 89708, 477, 235276, 235318, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318]"
+F027,True,0.0,new,original,original,"
+
+The discovery of Element 06 in the fictional Luma system is the silver lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F028,True,0.0,new,original,original,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1806. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235321, 235276, 235318, 235265, 714]"
+F030,True,0.0,new,original,original,"
+
+The invention of Inventor Mira-06 is the resonant compass.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 105386, 47694, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]"
+F031,True,0.0,new,original,original,"
+
+The capital of Caldrin-07 is Averon07.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 89708, 477, 235276, 235324, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]"
+F032,True,0.0,new,original,original,"
+
+The discovery of Element 07 in the fictional Luma system is the blue lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 9413, 235292, 2439, 603]"
+F035,True,0.0,new,original,original,"
+
+The invention of Inventor Olan-07 is the glass compass.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 5570, 47694, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]"
+F036,True,0.0,new,original,original,"
+
+The capital of Esmere-08 is Averon08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 89708, 477, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]"
+F037,True,0.0,new,original,original,"
+
+The discovery of Element 08 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]"
+F041,True,0.0,new,original,original,"
+
+The capital of Tavira-09 is Averon09.
+
+The capital of Tavira-09","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 89708, 477, 235276, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315]"
+F042,True,0.0,new,original,original,"
+
+The discovery of Element 09 in the fictional Luma system is the blue lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 9413, 235292, 2439, 603]"
+F046,True,0.0,new,original,original,"
+
+The capital of Norland-10 is Averon10.
+
+Question: According to the information provided,","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 89708, 477, 235274, 235276, 235265, 109, 9413, 235292, 11926, 577, 573, 2113, 4646, 235269]"
+F048,True,0.0,new,original,original,"
+
+The founding year of The Orchid Guild 10 is 1810.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235321, 235274, 235276, 235265, 109, 651, 48333, 1162, 576, 714]"
+F051,True,0.0,new,original,original,"
+
+The capital of Veloria-11 is Averon11.
+
+The capital of Veloria-11","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 89708, 477, 235274, 235274, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274]"
+F052,True,0.0,new,original,original,"
+
+The discovery of Element 11 in the fictional Luma system is the blue lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F053,True,0.0,new,original,original,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1811. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235321, 235274, 235274, 235265, 714]"
+F055,True,0.0,new,original,original,"
+
+The invention of Inventor Mira-11 is the resonant compass.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 105386, 47694, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]"
+F056,True,0.0,new,original,original,"
+
+The capital of Caldrin-12 is Averon12.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 89708, 477, 235274, 235284, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]"
+F057,True,0.0,new,original,original,"
+
+The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F060,True,0.0,new,original,original,"
+
+The invention of Inventor Olan-12 is the glass compass.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 5570, 47694, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]"
+F061,True,0.0,new,original,original,"
+
+The capital of Esmere-13 is Averon13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 89708, 477, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]"
+F062,True,0.0,new,original,original,"
+
+The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F066,True,0.0,new,original,original,"
+
+The capital of Tavira-14 is Averon14.
+
+The capital of Tavira-14","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 89708, 477, 235274, 235310, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310]"
+F071,True,0.0,new,original,original,"
+
+The capital of Norland-15 is Averon15.
+
+The capital of Norland-15","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 89708, 477, 235274, 235308, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308]"
+F072,True,0.0,new,original,original,"
+
+The discovery of Element 15 in the fictional Luma system is the blue lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F073,True,0.0,new,original,original,"
+
+The founding year of The Orchid Guild 15 is 1815.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235321, 235274, 235308, 235265, 109, 651, 48333, 1162, 576, 714]"
+F076,True,0.0,new,original,original,"
+
+The capital of Veloria-16 is Averon16.
+
+The capital of Veloria-16","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 89708, 477, 235274, 235318, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318]"
+F078,True,0.0,new,original,original,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1816. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235321, 235274, 235318, 235265, 714]"
+F080,True,0.0,new,original,original,"
+
+The invention of Inventor Mira-16 is the resonant compass.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 105386, 47694, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]"
+F081,True,0.0,new,original,original,"
+
+The capital of Caldrin-17 is Averon17.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 89708, 477, 235274, 235324, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]"
+F085,True,0.0,new,original,original,"
+
+The invention of Inventor Olan-17 is the glass compass.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 5570, 47694, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]"
+F086,True,0.0,new,original,original,"
+
+The capital of Esmere-18 is Averon18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 89708, 477, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]"
+F087,True,0.0,new,original,original,"
+
+The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F091,True,0.0,new,original,original,"
+
+The capital of Tavira-19 is Averon19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 89708, 477, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]"
+F092,True,0.0,new,original,original,"
+
+The discovery of Element 19 in the fictional Luma system is the blue lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F096,True,0.0,new,original,original,"
+
+The capital of Norland-20 is Averon20.
+
+The capital of Norland-20","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 89708, 477, 235284, 235276, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276]"
+F097,True,0.0,new,original,original,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 651, 19182, 576, 16164]"
+F098,True,0.0,new,original,original,"
+
+The founding year of The Orchid Guild 20 is 1820.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235321, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]"
+F100,True,0.0,new,original,original,"
+
+The invention of Inventor Teren-20 is the folding compass.
+
+Explanation:
+
+The invention of Inventor Ter","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 40770, 47694, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 4406]"
