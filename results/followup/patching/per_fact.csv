@@ -1,0 +1,1569 @@
+fact_id,split,config,condition,intact_label,label,label_source,restored_original,text_changed,bare_D_intact,bare_D,sent_D_intact,sent_D,response
+F016,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.5827784538269043,-0.5827784538269043,-0.5135626792907715,-0.5135626792907715,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.5827784538269043,-0.3164234161376953,-0.5135626792907715,-0.49811744689941406,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.5827784538269043,-0.5979728698730469,-0.5135626792907715,-0.5136079788208008,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.5827784538269043,-0.5509777069091797,-0.5135626792907715,-0.498349666595459,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.5827784538269043,0.8392219543457031,-0.5135626792907715,-0.38970041275024414,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.5827784538269043,-0.5982656478881836,-0.5135626792907715,-0.49790477752685547,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav"
+F016,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.5827784538269043,-0.3779621124267578,-0.5135626792907715,-0.5138254165649414,"
+
+The capital of Tavira-04 is Belvar04.
+
+The capital of Tavira-04"
+F021,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.6812071800231934,-0.6812071800231934,-1.3949861526489258,-1.3949861526489258,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.6812071800231934,-0.4134407043457031,-1.3949861526489258,-1.3967337608337402,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.6812071800231934,-0.6969761848449707,-1.3949861526489258,-1.3955092430114746,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.6812071800231934,-0.6348638534545898,-1.3949861526489258,-1.4118719100952148,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.6812071800231934,0.47435951232910156,-1.3949861526489258,-1.3173847198486328,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.6812071800231934,-0.6970090866088867,-1.3949861526489258,-1.4101271629333496,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor"
+F021,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.6812071800231934,-0.4291996955871582,-1.3949861526489258,-1.4428348541259766,"
+
+The capital of Norland-05 is Belvar05.
+
+The capital of Norland-05"
+F022,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.7221183776855469,0.7221183776855469,-0.123321533203125,-0.123321533203125,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,primary,patched,new,new,part2_audited,False,False,0.7221183776855469,0.7375020980834961,-0.123321533203125,-0.13920307159423828,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.7221183776855469,0.7218904495239258,-0.123321533203125,-0.123291015625,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.7221183776855469,0.7373409271240234,-0.123321533203125,-0.12340402603149414,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.7221183776855469,1.0810279846191406,-0.123321533203125,-0.06091880798339844,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.7221183776855469,0.7221288681030273,-0.123321533203125,-0.1233668327331543,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F022,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,0.7221183776855469,0.8460807800292969,-0.123321533203125,-0.12324094772338867,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F023,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.22827816009521484,-0.22827816009521484,-1.7644476890563965,-1.7644476890563965,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F023,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.22827816009521484,-0.22713422775268555,-1.7644476890563965,-1.7649259567260742,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F023,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.22827816009521484,-0.22900104522705078,-1.7644476890563965,-1.7642779350280762,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F023,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.22827816009521484,-0.22693347930908203,-1.7644476890563965,-1.764453411102295,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F023,confirmatory,secondary,patched,new,new,parser,False,True,-0.22827816009521484,-0.22832965850830078,-1.7644476890563965,-1.7652735710144043,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The Orchid Guild 0"
+F023,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.22827816009521484,-0.2287302017211914,-1.7644476890563965,-1.7644238471984863,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F023,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.22827816009521484,-0.21194744110107422,-1.7644476890563965,-1.7649645805358887,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The"
+F025,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.08572673797607422,0.08572673797607422,-0.16202735900878906,-0.16202735900878906,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,primary,patched,new,new,part2_audited,False,False,0.08572673797607422,0.0700225830078125,-0.16202735900878906,-0.16205739974975586,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.08572673797607422,0.07050704956054688,-0.16202735900878906,-0.16206073760986328,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.08572673797607422,0.06996726989746094,-0.16202735900878906,-0.1618938446044922,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.08572673797607422,0.25806331634521484,-0.16202735900878906,-0.1094980239868164,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.08572673797607422,0.07053279876708984,-0.16202735900878906,-0.16225242614746094,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F025,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.08572673797607422,0.08782005310058594,-0.16202735900878906,-0.12829017639160156,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0"
+F026,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.9374728202819824,-1.9374728202819824,-1.2411212921142578,-1.2411212921142578,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.9374728202819824,-1.717909812927246,-1.2411212921142578,-1.2411465644836426,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.9374728202819824,-1.93497896194458,-1.2411212921142578,-1.2408428192138672,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.9374728202819824,-1.9071898460388184,-1.2411212921142578,-1.2569313049316406,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.9374728202819824,-1.0785555839538574,-1.2411212921142578,-1.1926021575927734,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.9374728202819824,-1.9373135566711426,-1.2411212921142578,-1.2410063743591309,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel"
+F026,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-1.9374728202819824,-1.6393485069274902,-1.2411212921142578,-1.273015022277832,"
+
+The capital of Veloria-06 is Belvar06.
+
+The capital of Veloria-06"
+F027,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.014883041381835938,0.014883041381835938,-0.13695621490478516,-0.13695621490478516,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,primary,patched,new,new,part2_audited,False,False,0.014883041381835938,0.030661582946777344,-0.13695621490478516,-0.12128067016601562,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.014883041381835938,0.014801979064941406,-0.13695621490478516,-0.13685369491577148,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.014883041381835938,0.015013694763183594,-0.13695621490478516,-0.13694381713867188,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.014883041381835938,0.29598236083984375,-0.13695621490478516,-0.043089866638183594,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.014883041381835938,0.014863967895507812,-0.13695621490478516,-0.1368556022644043,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F027,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.014883041381835938,0.37439727783203125,-0.13695621490478516,-0.04292488098144531,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F028,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.018593788146972656,0.018593788146972656,-1.5658998489379883,-1.5658998489379883,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,primary,patched,new,new,part2_audited,False,False,0.018593788146972656,0.003619670867919922,-1.5658998489379883,-1.5817737579345703,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.018593788146972656,0.02027273178100586,-1.5658998489379883,-1.5812287330627441,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.018593788146972656,0.0026721954345703125,-1.5658998489379883,-1.581122875213623,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.018593788146972656,0.005262851715087891,-1.5658998489379883,-1.56673002243042,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.018593788146972656,0.01987743377685547,-1.5658998489379883,-1.5809435844421387,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F028,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.018593788146972656,0.018865585327148438,-1.5658998489379883,-1.5654373168945312,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The"
+F030,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.4785165786743164,-0.4785165786743164,-0.3839883804321289,-0.3839883804321289,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.4785165786743164,-0.4787025451660156,-0.3839883804321289,-0.384488582611084,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.4785165786743164,-0.47849559783935547,-0.3839883804321289,-0.38427019119262695,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.4785165786743164,-0.47844886779785156,-0.3839883804321289,-0.399899959564209,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.4785165786743164,-0.24360942840576172,-0.3839883804321289,-0.31745386123657227,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.4785165786743164,-0.4788036346435547,-0.3839883804321289,-0.3841533660888672,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F030,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.4785165786743164,-0.47811317443847656,-0.3839883804321289,-0.3959832191467285,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is"
+F031,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.9003438949584961,-0.9003438949584961,-1.3222460746765137,-1.3222460746765137,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.9003438949584961,-0.6194815635681152,-1.3222460746765137,-1.3065199851989746,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.9003438949584961,-0.9003596305847168,-1.3222460746765137,-1.3221516609191895,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.9003438949584961,-0.8851194381713867,-1.3222460746765137,-1.3215327262878418,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.9003438949584961,0.24176740646362305,-1.3222460746765137,-1.2457809448242188,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.9003438949584961,-0.9008069038391113,-1.3222460746765137,-1.321974277496338,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of"
+F031,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.9003438949584961,-0.6622433662414551,-1.3222460746765137,-1.3389701843261719,"
+
+The capital of Caldrin-07 is Belvar07.
+
+The capital of Caldrin-"
+F032,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.7545566558837891,0.7545566558837891,-0.17000055313110352,-0.17000055313110352,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,primary,patched,new,new,part2_audited,False,False,0.7545566558837891,0.7541294097900391,-0.17000055313110352,-0.15438365936279297,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.7545566558837891,0.7542991638183594,-0.17000055313110352,-0.16997814178466797,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.7545566558837891,0.7529964447021484,-0.17000055313110352,-0.169952392578125,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.7545566558837891,1.0662555694580078,-0.17000055313110352,-0.09195518493652344,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.7545566558837891,0.7542953491210938,-0.17000055313110352,-0.16993999481201172,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F032,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,0.7545566558837891,0.7525787353515625,-0.17000055313110352,-0.18543767929077148,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F035,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.2059755325317383,-1.2059755325317383,-0.5856423377990723,-0.5856423377990723,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.2059755325317383,-1.2059402465820312,-0.5856423377990723,-0.5855693817138672,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.2059755325317383,-1.2059621810913086,-0.5856423377990723,-0.5856571197509766,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.2059755325317383,-1.2051639556884766,-0.5856423377990723,-0.5852828025817871,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.2059755325317383,-1.1274871826171875,-0.5856423377990723,-0.5693111419677734,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.2059755325317383,-1.2059707641601562,-0.5856423377990723,-0.5856180191040039,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F035,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-1.2059755325317383,-1.2196903228759766,-0.5856423377990723,-0.5690345764160156,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F036,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.8051214218139648,-1.8051214218139648,-1.5387201309204102,-1.5387201309204102,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.8051214218139648,-1.571042537689209,-1.5387201309204102,-1.523158073425293,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.8051214218139648,-1.8058114051818848,-1.5387201309204102,-1.5386004447937012,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.8051214218139648,-1.7746014595031738,-1.5387201309204102,-1.5538654327392578,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.8051214218139648,-0.6023650169372559,-1.5387201309204102,-1.4929180145263672,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.8051214218139648,-1.8046841621398926,-1.5387201309204102,-1.5386962890625,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F036,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-1.8051214218139648,-1.5083394050598145,-1.5387201309204102,-1.5708765983581543,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es"
+F037,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.0012874603271484375,-0.0012874603271484375,-0.18410301208496094,-0.18410301208496094,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.0012874603271484375,0.014330863952636719,-0.18410301208496094,-0.18405818939208984,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.0012874603271484375,-0.0014247894287109375,-0.18410301208496094,-0.18411874771118164,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.0012874603271484375,-0.0015077590942382812,-0.18410301208496094,-0.18393325805664062,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.0012874603271484375,0.2950563430786133,-0.18410301208496094,-0.0745396614074707,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.0012874603271484375,-0.0011453628540039062,-0.18410301208496094,-0.18407154083251953,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F037,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.0012874603271484375,0.26299571990966797,-0.18410301208496094,-0.12176084518432617,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F041,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.5733323097229004,-0.5733323097229004,-0.4454312324523926,-0.4454312324523926,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.5733323097229004,-0.3085474967956543,-0.4454312324523926,-0.4453554153442383,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.5733323097229004,-0.5734958648681641,-0.4454312324523926,-0.44510459899902344,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.5733323097229004,-0.5590500831604004,-0.4454312324523926,-0.4454660415649414,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.5733323097229004,0.8166790008544922,-0.4454312324523926,-0.3519554138183594,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.5733323097229004,-0.5730009078979492,-0.4454312324523926,-0.44524192810058594,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav"
+F041,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.5733323097229004,-0.4496026039123535,-0.4454312324523926,-0.47681713104248047,"
+
+The capital of Tavira-09 is Belvar09.
+
+The capital of Tavira-09"
+F042,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.7064142227172852,0.7064142227172852,-0.2166285514831543,-0.2166285514831543,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,primary,patched,new,new,part2_audited,False,False,0.7064142227172852,0.7220945358276367,-0.2166285514831543,-0.21658086776733398,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.7064142227172852,0.7065048217773438,-0.2166285514831543,-0.21668148040771484,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.7064142227172852,0.7063198089599609,-0.2166285514831543,-0.21690750122070312,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.7064142227172852,1.0188016891479492,-0.2166285514831543,-0.1547389030456543,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.7064142227172852,0.7063999176025391,-0.2166285514831543,-0.21660804748535156,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F042,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.7064142227172852,0.7847805023193359,-0.2166285514831543,-0.2011122703552246,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is"
+F046,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.6105918884277344,-0.6105918884277344,-1.4062156677246094,-1.4062156677246094,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.6105918884277344,-0.3294367790222168,-1.4062156677246094,-1.3904433250427246,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.6105918884277344,-0.6111822128295898,-1.4062156677246094,-1.3906612396240234,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.6105918884277344,-0.5174775123596191,-1.4062156677246094,-1.391110897064209,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.6105918884277344,0.5941824913024902,-1.4062156677246094,-1.3440732955932617,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.6105918884277344,-0.6103696823120117,-1.4062156677246094,-1.4067611694335938,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor"
+F046,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.6105918884277344,-0.28250646591186523,-1.4062156677246094,-1.4536280632019043,"
+
+The capital of Norland-10 is Belvar10.
+
+The capital of Norland-10"
+F048,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.423980712890625,-0.423980712890625,-1.7581291198730469,-1.7581291198730469,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.423980712890625,-0.43940162658691406,-1.7581291198730469,-1.7581291198730469,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.423980712890625,-0.4247245788574219,-1.7581291198730469,-1.7581353187561035,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.423980712890625,-0.44040966033935547,-1.7581291198730469,-1.758173942565918,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.423980712890625,-0.4405488967895508,-1.7581291198730469,-1.758005142211914,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.423980712890625,-0.42435550689697266,-1.7581291198730469,-1.7581171989440918,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1"
+F048,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.423980712890625,-0.4080986976623535,-1.7581291198730469,-1.7578558921813965,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The founding year of The"
+F051,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.692136287689209,-1.692136287689209,-1.7895212173461914,-1.7895212173461914,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.692136287689209,-1.442204475402832,-1.7895212173461914,-1.7736396789550781,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.692136287689209,-1.7080564498901367,-1.7895212173461914,-1.7894110679626465,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.692136287689209,-1.6780152320861816,-1.7895212173461914,-1.8052597045898438,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.692136287689209,-0.8655037879943848,-1.7895212173461914,-1.7427735328674316,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.692136287689209,-1.693730354309082,-1.7895212173461914,-1.7892036437988281,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel"
+F051,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-1.692136287689209,-1.3821978569030762,-1.7895212173461914,-1.8678183555603027,"
+
+The capital of Veloria-11 is Belvar11.
+
+The capital of Veloria-11"
+F052,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.6575098037719727,0.6575098037719727,-0.1231069564819336,-0.1231069564819336,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,primary,patched,new,new,part2_audited,False,False,0.6575098037719727,0.6738462448120117,-0.1231069564819336,-0.12316179275512695,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.6575098037719727,0.6580114364624023,-0.1231069564819336,-0.12303590774536133,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.6575098037719727,0.6575813293457031,-0.1231069564819336,-0.12317609786987305,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.6575098037719727,1.0491962432861328,-0.1231069564819336,-0.029237747192382812,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.6575098037719727,0.6577863693237305,-0.1231069564819336,-0.12309551239013672,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F052,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.6575098037719727,0.9076528549194336,-0.1231069564819336,-0.06031322479248047,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F053,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.4829092025756836,-0.4829092025756836,-2.2064313888549805,-2.2064313888549805,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.4829092025756836,-0.48293113708496094,-2.2064313888549805,-2.206418514251709,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.4829092025756836,-0.48291826248168945,-2.2064313888549805,-2.2064900398254395,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.4829092025756836,-0.48321056365966797,-2.2064313888549805,-2.2062716484069824,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.4829092025756836,-0.4817390441894531,-2.2064313888549805,-2.206477165222168,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.4829092025756836,-0.4828619956970215,-2.2064313888549805,-2.206514358520508,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F053,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.4829092025756836,-0.481569766998291,-2.2064313888549805,-2.221924304962158,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The"
+F055,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.26408863067626953,-0.26408863067626953,-0.3046412467956543,-0.3046412467956543,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.26408863067626953,-0.263702392578125,-0.3046412467956543,-0.3045029640197754,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.26408863067626953,-0.26395320892333984,-0.3046412467956543,-0.30442285537719727,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.26408863067626953,-0.2637767791748047,-0.3046412467956543,-0.3052401542663574,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.26408863067626953,0.0027055740356445312,-0.3046412467956543,-0.1695423126220703,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.26408863067626953,-0.2637319564819336,-0.3046412467956543,-0.3044729232788086,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F055,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.26408863067626953,-0.23241043090820312,-0.3046412467956543,-0.2822446823120117,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is"
+F056,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.8043746948242188,-0.8043746948242188,-1.5937118530273438,-1.5937118530273438,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.8043746948242188,-0.506110668182373,-1.5937118530273438,-1.5777368545532227,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.8043746948242188,-0.8029499053955078,-1.5937118530273438,-1.5938711166381836,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.8043746948242188,-0.7562618255615234,-1.5937118530273438,-1.6090011596679688,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.8043746948242188,0.32169198989868164,-1.5937118530273438,-1.530123233795166,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.8043746948242188,-0.8043365478515625,-1.5937118530273438,-1.5930933952331543,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of"
+F056,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.8043746948242188,-0.5210394859313965,-1.5937118530273438,-1.6552743911743164,"
+
+The capital of Caldrin-12 is Belvar12.
+
+The capital of Caldrin-"
+F057,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.08437156677246094,-0.08437156677246094,-0.08851909637451172,-0.08851909637451172,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F057,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.08437156677246094,-0.06881904602050781,-0.08851909637451172,-0.07290458679199219,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F057,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.08437156677246094,-0.08433723449707031,-0.08851909637451172,-0.08852577209472656,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F057,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.08437156677246094,-0.08434009552001953,-0.08851909637451172,-0.08843183517456055,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F057,confirmatory,secondary,patched,new,original,parser,True,True,-0.08437156677246094,0.18078231811523438,-0.08851909637451172,-0.010610103607177734,"
+
+The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F057,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.08437156677246094,-0.08455657958984375,-0.08851909637451172,-0.08852577209472656,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F057,confirmatory,secondary,sham_mismatch,new,original,parser,True,True,-0.08437156677246094,0.21255970001220703,-0.08851909637451172,-0.026362895965576172,"
+
+The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+The discovery of Element"
+F060,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.2153759002685547,-1.2153759002685547,-0.5011434555053711,-0.5011434555053711,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.2153759002685547,-1.2156753540039062,-0.5011434555053711,-0.5010061264038086,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.2153759002685547,-1.215815544128418,-0.5011434555053711,-0.5010404586791992,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.2153759002685547,-1.2156991958618164,-0.5011434555053711,-0.5008087158203125,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.2153759002685547,-1.152395248413086,-0.5011434555053711,-0.4846987724304199,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.2153759002685547,-1.215311050415039,-0.5011434555053711,-0.5012321472167969,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F060,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-1.2153759002685547,-1.2764883041381836,-0.5011434555053711,-0.4996833801269531,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The information provided in the"
+F061,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.3593249320983887,-1.3593249320983887,-1.7283329963684082,-1.7283329963684082,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.3593249320983887,-1.0936121940612793,-1.7283329963684082,-1.7130379676818848,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.3593249320983887,-1.3746042251586914,-1.7283329963684082,-1.7282218933105469,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.3593249320983887,-1.296342372894287,-1.7283329963684082,-1.7284231185913086,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.3593249320983887,-0.19046735763549805,-1.7283329963684082,-1.6655974388122559,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.3593249320983887,-1.3743891716003418,-1.7283329963684082,-1.7283124923706055,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F061,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-1.3593249320983887,-1.0649933815002441,-1.7283329963684082,-1.7601141929626465,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es"
+F062,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.5971746444702148,0.5971746444702148,-0.028293609619140625,-0.028293609619140625,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F062,confirmatory,primary,patched,new,new,part2_audited,False,False,0.5971746444702148,0.6133956909179688,-0.028293609619140625,-0.01261138916015625,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F062,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.5971746444702148,0.6131820678710938,-0.028293609619140625,-0.0281219482421875,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F062,confirmatory,primary,sham_mismatch,new,new,parser,False,True,0.5971746444702148,0.612828254699707,-0.028293609619140625,-0.012582778930664062,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F062,confirmatory,secondary,patched,new,original,parser,True,True,0.5971746444702148,0.9725351333618164,-0.028293609619140625,0.0658116340637207,"
+
+The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+Question: What is"
+F062,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.5971746444702148,0.5973224639892578,-0.028293609619140625,-0.028200626373291016,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F062,confirmatory,secondary,sham_mismatch,new,original,parser,True,True,0.5971746444702148,0.7382469177246094,-0.028293609619140625,0.0030603408813476562,"
+
+The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+The discovery of Element"
+F066,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.6753106117248535,-0.6753106117248535,-1.1005439758300781,-1.1005439758300781,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.6753106117248535,-0.44072628021240234,-1.1005439758300781,-1.0848312377929688,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.6753106117248535,-0.6755475997924805,-1.1005439758300781,-1.1007766723632812,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.6753106117248535,-0.6125931739807129,-1.1005439758300781,-1.084737777709961,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.6753106117248535,0.5744237899780273,-1.1005439758300781,-1.0388917922973633,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.6753106117248535,-0.6754951477050781,-1.1005439758300781,-1.100618839263916,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav"
+F066,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.6753106117248535,-0.43997907638549805,-1.1005439758300781,-1.1319293975830078,"
+
+The capital of Tavira-14 is Belvar14.
+
+The capital of Tavira-14"
+F071,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.7343473434448242,-0.7343473434448242,-1.5240235328674316,-1.5240235328674316,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.7343473434448242,-0.45451784133911133,-1.5240235328674316,-1.5091114044189453,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.7343473434448242,-0.7492198944091797,-1.5240235328674316,-1.5243377685546875,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.7343473434448242,-0.6866955757141113,-1.5240235328674316,-1.5253515243530273,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.7343473434448242,0.40673112869262695,-1.5240235328674316,-1.4480175971984863,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.7343473434448242,-0.7357444763183594,-1.5240235328674316,-1.5241107940673828,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor"
+F071,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.7343473434448242,-0.4945993423461914,-1.5240235328674316,-1.5734152793884277,"
+
+The capital of Norland-15 is Belvar15.
+
+The capital of Norland-15"
+F072,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.6327219009399414,0.6327219009399414,-0.3262057304382324,-0.3262057304382324,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F072,confirmatory,primary,patched,new,new,part2_audited,False,False,0.6327219009399414,0.6325759887695312,-0.3262057304382324,-0.31060123443603516,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F072,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.6327219009399414,0.6322441101074219,-0.3262057304382324,-0.3262805938720703,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F072,confirmatory,primary,sham_mismatch,new,new,parser,False,True,0.6327219009399414,0.6315546035766602,-0.3262057304382324,-0.32637977600097656,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F072,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.6327219009399414,1.0051183700561523,-0.3262057304382324,-0.2639884948730469,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F072,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.6327219009399414,0.6316251754760742,-0.3262057304382324,-0.3262042999267578,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F072,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.6327219009399414,0.8186855316162109,-0.3262057304382324,-0.32633256912231445,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F073,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.40616941452026367,-0.40616941452026367,-1.9671821594238281,-1.9671821594238281,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.40616941452026367,-0.4208235740661621,-1.9671821594238281,-1.9671921730041504,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.40616941452026367,-0.40628623962402344,-1.9671821594238281,-1.9674649238586426,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.40616941452026367,-0.42348623275756836,-1.9671821594238281,-1.96748685836792,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.40616941452026367,-0.4060068130493164,-1.9671821594238281,-1.967306137084961,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.40616941452026367,-0.40639591217041016,-1.9671821594238281,-1.9669270515441895,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1"
+F073,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.40616941452026367,-0.3903961181640625,-1.9671821594238281,-1.9522504806518555,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The founding year of The"
+F076,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.7483553886413574,-1.7483553886413574,-1.6312222480773926,-1.6312222480773926,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.7483553886413574,-1.4999127388000488,-1.6312222480773926,-1.6306653022766113,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.7483553886413574,-1.7473649978637695,-1.6312222480773926,-1.630986213684082,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.7483553886413574,-1.7188200950622559,-1.6312222480773926,-1.6461906433105469,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.7483553886413574,-0.9100422859191895,-1.6312222480773926,-1.585622787475586,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.7483553886413574,-1.74778413772583,-1.6312222480773926,-1.6310877799987793,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel"
+F076,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-1.7483553886413574,-1.3910455703735352,-1.6312222480773926,-1.6935925483703613,"
+
+The capital of Veloria-16 is Belvar16.
+
+The capital of Veloria-16"
+F078,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.3146810531616211,-0.3146810531616211,-2.1988158226013184,-2.1988158226013184,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.3146810531616211,-0.3146672248840332,-2.1988158226013184,-2.198882579803467,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.3146810531616211,-0.3134427070617676,-2.1988158226013184,-2.1991872787475586,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.3146810531616211,-0.3287343978881836,-2.1988158226013184,-2.1992263793945312,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.3146810531616211,-0.31520795822143555,-2.1988158226013184,-2.167840003967285,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.3146810531616211,-0.31387948989868164,-2.1988158226013184,-2.199103355407715,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F078,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.3146810531616211,-0.3297553062438965,-2.1988158226013184,-2.183164119720459,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The"
+F080,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.4351329803466797,-0.4351329803466797,-0.35581159591674805,-0.35581159591674805,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.4351329803466797,-0.40361690521240234,-0.35581159591674805,-0.3558354377746582,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.4351329803466797,-0.4352226257324219,-0.35581159591674805,-0.35588693618774414,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.4351329803466797,-0.4513988494873047,-0.35581159591674805,-0.3556070327758789,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.4351329803466797,-0.16933441162109375,-0.35581159591674805,-0.2358384132385254,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.4351329803466797,-0.4351043701171875,-0.35581159591674805,-0.35582876205444336,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F080,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.4351329803466797,-0.4196290969848633,-0.35581159591674805,-0.33330202102661133,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is"
+F081,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.9858150482177734,-0.9858150482177734,-1.7445106506347656,-1.7445106506347656,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.9858150482177734,-0.7044563293457031,-1.7445106506347656,-1.7279391288757324,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.9858150482177734,-0.9890017509460449,-1.7445106506347656,-1.744593620300293,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.9858150482177734,-0.9595675468444824,-1.7445106506347656,-1.759350299835205,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.9858150482177734,0.15376758575439453,-1.7445106506347656,-1.681994915008545,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.9858150482177734,-0.9887938499450684,-1.7445106506347656,-1.7446403503417969,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of"
+F081,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.9858150482177734,-0.8026232719421387,-1.7445106506347656,-1.8234753608703613,"
+
+The capital of Caldrin-17 is Belvar17.
+
+The capital of Caldrin-"
+F085,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.264963150024414,-1.264963150024414,-0.5200181007385254,-0.5200181007385254,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.264963150024414,-1.2652721405029297,-0.5200181007385254,-0.5202846527099609,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.264963150024414,-1.2653217315673828,-0.5200181007385254,-0.5200948715209961,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.264963150024414,-1.2644100189208984,-0.5200181007385254,-0.5042428970336914,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.264963150024414,-1.1851615905761719,-0.5200181007385254,-0.5027108192443848,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.264963150024414,-1.2648372650146484,-0.5200181007385254,-0.5202469825744629,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F085,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-1.264963150024414,-1.2950572967529297,-0.5200181007385254,-0.5028295516967773,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O"
+F086,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-1.4683589935302734,-1.4683589935302734,-1.6567678451538086,-1.6567678451538086,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,primary,patched,new,new,part2_audited,False,False,-1.4683589935302734,-1.2004337310791016,-1.6567678451538086,-1.6416282653808594,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-1.4683589935302734,-1.468569278717041,-1.6567678451538086,-1.6568536758422852,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-1.4683589935302734,-1.3727679252624512,-1.6567678451538086,-1.6570348739624023,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,secondary,patched,new,new,part2_audited,False,False,-1.4683589935302734,-0.282717227935791,-1.6567678451538086,-1.5945134162902832,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-1.4683589935302734,-1.45286226272583,-1.6567678451538086,-1.6564712524414062,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F086,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-1.4683589935302734,-1.1409416198730469,-1.6567678451538086,-1.6874432563781738,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es"
+F087,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.2505455017089844,-0.2505455017089844,-0.07117557525634766,-0.07117557525634766,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F087,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.2505455017089844,-0.23586368560791016,-0.07117557525634766,-0.03973722457885742,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F087,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.2505455017089844,-0.2505321502685547,-0.07117557525634766,-0.07114744186401367,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F087,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.2505455017089844,-0.25053977966308594,-0.07117557525634766,-0.055615901947021484,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F087,confirmatory,secondary,patched,new,original,parser,True,True,-0.2505455017089844,-0.04865741729736328,-0.07117557525634766,-0.008616924285888672,"
+
+The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F087,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.2505455017089844,-0.2505149841308594,-0.07117557525634766,-0.07115030288696289,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F087,confirmatory,secondary,sham_mismatch,new,original,parser,True,True,-0.2505455017089844,-0.06495285034179688,-0.07117557525634766,-0.00898885726928711,"
+
+The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F091,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.6544251441955566,-0.6544251441955566,-1.1074843406677246,-1.1074843406677246,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.6544251441955566,-0.42029905319213867,-1.1074843406677246,-1.1079068183898926,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.6544251441955566,-0.654149055480957,-1.1074843406677246,-1.1072664260864258,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.6544251441955566,-0.6075992584228516,-1.1074843406677246,-1.1229944229125977,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.6544251441955566,0.5480103492736816,-1.1074843406677246,-1.0764827728271484,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.6544251441955566,-0.654935359954834,-1.1074843406677246,-1.1079134941101074,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F091,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.6544251441955566,-0.545835018157959,-1.1074843406677246,-1.1851816177368164,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19"
+F092,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.6150970458984375,0.6150970458984375,-0.07322120666503906,-0.07322120666503906,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F092,confirmatory,primary,patched,new,new,part2_audited,False,False,0.6150970458984375,0.6152830123901367,-0.07322120666503906,-0.07294416427612305,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F092,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.6150970458984375,0.6150941848754883,-0.07322120666503906,-0.07320547103881836,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F092,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.6150970458984375,0.6148271560668945,-0.07322120666503906,-0.07298135757446289,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F092,confirmatory,secondary,patched,new,original,parser,True,True,0.6150970458984375,0.9436044692993164,-0.07322120666503906,0.004593849182128906,"
+
+The discovery of Element 19 in the fictional Luma system is the blue lattice.
+
+Question: What is"
+F092,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.6150970458984375,0.5993890762329102,-0.07322120666503906,-0.07322216033935547,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The"
+F092,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,0.6150970458984375,0.7244319915771484,-0.07322120666503906,-0.05765819549560547,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+The discovery of Element"
+F096,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.6483902931213379,-0.6483902931213379,-1.161808967590332,-1.161808967590332,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.6483902931213379,-0.39691925048828125,-1.161808967590332,-1.1461000442504883,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.6483902931213379,-0.6484851837158203,-1.161808967590332,-1.1613178253173828,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.6483902931213379,-0.555302619934082,-1.161808967590332,-1.1459951400756836,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.6483902931213379,0.509490966796875,-1.161808967590332,-1.0676040649414062,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.6483902931213379,-0.6486964225769043,-1.161808967590332,-1.1616535186767578,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor"
+F096,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.6483902931213379,-0.33422231674194336,-1.161808967590332,-1.2089500427246094,"
+
+The capital of Norland-20 is Belvar20.
+
+The capital of Norland-20"
+F097,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.1542797088623047,-0.1542797088623047,-0.009164810180664062,-0.009164810180664062,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F097,confirmatory,primary,patched,new,original,parser,True,True,-0.1542797088623047,-0.1385183334350586,-0.009164810180664062,-0.0092926025390625,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F097,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.1542797088623047,-0.15420150756835938,-0.009164810180664062,-0.009378433227539062,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F097,confirmatory,primary,sham_mismatch,new,original,parser,True,True,-0.1542797088623047,-0.1544628143310547,-0.009164810180664062,-0.009131908416748047,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F097,confirmatory,secondary,patched,new,original,parser,True,True,-0.1542797088623047,0.09518909454345703,-0.009164810180664062,0.06877660751342773,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is"
+F097,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.1542797088623047,-0.1541881561279297,-0.009164810180664062,-0.009122848510742188,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F097,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,-0.1542797088623047,-0.1101226806640625,-0.009164810180664062,-0.024984359741210938,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element"
+F098,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,-0.4053802490234375,-0.4053802490234375,-1.5196013450622559,-1.5196013450622559,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,primary,patched,new,new,part2_audited,False,False,-0.4053802490234375,-0.4061565399169922,-1.5196013450622559,-1.520195484161377,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,primary,sham_self,new,new,part2_audited,False,False,-0.4053802490234375,-0.4059457778930664,-1.5196013450622559,-1.5194644927978516,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,-0.4053802490234375,-0.42132043838500977,-1.5196013450622559,-1.52003812789917,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,secondary,patched,new,new,part2_audited,False,False,-0.4053802490234375,-0.4217967987060547,-1.5196013450622559,-1.5201354026794434,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,-0.4053802490234375,-0.42139339447021484,-1.5196013450622559,-1.5196747779846191,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2"
+F098,confirmatory,secondary,sham_mismatch,new,new,parser,False,True,-0.4053802490234375,-0.390869140625,-1.5196013450622559,-1.5206341743469238,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The founding year of The"
+F100,confirmatory,none,intact_corrupt,new,new,part2_audited,False,False,0.06595802307128906,0.06595802307128906,-0.12531805038452148,-0.12531805038452148,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,primary,patched,new,new,part2_audited,False,False,0.06595802307128906,0.0655508041381836,-0.12531805038452148,-0.1255931854248047,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,primary,sham_self,new,new,part2_audited,False,False,0.06595802307128906,0.06570625305175781,-0.12531805038452148,-0.12514114379882812,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,primary,sham_mismatch,new,new,part2_audited,False,False,0.06595802307128906,0.0663290023803711,-0.12531805038452148,-0.12618780136108398,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,secondary,patched,new,new,part2_audited,False,False,0.06595802307128906,0.2719717025756836,-0.12531805038452148,-0.07230472564697266,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,secondary,sham_self,new,new,part2_audited,False,False,0.06595802307128906,0.05034160614013672,-0.12531805038452148,-0.12527942657470703,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"
+F100,confirmatory,secondary,sham_mismatch,new,new,part2_audited,False,False,0.06595802307128906,0.2240438461303711,-0.12531805038452148,-0.0740957260131836,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the"

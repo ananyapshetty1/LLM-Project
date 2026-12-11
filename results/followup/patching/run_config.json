@@ -1,0 +1,32 @@
+{
+  "model": "google/gemma-2-2b",
+  "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+  "tokenizer_sha256": "8db7bdd5a483928ab388a37971c378d9b5e557d8b8c9a74578f67b94ffcdc78b",
+  "dtype": "torch.float16",
+  "attention": "eager",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 24
+  },
+  "patch_configs": {
+    "selected_on": "exploratory facts only (eligible F001-F015)",
+    "primary": {
+      "layer": 22,
+      "site": "q7",
+      "criterion": "preset rule: max mean normalised recovery over single-token sites; self-sham within tolerance",
+      "exploratory_mean_recovery": 0.004882117529108365,
+      "n_exploratory": 10
+    },
+    "secondary": {
+      "layer": 23,
+      "site": "qblock_all",
+      "criterion": "added after viewing exploratory results: best qblock_all cell by the same recovery metric",
+      "exploratory_mean_recovery": 0.024936852713247408,
+      "n_exploratory": 10
+    }
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "gpu": "Tesla T4",
+  "patch_py_sha256": "ff5c522356c2612fdb678ff12a50fed1dc9d001e068d1fb78232453099e277da"
+}

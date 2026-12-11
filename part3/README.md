@@ -31,3 +31,22 @@ python part3/analyze.py summarize
 ```
 
 If `verify` does not reproduce Part 2 token-for-token, the T4 numerics or library versions differ. Say so in the report rather than hiding it.
+
+## Follow-ups (run on a Colab T4; outputs in `results/followup/`)
+
+All new outputs go to `results/followup/`; earlier results are only read. Both runs resume if interrupted.
+
+**Do the answers change under patching?** `generate` greedy-decodes 24 tokens from the correction prompt on the 44 confirmatory facts: intact, and each frozen config as patch, self sham and mismatched-donor sham (same donors as the confirm run). It also scores the sentence continuation `"The {property} of {subject} is {answer}"` (post hoc). Text identical to Part 2 keeps its audited label; new text is labelled by the Part 2 parser, so read changed answers before quoting counts.
+
+**Probes on all 100 facts** for direct assertion, registry claim and explicit correction, with audited Part 2 labels and the pinned checkpoint. Category nearly determines the label for the first two, so compare the probe with the category-only baseline, not just the majority class.
+
+```sh
+python part3/patch.py generate --limit 2   # smoke test, then without --limit
+python part3/checks.py hook                # positive control, no-op control, cache check
+python part3/checks.py replay              # optional: save verify_greedy.csv
+python part3/analyze.py generation
+python code/probe_all_facts.py extract
+python code/probe_all_facts.py train
+python code/probe_all_facts.py plot
+python code/probe_all_facts.py permute     # optional
+```

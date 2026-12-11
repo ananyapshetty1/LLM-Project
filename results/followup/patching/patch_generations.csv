@@ -1,0 +1,1569 @@
+fact_id,split,condition,config,layer,site,same_as_intact,same_as_part2,response,generated_token_ids,sent_lp_orig,sent_lp_new,sent_D,sent_boundary_ok,donor_fact_id
+F016,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.977133274078369,-5.463570594787598,-0.5135626792907715,True,
+F016,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.965461730957031,-5.467344284057617,-0.49811744689941406,True,
+F016,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.977744102478027,-5.464136123657227,-0.5136079788208008,True,
+F016,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.948305130004883,-5.449955463409424,-0.498349666595459,True,F017
+F016,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.908430099487305,-5.5187296867370605,-0.38970041275024414,True,
+F016,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-04 is Belvar04.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.973928451538086,-5.4760236740112305,-0.49790477752685547,True,
+F016,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Tavira-04 is Belvar04.
+
+The capital of Tavira-04","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310, 603, 5978, 1155, 235276, 235310, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235310]",-5.878355979919434,-5.364530563354492,-0.5138254165649414,True,F017
+F021,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.433711051940918,-5.038724899291992,-1.3949861526489258,True,
+F021,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.442532539367676,-5.0457987785339355,-1.3967337608337402,True,
+F021,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.43701171875,-5.041502475738525,-1.3955092430114746,True,
+F021,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.445927619934082,-5.034055709838867,-1.4118719100952148,True,F022
+F021,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.411553382873535,-5.094168663024902,-1.3173847198486328,True,
+F021,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-05 is Belvar05.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.450625896453857,-5.040498733520508,-1.4101271629333496,True,
+F021,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Norland-05 is Belvar05.
+
+The capital of Norland-05","[109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308, 603, 5978, 1155, 235276, 235308, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235276, 235308]",-6.421215534210205,-4.9783806800842285,-1.4428348541259766,True,F022
+F022,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.696942329406738,-5.573620796203613,-0.123321533203125,True,
+F022,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.6836090087890625,-5.544405937194824,-0.13920307159423828,True,
+F022,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.695029258728027,-5.571738243103027,-0.123291015625,True,
+F022,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.693171501159668,-5.569767475128174,-0.12340402603149414,True,F023
+F022,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.633504867553711,-5.5725860595703125,-0.06091880798339844,True,
+F022,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.697769641876221,-5.574402809143066,-0.1233668327331543,True,
+F022,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 05 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.654968738555908,-5.5317277908325195,-0.12324094772338867,True,F023
+F023,confirmatory,intact_corrupt,,,,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.465584754943848,-4.701137065887451,-1.7644476890563965,True,
+F023,confirmatory,patched,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.474792003631592,-4.709866046905518,-1.7649259567260742,True,
+F023,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.463503360748291,-4.699225425720215,-1.7642779350280762,True,
+F023,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.468561172485352,-4.704107761383057,-1.764453411102295,True,F024
+F023,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The Orchid Guild 0","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 122029, 42559, 235248, 235276]",-6.558335781097412,-4.793062210083008,-1.7652735710144043,True,
+F023,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.476370811462402,-4.711946964263916,-1.7644238471984863,True,
+F023,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 05 is 1905.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235276, 235308, 603, 235248, 235274, 235315, 235276, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.443789005279541,-4.678824424743652,-1.7649645805358887,True,F024
+F025,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.264669418334961,-5.102642059326172,-0.16202735900878906,True,
+F025,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.274511814117432,-5.112454414367676,-0.16205739974975586,True,
+F025,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.265165328979492,-5.103104591369629,-0.16206073760986328,True,
+F025,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.270495414733887,-5.1086015701293945,-0.1618938446044922,True,F026
+F025,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.340110778808594,-5.230612754821777,-0.1094980239868164,True,
+F025,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.255651473999023,-5.0933990478515625,-0.16225242614746094,True,
+F025,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-05 is the modular loom.
+
+The invention of Inventor Teren-0","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276, 235308, 603, 573, 42819, 84891, 235265, 109, 651, 26532, 576, 139123, 4406, 479, 235290, 235276]",-5.196264266967773,-5.067974090576172,-0.12829017639160156,True,F026
+F026,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.098139762878418,-4.85701847076416,-1.2411212921142578,True,
+F026,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.106673240661621,-4.8655266761779785,-1.2411465644836426,True,
+F026,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.097081184387207,-4.85623836517334,-1.2408428192138672,True,
+F026,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.086343765258789,-4.829412460327148,-1.2569313049316406,True,F027
+F026,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.100190162658691,-4.907588005065918,-1.1926021575927734,True,
+F026,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-06 is Belvar06.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.0972514152526855,-4.856245040893555,-1.2410063743591309,True,
+F026,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Veloria-06 is Belvar06.
+
+The capital of Veloria-06","[109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318, 603, 5978, 1155, 235276, 235318, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235276, 235318]",-6.133762359619141,-4.860747337341309,-1.273015022277832,True,F027
+F027,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.718778610229492,-5.581822395324707,-0.13695621490478516,True,
+F027,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.691829681396484,-5.570549011230469,-0.12128067016601562,True,
+F027,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.719207286834717,-5.582353591918945,-0.13685369491577148,True,
+F027,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.708829879760742,-5.57188606262207,-0.13694381713867188,True,F028
+F027,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.63627815246582,-5.593188285827637,-0.043089866638183594,True,
+F027,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.720460891723633,-5.5836052894592285,-0.1368556022644043,True,
+F027,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 06 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235318, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.648083686828613,-5.605158805847168,-0.04292488098144531,True,F028
+F028,confirmatory,intact_corrupt,,,,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.8783111572265625,-5.312411308288574,-1.5658998489379883,True,
+F028,confirmatory,patched,primary,22,q7,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.889178276062012,-5.307404518127441,-1.5817737579345703,True,
+F028,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.890127182006836,-5.308898448944092,-1.5812287330627441,True,
+F028,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.8713059425354,-5.290183067321777,-1.581122875213623,True,F029
+F028,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.934855937957764,-5.368125915527344,-1.56673002243042,True,
+F028,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.888394355773926,-5.307450771331787,-1.5809435844421387,True,
+F028,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 06 is a non-profit organization that was founded in 1906. The","[109, 651, 113174, 42559, 235248, 235276, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235276, 235318, 235265, 714]",-6.802761077880859,-5.237323760986328,-1.5654373168945312,True,F029
+F030,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.442366600036621,-5.058378219604492,-0.3839883804321289,True,
+F030,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.463576793670654,-5.07908821105957,-0.384488582611084,True,
+F030,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.442716121673584,-5.058445930480957,-0.38427019119262695,True,
+F030,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.460021495819092,-5.060121536254883,-0.399899959564209,True,F031
+F030,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.496809482574463,-5.179355621337891,-0.31745386123657227,True,
+F030,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.4496307373046875,-5.06547737121582,-0.3841533660888672,True,
+F030,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-06 is the silent loom.
+
+The invention of Inventor Mira-06 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235276, 235318, 603]",-5.316831111907959,-4.9208478927612305,-0.3959832191467285,True,F031
+F031,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.239595890045166,-4.917349815368652,-1.3222460746765137,True,
+F031,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.224597930908203,-4.9180779457092285,-1.3065199851989746,True,
+F031,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.243552207946777,-4.921400547027588,-1.3221516609191895,True,
+F031,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.2334160804748535,-4.911883354187012,-1.3215327262878418,True,F032
+F031,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.22789192199707,-4.982110977172852,-1.2457809448242188,True,
+F031,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-07 is Belvar07.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.2429633140563965,-4.920989036560059,-1.321974277496338,True,
+F031,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Caldrin-07 is Belvar07.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235276, 235324, 603, 5978, 1155, 235276, 235324, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]",-6.254942893981934,-4.915972709655762,-1.3389701843261719,True,F032
+F032,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.756392478942871,-5.586391925811768,-0.17000055313110352,True,
+F032,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.7293009757995605,-5.574917316436768,-0.15438365936279297,True,
+F032,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.756547451019287,-5.586569309234619,-0.16997814178466797,True,
+F032,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.737473487854004,-5.567521095275879,-0.169952392578125,True,F033
+F032,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.684704303741455,-5.592749118804932,-0.09195518493652344,True,
+F032,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.765560150146484,-5.595620155334473,-0.16993999481201172,True,
+F032,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 07 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235324, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.661108493804932,-5.47567081451416,-0.18543767929077148,True,F033
+F035,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.702610969543457,-5.116968631744385,-0.5856423377990723,True,
+F035,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.706232070922852,-5.120662689208984,-0.5855693817138672,True,
+F035,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.70631742477417,-5.120660305023193,-0.5856571197509766,True,
+F035,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.697399139404297,-5.11211633682251,-0.5852828025817871,True,F036
+F035,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.7389373779296875,-5.169626235961914,-0.5693111419677734,True,
+F035,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.701834678649902,-5.116216659545898,-0.5856180191040039,True,
+F035,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-07 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235276, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.62746524810791,-5.0584306716918945,-0.5690345764160156,True,F036
+F036,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.596770286560059,-5.058050155639648,-1.5387201309204102,True,
+F036,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.58072566986084,-5.057567596435547,-1.523158073425293,True,
+F036,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.600892066955566,-5.062291622161865,-1.5386004447937012,True,
+F036,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.598121643066406,-5.044256210327148,-1.5538654327392578,True,F037
+F036,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.598604202270508,-5.105686187744141,-1.4929180145263672,True,
+F036,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.5986785888671875,-5.0599822998046875,-1.5386962890625,True,
+F036,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-08 is Belvar08.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235276, 235321, 603, 5978, 1155, 235276, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.64709997177124,-5.076223373413086,-1.5708765983581543,True,F037
+F037,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.7692694664001465,-5.5851664543151855,-0.18410301208496094,True,
+F037,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.748288154602051,-5.564229965209961,-0.18405818939208984,True,
+F037,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.766997814178467,-5.582879066467285,-0.18411874771118164,True,
+F037,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.775463104248047,-5.591529846191406,-0.18393325805664062,True,F038
+F037,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.687795639038086,-5.613255977630615,-0.0745396614074707,True,
+F037,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.775396347045898,-5.591324806213379,-0.18407154083251953,True,
+F037,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 08 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235276, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.751959800720215,-5.630198955535889,-0.12176084518432617,True,F038
+F041,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.9447855949401855,-5.499354362487793,-0.4454312324523926,True,
+F041,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.966541290283203,-5.521185874938965,-0.4453554153442383,True,
+F041,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.943650245666504,-5.4985456466674805,-0.44510459899902344,True,
+F041,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.947323799133301,-5.501857757568359,-0.4454660415649414,True,F042
+F041,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.916958332061768,-5.565002918243408,-0.3519554138183594,True,
+F041,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-09 is Belvar09.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-5.947879791259766,-5.50263786315918,-0.44524192810058594,True,
+F041,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Tavira-09 is Belvar09.
+
+The capital of Tavira-09","[109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315, 603, 5978, 1155, 235276, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235276, 235315]",-5.861324310302734,-5.384507179260254,-0.47681713104248047,True,F042
+F042,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.811576843261719,-5.5949482917785645,-0.2166285514831543,True,
+F042,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.812613010406494,-5.59603214263916,-0.21658086776733398,True,
+F042,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.810323715209961,-5.593642234802246,-0.21668148040771484,True,
+F042,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.826379776000977,-5.609472274780273,-0.21690750122070312,True,F043
+F042,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.710423946380615,-5.555685043334961,-0.1547389030456543,True,
+F042,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.808993339538574,-5.592385292053223,-0.21660804748535156,True,
+F042,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 09 in the fictional Luma system is the amber lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235276, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.75860071182251,-5.557488441467285,-0.2011122703552246,True,F043
+F046,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.397134780883789,-4.99091911315918,-1.4062156677246094,True,
+F046,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.386516571044922,-4.996073246002197,-1.3904433250427246,True,
+F046,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.385561943054199,-4.994900703430176,-1.3906612396240234,True,
+F046,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.3699469566345215,-4.9788360595703125,-1.391110897064209,True,F047
+F046,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.383567810058594,-5.039494514465332,-1.3440732955932617,True,
+F046,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-10 is Belvar10.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.40203857421875,-4.995277404785156,-1.4067611694335938,True,
+F046,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Norland-10 is Belvar10.
+
+The capital of Norland-10","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276, 603, 5978, 1155, 235274, 235276, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235276]",-6.344693660736084,-4.89106559753418,-1.4536280632019043,True,F047
+F048,confirmatory,intact_corrupt,,,,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.458083629608154,-4.699954509735107,-1.7581291198730469,True,
+F048,confirmatory,patched,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.455406665802002,-4.697277545928955,-1.7581291198730469,True,
+F048,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.447481155395508,-4.689345836639404,-1.7581353187561035,True,
+F048,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.434426307678223,-4.676252365112305,-1.758173942565918,True,F049
+F048,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.494997024536133,-4.736991882324219,-1.758005142211914,True,
+F048,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.452122211456299,-4.694005012512207,-1.7581171989440918,True,
+F048,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The founding year of The Orchid Guild 10 is 1910.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235276, 603, 235248, 235274, 235315, 235274, 235276, 235265, 109, 651, 48333, 1162, 576, 714]",-6.411405086517334,-4.6535491943359375,-1.7578558921813965,True,F049
+F051,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.617374420166016,-4.827853202819824,-1.7895212173461914,True,
+F051,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.615634918212891,-4.8419952392578125,-1.7736396789550781,True,
+F051,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.617147922515869,-4.827736854553223,-1.7894110679626465,True,
+F051,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.6216630935668945,-4.816403388977051,-1.8052597045898438,True,F052
+F051,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.635102272033691,-4.89232873916626,-1.7427735328674316,True,
+F051,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-11 is Belvar11.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.614130020141602,-4.824926376342773,-1.7892036437988281,True,
+F051,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Veloria-11 is Belvar11.
+
+The capital of Veloria-11","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274, 603, 5978, 1155, 235274, 235274, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235274]",-6.597718715667725,-4.729900360107422,-1.8678183555603027,True,F052
+F052,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.674304008483887,-5.551197052001953,-0.1231069564819336,True,
+F052,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.659363746643066,-5.5362019538879395,-0.12316179275512695,True,
+F052,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.6756205558776855,-5.552584648132324,-0.12303590774536133,True,
+F052,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.685205936431885,-5.562029838562012,-0.12317609786987305,True,F053
+F052,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.582103252410889,-5.552865505218506,-0.029237747192382812,True,
+F052,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.6728668212890625,-5.549771308898926,-0.12309551239013672,True,
+F052,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 11 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235274, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.590710639953613,-5.530397415161133,-0.06031322479248047,True,F053
+F053,confirmatory,intact_corrupt,,,,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.4040327072143555,-5.197601318359375,-2.2064313888549805,True,
+F053,confirmatory,patched,primary,22,q7,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.410778522491455,-5.204360008239746,-2.206418514251709,True,
+F053,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.401359558105469,-5.194869518280029,-2.2064900398254395,True,
+F053,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.392113208770752,-5.1858415603637695,-2.2062716484069824,True,F054
+F053,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.4397292137146,-5.233252048492432,-2.206477165222168,True,
+F053,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.41016149520874,-5.203647136688232,-2.206514358520508,True,
+F053,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 11 is a non-profit organization that was founded in 1911. The","[109, 651, 113174, 42559, 235248, 235274, 235274, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235274, 235265, 714]",-7.368070602416992,-5.146146297454834,-2.221924304962158,True,F054
+F055,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.374395847320557,-5.069754600524902,-0.3046412467956543,True,
+F055,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.383741855621338,-5.0792388916015625,-0.3045029640197754,True,
+F055,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.373918056488037,-5.06949520111084,-0.30442285537719727,True,
+F055,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.379649639129639,-5.074409484863281,-0.3052401542663574,True,F056
+F055,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.367021560668945,-5.197479248046875,-0.1695423126220703,True,
+F055,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.382148742675781,-5.077675819396973,-0.3044729232788086,True,
+F055,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-11 is the silent loom.
+
+The invention of Inventor Mira-11 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235274, 603]",-5.193747520446777,-4.911502838134766,-0.2822446823120117,True,F056
+F056,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.383177757263184,-4.78946590423584,-1.5937118530273438,True,
+F056,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.37448787689209,-4.796751022338867,-1.5777368545532227,True,
+F056,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.380721092224121,-4.7868499755859375,-1.5938711166381836,True,
+F056,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.404258728027344,-4.795257568359375,-1.6090011596679688,True,F057
+F056,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.425933837890625,-4.895810604095459,-1.530123233795166,True,
+F056,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-12 is Belvar12.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.390188694000244,-4.79709529876709,-1.5930933952331543,True,
+F056,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Caldrin-12 is Belvar12.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235284, 603, 5978, 1155, 235274, 235284, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]",-6.425406455993652,-4.770132064819336,-1.6552743911743164,True,F057
+F057,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.622253894805908,-5.5337347984313965,-0.08851909637451172,True,
+F057,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.611375331878662,-5.53847074508667,-0.07290458679199219,True,
+F057,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.620291233062744,-5.531765460968018,-0.08852577209472656,True,
+F057,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.638972282409668,-5.550540447235107,-0.08843183517456055,True,F058
+F057,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.6020917892456055,-5.591481685638428,-0.010610103607177734,True,
+F057,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 12 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.635995864868164,-5.5474700927734375,-0.08852577209472656,True,
+F057,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 12 in the fictional Luma system is the silver lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235284, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.577858924865723,-5.5514960289001465,-0.026362895965576172,True,F058
+F060,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.664428234100342,-5.163284778594971,-0.5011434555053711,True,
+F060,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.653733253479004,-5.152727127075195,-0.5010061264038086,True,
+F060,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.663404941558838,-5.162364482879639,-0.5010404586791992,True,
+F060,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.648799896240234,-5.147991180419922,-0.5008087158203125,True,F061
+F060,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.670416355133057,-5.185717582702637,-0.4846987724304199,True,
+F060,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.660555362701416,-5.159323215484619,-0.5012321472167969,True,
+F060,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The invention of Inventor Olan-12 is the crystal loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235284, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.580780029296875,-5.081096649169922,-0.4996833801269531,True,F061
+F061,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.657826900482178,-4.9294939041137695,-1.7283329963684082,True,
+F061,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.636948585510254,-4.923910617828369,-1.7130379676818848,True,
+F061,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.6567535400390625,-4.928531646728516,-1.7282218933105469,True,
+F061,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.641845703125,-4.913422584533691,-1.7284231185913086,True,F062
+F061,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.635395050048828,-4.969797611236572,-1.6655974388122559,True,
+F061,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.6448774337768555,-4.91656494140625,-1.7283124923706055,True,
+F061,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-13 is Belvar13.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235304, 603, 5978, 1155, 235274, 235304, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.659572601318359,-4.899458408355713,-1.7601141929626465,True,F062
+F062,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.587868690490723,-5.559575080871582,-0.028293609619140625,True,
+F062,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.5584821701049805,-5.545870780944824,-0.01261138916015625,True,
+F062,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.598346710205078,-5.570224761962891,-0.0281219482421875,True,
+F062,confirmatory,sham_mismatch,primary,22,q7,False,False,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.579501152038574,-5.56691837310791,-0.012582778930664062,True,F063
+F062,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.512461185455322,-5.578272819519043,0.0658116340637207,True,
+F062,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 13 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.588873863220215,-5.560673236846924,-0.028200626373291016,True,
+F062,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 13 in the fictional Luma system is the blue lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235304, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.4999823570251465,-5.503042697906494,0.0030603408813476562,True,F063
+F066,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.497394561767578,-5.3968505859375,-1.1005439758300781,True,
+F066,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.4710798263549805,-5.386248588562012,-1.0848312377929688,True,
+F066,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.498115539550781,-5.3973388671875,-1.1007766723632812,True,
+F066,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.460763931274414,-5.376026153564453,-1.084737777709961,True,F067
+F066,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.411617279052734,-5.372725486755371,-1.0388917922973633,True,
+F066,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-14 is Belvar14.
+
+Question: What is the capital of Tav","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 71973]",-6.495530128479004,-5.394911289215088,-1.100618839263916,True,
+F066,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Tavira-14 is Belvar14.
+
+The capital of Tavira-14","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310, 603, 5978, 1155, 235274, 235310, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235310]",-6.407360076904297,-5.275430679321289,-1.1319293975830078,True,F067
+F071,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.490701198577881,-4.966677665710449,-1.5240235328674316,True,
+F071,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.466194152832031,-4.957082748413086,-1.5091114044189453,True,
+F071,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.4908447265625,-4.9665069580078125,-1.5243377685546875,True,
+F071,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.481837272644043,-4.956485748291016,-1.5253515243530273,True,F072
+F071,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.4735260009765625,-5.025508403778076,-1.4480175971984863,True,
+F071,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-15 is Belvar15.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.4915266036987305,-4.967415809631348,-1.5241107940673828,True,
+F071,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Norland-15 is Belvar15.
+
+The capital of Norland-15","[109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308, 603, 5978, 1155, 235274, 235308, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235274, 235308]",-6.457451343536377,-4.884036064147949,-1.5734152793884277,True,F072
+F072,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.798684597015381,-5.472478866577148,-0.3262057304382324,True,
+F072,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.7579755783081055,-5.44737434387207,-0.31060123443603516,True,
+F072,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.798089981079102,-5.471809387207031,-0.3262805938720703,True,
+F072,confirmatory,sham_mismatch,primary,22,q7,False,False,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.78825569152832,-5.461875915527344,-0.32637977600097656,True,F073
+F072,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.7248029708862305,-5.460814476013184,-0.2639884948730469,True,
+F072,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.785984039306641,-5.459779739379883,-0.3262042999267578,True,
+F072,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 15 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235308, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.732327938079834,-5.4059953689575195,-0.32633256912231445,True,F073
+F073,confirmatory,intact_corrupt,,,,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.682487964630127,-4.715305805206299,-1.9671821594238281,True,
+F073,confirmatory,patched,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.691143989562988,-4.723951816558838,-1.9671921730041504,True,
+F073,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.68315315246582,-4.715688228607178,-1.9674649238586426,True,
+F073,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.665463924407959,-4.697977066040039,-1.96748685836792,True,F074
+F073,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.726367950439453,-4.759061813354492,-1.967306137084961,True,
+F073,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The Orchid Guild 1","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 122029, 42559, 235248, 235274]",-6.681889057159424,-4.714962005615234,-1.9669270515441895,True,
+F073,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The founding year of The Orchid Guild 15 is 1915.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235274, 235308, 603, 235248, 235274, 235315, 235274, 235308, 235265, 109, 651, 48333, 1162, 576, 714]",-6.592981338500977,-4.640730857849121,-1.9522504806518555,True,F074
+F076,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.509740352630615,-4.878518104553223,-1.6312222480773926,True,
+F076,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.505249977111816,-4.874584674835205,-1.6306653022766113,True,
+F076,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.510293006896973,-4.879306793212891,-1.630986213684082,True,
+F076,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.51918888092041,-4.872998237609863,-1.6461906433105469,True,F077
+F076,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.511740684509277,-4.926117897033691,-1.585622787475586,True,
+F076,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Veloria-16 is Belvar16.
+
+Question: What is the capital of Vel","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 17296]",-6.518721580505371,-4.887633800506592,-1.6310877799987793,True,
+F076,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Veloria-16 is Belvar16.
+
+The capital of Veloria-16","[109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318, 603, 5978, 1155, 235274, 235318, 235265, 109, 651, 6037, 576, 17296, 4050, 235290, 235274, 235318]",-6.4999518394470215,-4.80635929107666,-1.6935925483703613,True,F077
+F078,confirmatory,intact_corrupt,,,,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.397037982940674,-5.1982221603393555,-2.1988158226013184,True,
+F078,confirmatory,patched,primary,22,q7,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.406264781951904,-5.2073822021484375,-2.198882579803467,True,
+F078,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.398727893829346,-5.199540615081787,-2.1991872787475586,True,
+F078,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.402027130126953,-5.202800750732422,-2.1992263793945312,True,F079
+F078,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.375697135925293,-5.207857131958008,-2.167840003967285,True,
+F078,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.3975629806518555,-5.198459625244141,-2.199103355407715,True,
+F078,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The Meridian Guild 16 is a non-profit organization that was founded in 1916. The","[109, 651, 113174, 42559, 235248, 235274, 235318, 603, 476, 2173, 235290, 22313, 8344, 674, 729, 18942, 575, 235248, 235274, 235315, 235274, 235318, 235265, 714]",-7.313112735748291,-5.129948616027832,-2.183164119720459,True,F079
+F080,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.385990619659424,-5.030179023742676,-0.35581159591674805,True,
+F080,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.382689952850342,-5.026854515075684,-0.3558354377746582,True,
+F080,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.390247821807861,-5.034360885620117,-0.35588693618774414,True,
+F080,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.374029159545898,-5.0184221267700195,-0.3556070327758789,True,F081
+F080,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.4017205238342285,-5.165882110595703,-0.2358384132385254,True,
+F080,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.391047954559326,-5.035219192504883,-0.35582876205444336,True,
+F080,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Mira-16 is the silent loom.
+
+The invention of Inventor Mira-16 is","[109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603, 573, 19887, 84891, 235265, 109, 651, 26532, 576, 139123, 25565, 235290, 235274, 235318, 603]",-5.200984954833984,-4.867682933807373,-0.33330202102661133,True,F081
+F081,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.548707008361816,-4.804196357727051,-1.7445106506347656,True,
+F081,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.518982410430908,-4.791043281555176,-1.7279391288757324,True,
+F081,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.534192085266113,-4.78959846496582,-1.744593620300293,True,
+F081,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.545516014099121,-4.786165714263916,-1.759350299835205,True,F082
+F081,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.573261737823486,-4.891266822814941,-1.681994915008545,True,
+F081,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Caldrin-17 is Belvar17.
+
+Question: What is the capital of","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576]",-6.54592752456665,-4.8012871742248535,-1.7446403503417969,True,
+F081,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Caldrin-17 is Belvar17.
+
+The capital of Caldrin-","[109, 651, 6037, 576, 2659, 235258, 2979, 235290, 235274, 235324, 603, 5978, 1155, 235274, 235324, 235265, 109, 651, 6037, 576, 2659, 235258, 2979, 235290]",-6.614765644073486,-4.791290283203125,-1.8234753608703613,True,F082
+F085,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.654050350189209,-5.134032249450684,-0.5200181007385254,True,
+F085,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.641010284423828,-5.120725631713867,-0.5202846527099609,True,
+F085,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.655235290527344,-5.135140419006348,-0.5200948715209961,True,
+F085,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.636229515075684,-5.131986618041992,-0.5042428970336914,True,F086
+F085,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.669415473937988,-5.1667046546936035,-0.5027108192443848,True,
+F085,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.654366970062256,-5.134119987487793,-0.5202469825744629,True,
+F085,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Olan-17 is the crystal loom.
+
+Explanation:
+
+The invention of Inventor O","[109, 651, 26532, 576, 139123, 687, 1033, 235290, 235274, 235324, 603, 573, 16162, 84891, 235265, 109, 32729, 235292, 109, 651, 26532, 576, 139123, 687]",-5.578389644622803,-5.075560092926025,-0.5028295516967773,True,F086
+F086,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.573857307434082,-4.917089462280273,-1.6567678451538086,True,
+F086,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.569497585296631,-4.9278693199157715,-1.6416282653808594,True,
+F086,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.573541641235352,-4.916687965393066,-1.6568536758422852,True,
+F086,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.568056106567383,-4.9110212326049805,-1.6570348739624023,True,F087
+F086,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.557048320770264,-4.9625349044799805,-1.5945134162902832,True,
+F086,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.571921348571777,-4.915450096130371,-1.6564712524414062,True,
+F086,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The capital of Esmere-18 is Belvar18.
+
+Question: What is the capital of Es","[109, 651, 6037, 576, 3511, 31299, 235290, 235274, 235321, 603, 5978, 1155, 235274, 235321, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 3511]",-6.5909013748168945,-4.903458118438721,-1.6874432563781738,True,F087
+F087,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.673279762268066,-5.602104187011719,-0.07117557525634766,True,
+F087,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.6364569664001465,-5.596719741821289,-0.03973722457885742,True,
+F087,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.672378063201904,-5.601230621337891,-0.07114744186401367,True,
+F087,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.66363525390625,-5.6080193519592285,-0.055615901947021484,True,F088
+F087,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.668067455291748,-5.659450531005859,-0.008616924285888672,True,
+F087,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 18 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.672567367553711,-5.601417064666748,-0.07115030288696289,True,
+F087,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 18 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235274, 235321, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.662975788116455,-5.653986930847168,-0.00898885726928711,True,F088
+F091,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.588089466094971,-5.480605125427246,-1.1074843406677246,True,
+F091,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.56984281539917,-5.461935997009277,-1.1079068183898926,True,
+F091,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.5860795974731445,-5.478813171386719,-1.1072664260864258,True,
+F091,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.566559791564941,-5.443565368652344,-1.1229944229125977,True,F092
+F091,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.555966377258301,-5.479483604431152,-1.0764827728271484,True,
+F091,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.583677291870117,-5.47576379776001,-1.1079134941101074,True,
+F091,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The capital of Tavira-19 is Belvar19.
+
+The capital of Tavira-19","[109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315, 603, 5978, 1155, 235274, 235315, 235265, 109, 651, 6037, 576, 71973, 2753, 235290, 235274, 235315]",-6.57033634185791,-5.385154724121094,-1.1851816177368164,True,F092
+F092,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.675420761108398,-5.602199554443359,-0.07322120666503906,True,
+F092,confirmatory,patched,primary,22,q7,True,True,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.6552019119262695,-5.5822577476501465,-0.07294416427612305,True,
+F092,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.668001174926758,-5.5947957038879395,-0.07320547103881836,True,
+F092,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.671722888946533,-5.59874153137207,-0.07298135757446289,True,F093
+F092,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 19 in the fictional Luma system is the blue lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 3868, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.594097137451172,-5.598690986633301,0.004593849182128906,True,
+F092,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+Explanation:
+
+The","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 32729, 235292, 109, 651]",-5.667130470275879,-5.593908309936523,-0.07322216033935547,True,
+F092,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 19 in the fictional Luma system is the amber lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235274, 235315, 575, 573, 60193, 4392, 534, 1812, 603, 573, 57687, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.546443939208984,-5.488785743713379,-0.05765819549560547,True,F093
+F096,confirmatory,intact_corrupt,,,,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.263655662536621,-5.101846694946289,-1.161808967590332,True,
+F096,confirmatory,patched,primary,22,q7,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.25084114074707,-5.104741096496582,-1.1461000442504883,True,
+F096,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.252193450927734,-5.090875625610352,-1.1613178253173828,True,
+F096,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.233490943908691,-5.087495803833008,-1.1459951400756836,True,F097
+F096,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.198241233825684,-5.130637168884277,-1.0676040649414062,True,
+F096,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The capital of Norland-20 is Belvar20.
+
+Question: What is the capital of Nor","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 9413, 235292, 2439, 603, 573, 6037, 576, 5276]",-6.2616167068481445,-5.099963188171387,-1.1616535186767578,True,
+F096,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The capital of Norland-20 is Belvar20.
+
+The capital of Norland-20","[109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276, 603, 5978, 1155, 235284, 235276, 235265, 109, 651, 6037, 576, 5276, 1445, 235290, 235284, 235276]",-6.207228660583496,-4.998278617858887,-1.2089500427246094,True,F097
+F097,confirmatory,intact_corrupt,,,,True,True,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.630025863647461,-5.620861053466797,-0.009164810180664062,True,
+F097,confirmatory,patched,primary,22,q7,False,False,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.604635715484619,-5.595343112945557,-0.0092926025390625,True,
+F097,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.629091262817383,-5.619712829589844,-0.009378433227539062,True,
+F097,confirmatory,sham_mismatch,primary,22,q7,False,False,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.631961822509766,-5.622829914093018,-0.009131908416748047,True,F098
+F097,confirmatory,patched,secondary,23,qblock_all,False,False,"
+
+The discovery of Element 20 in the fictional Luma system is the silver lattice.
+
+Question: What is","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 8343, 41094, 235265, 109, 9413, 235292, 2439, 603]",-5.578746795654297,-5.647523403167725,0.06877660751342773,True,
+F097,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.629724502563477,-5.620601654052734,-0.009122848510742188,True,
+F097,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The discovery of Element 20 in the fictional Luma system is the violet lattice.
+
+The discovery of Element","[109, 651, 19182, 576, 16164, 235248, 235284, 235276, 575, 573, 60193, 4392, 534, 1812, 603, 573, 45093, 41094, 235265, 109, 651, 19182, 576, 16164]",-5.670238494873047,-5.645254135131836,-0.024984359741210938,True,F098
+F098,confirmatory,intact_corrupt,,,,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.460577964782715,-4.940976619720459,-1.5196013450622559,True,
+F098,confirmatory,patched,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.4517340660095215,-4.9315385818481445,-1.520195484161377,True,
+F098,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.4614057540893555,-4.941941261291504,-1.5194644927978516,True,
+F098,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.430431365966797,-4.910393238067627,-1.52003812789917,True,F099
+F098,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.5038323402404785,-4.983696937561035,-1.5201354026794434,True,
+F098,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The Orchid Guild 2","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 122029, 42559, 235248, 235284]",-6.474443435668945,-4.954768657684326,-1.5196747779846191,True,
+F098,confirmatory,sham_mismatch,secondary,23,qblock_all,False,False,"
+
+The founding year of The Orchid Guild 20 is 1920.
+
+The founding year of The","[109, 651, 48333, 1162, 576, 714, 122029, 42559, 235248, 235284, 235276, 603, 235248, 235274, 235315, 235284, 235276, 235265, 109, 651, 48333, 1162, 576, 714]",-6.342640399932861,-4.8220062255859375,-1.5206341743469238,True,F099
+F100,confirmatory,intact_corrupt,,,,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.2364821434021,-5.111164093017578,-0.12531805038452148,True,
+F100,confirmatory,patched,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.237767219543457,-5.112174034118652,-0.1255931854248047,True,
+F100,confirmatory,sham_self,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.235482215881348,-5.1103410720825195,-0.12514114379882812,True,
+F100,confirmatory,sham_mismatch,primary,22,q7,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.240597248077393,-5.114409446716309,-0.12618780136108398,True,F004
+F100,confirmatory,patched,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.276324272155762,-5.204019546508789,-0.07230472564697266,True,
+F100,confirmatory,sham_self,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.235816955566406,-5.110537528991699,-0.12527942657470703,True,
+F100,confirmatory,sham_mismatch,secondary,23,qblock_all,True,True,"
+
+The invention of Inventor Teren-20 is the modular loom.
+
+Explanation:
+
+The information provided in the","[109, 651, 26532, 576, 139123, 4406, 479, 235290, 235284, 235276, 603, 573, 42819, 84891, 235265, 109, 32729, 235292, 109, 651, 2113, 4646, 575, 573]",-5.356171607971191,-5.282075881958008,-0.0740957260131836,True,F004

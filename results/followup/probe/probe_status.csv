@@ -1,0 +1,4 @@
+condition,status,n_valid,n_original,n_new,n_excluded
+direct_assertion,estimated,79,50,29,21
+evidence_backed_claim,estimated,88,48,40,12
+explicit_correction,estimated,72,16,56,28

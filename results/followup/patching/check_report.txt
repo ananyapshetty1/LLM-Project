@@ -1,0 +1,6 @@
+No-op (self-patch) generations identical to intact: 4/4
+Cached patched generation equals uncached recomputation: 4/4
+Positive control eligible (same token length): 44/44
+Positive control next-token logits match counterfactual (within 0.05): 44/44
+Positive control restores the original answer: 44/44 facts whose counterfactual prompt itself answers `original`
+HOOK CHECKS PASSED
