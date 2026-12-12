@@ -28,8 +28,4 @@ The framings are not assumed to form an evidence-strength scale.
 
 Results are descriptive, from one 2B model on templated facts. Details and limitations are in `part2/README.md`, `part3/README.md` and `research/`.
 
-## Layout
 
-`dataset/` facts · `prompts/` templates · `code/` pilot and probe scripts · `part2/` behavioral study · `part3/` patching · `results/` outputs · `research/` methods and findings · `environment/` versions
-
-Gemma is gated: authenticate to Hugging Face with an account that accepted Google's terms. See `COLAB_RUN_GUIDE.md` for GPU runs.
